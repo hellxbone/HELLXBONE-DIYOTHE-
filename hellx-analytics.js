@@ -67,7 +67,7 @@ function mountConsentControl(){
  let record;try{record=JSON.parse(get(MEMBER)||'null')}catch(e){}
  if(!record?.synced||!validUUID(get(DEVICE)))return;
  if(document.getElementById('hellx-stats-consent-setting')){updateConsentControl();return;}
- // The button is tucked into the game menu: no blocking prompt or floating overlay.
+ // Optional control displayed in the main app, without a blocking overlay.
  const target=document.getElementById('app');
  if(!target)return;
  const section=document.createElement('section');
