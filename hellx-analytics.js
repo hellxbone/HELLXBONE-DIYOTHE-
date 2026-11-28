@@ -11,6 +11,9 @@ const apikey='sb_publishable_YIL89sE8bNs9jQ_az-ClkA_Wq-80zKv';
 const validUUID=s=>typeof s==='string' && /^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$/i.test(s);
 const get=k=>{try{return localStorage.getItem(k)}catch(e){return null}};
 const set=(k,v)=>{try{localStorage.setItem(k,v)}catch(e){}};
+function announceConsent(){window.dispatchEvent(new CustomEvent('hellx-stats-consent-change',{detail:{enabled:get(CONSENT)==='yes'}}));}
+function changeConsent(accepted){set(CONSENT,accepted?'yes':'no');announceConsent();send();updateConsentControl();}
+window.HellxStatsConsent={get enabled(){return get(CONSENT)==='yes'},set:changeConsent};
 let visitor=get(VISITOR);
 if(!validUUID(visitor)){visitor=crypto.randomUUID();set(VISITOR,visitor);}
 const visit=crypto.randomUUID();
@@ -47,10 +50,44 @@ function consentBanner(){
  yes.textContent='J’accepte';no.textContent='Non merci';
  for(const b of [yes,no])b.style.cssText='padding:10px 16px;margin:3px;border-radius:8px;border:1px solid #91ff52;font-weight:bold;cursor:pointer';
  yes.style.background='#91ff52';no.style.background='#292929';no.style.color='#fff';
- yes.addEventListener('click',()=>{set(CONSENT,'yes');wrap.remove();send();});
- no.addEventListener('click',()=>{set(CONSENT,'no');wrap.remove();send();});
+ yes.addEventListener('click',()=>{changeConsent(true);wrap.remove();});
+ no.addEventListener('click',()=>{changeConsent(false);wrap.remove();});
  wrap.append(label,yes,no);document.body.append(wrap);
 }
+// A voluntary, reversible setting in the app, even for members who declined the first prompt.
+function updateConsentControl(){
+ const mount=document.getElementById('hellx-stats-consent-setting');
+ if(!mount)return;
+ const b=mount.querySelector('button'),status=mount.querySelector('[data-status]');
+ const state=get(CONSENT);
+ if(b)b.textContent=state==='yes'?'DÉSACTIVER LE SUIVI PAR PSEUDO':'ACTIVER LE SUIVI PAR PSEUDO';
+ if(status)status.textContent=state==='yes'?'Suivi par pseudo actif pour tes prochaines parties et écoutes.':'Tes jeux et écoutes restent anonymes.';
+}
+function mountConsentControl(){
+ let record;try{record=JSON.parse(get(MEMBER)||'null')}catch(e){}
+ if(!record?.synced||!validUUID(get(DEVICE)))return;
+ if(document.getElementById('hellx-stats-consent-setting')){updateConsentControl();return;}
+ // The button is tucked into the game menu: no blocking prompt or floating overlay.
+ const target=document.querySelector('[data-page="jeu"]')?.closest('main')||document.getElementById('app');
+ if(!target)return;
+ const section=document.createElement('section');
+ section.id='hellx-stats-consent-setting';
+ section.setAttribute('aria-label','Confidentialité des statistiques HELLXBONE');
+ section.style.cssText='max-width:620px;margin:18px auto;padding:13px;border:1px solid #416347;border-radius:12px;background:#0b130d;color:#d2e8d2;font:14px/1.45 system-ui;text-align:center';
+ const label=document.createElement('div');label.textContent='Mes statistiques HELLXBONE';
+ label.style.cssText='font-weight:750;color:#a6fb8f;margin-bottom:5px';
+ const status=document.createElement('p');status.dataset.status='';status.style.margin='7px 0';
+ const button=document.createElement('button');button.type='button';
+ button.style.cssText='padding:10px 12px;border:1px solid #8dee72;border-radius:8px;background:#18271a;color:#c6ffb5;font-weight:700;cursor:pointer;max-width:100%';
+ button.addEventListener('click',()=>{if(get(CONSENT)==='yes')changeConsent(false);else if(confirm('Associer désormais tes jeux, radios et temps de visite à ton pseudo dans les statistiques privées HELLXBONE ? Tu peux désactiver ce suivi ici à tout moment.'))changeConsent(true)});
+ const note=document.createElement('small');note.textContent='Facultatif. Les activités précédemment anonymes ne sont pas attribuées rétroactivement.';
+ note.style.cssText='display:block;color:#aebcaf;margin-top:8px';
+ section.append(label,status,button,note);
+ target.append(section);updateConsentControl();
+}
+document.addEventListener('DOMContentLoaded',mountConsentControl);
+window.addEventListener('hellx-member-synced',()=>{mountConsentControl();setTimeout(mountConsentControl,200)});
+new MutationObserver(()=>{if(!document.getElementById('hellx-stats-consent-setting'))mountConsentControl()}).observe(document.documentElement,{subtree:true,childList:true});
 document.addEventListener('visibilitychange',()=>{
  if(document.visibilityState==='hidden'){if(since!==null){activeMs+=Date.now()-since;since=null;}send();}
  else if(since===null){since=Date.now();consentBanner();}
