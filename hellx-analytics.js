@@ -87,7 +87,7 @@ function mountConsentControl(){
 }
 if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',mountConsentControl);else mountConsentControl();
 window.addEventListener('hellx-member-synced',()=>{mountConsentControl();setTimeout(mountConsentControl,200)});
-const mountTarget=document.getElementById('app');if(mountTarget)new MutationObserver(()=>{if(!document.getElementById('hellx-stats-consent-setting'))mountConsentControl()}).observe(mountTarget,{childList:true});
+// Mounted after the member session is validated; avoid observing UI redraws.
 document.addEventListener('visibilitychange',()=>{
  if(document.visibilityState==='hidden'){if(since!==null){activeMs+=Date.now()-since;since=null;}send();}
  else if(since===null){since=Date.now();consentBanner();}
