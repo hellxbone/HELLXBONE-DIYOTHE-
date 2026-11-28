@@ -28,7 +28,7 @@ function track(category,eventName,detail='',seconds=0){
  if(!name)return;
  const payload={visit_id:VISIT,visitor_id:visitor,category,event_name:name,detail:subject,duration_seconds:Math.max(0,Math.min(86400,Math.floor(Number(seconds)||0)))};
  const memberId=consentedMember();if(memberId)payload.member_id=memberId;
- fetch(ENDPOINT,{method:'POST',keepalive:true,headers:{apikey:KEY,'Content-Type':'application/json','Prefer':'return=minimal'},body:JSON.stringify(payload)}).catch(()=>{});
+ fetch(ENDPOINT,{method:'POST',keepalive:true,headers:{apikey:KEY,'Content-Type':'application/json','Prefer':'return=minimal'},body:JSON.stringify(payload)}).then(response=>{if(!response.ok)console.warn('HELLXBONE: suivi statistique indisponible (HTTP '+response.status+')')}).catch(()=>{console.warn('HELLXBONE: envoi du suivi statistique impossible')});
 }
 let page='',pageStarted=0,radio='',radioStarted=0;
 const games=new Map();
