@@ -41,7 +41,7 @@ function consentBanner(){
  wrap.setAttribute('aria-label','Mes statistiques de fréquentation');
  wrap.style.cssText='position:fixed;bottom:12px;left:12px;right:12px;max-width:540px;margin:auto;z-index:2147483600;background:#121612;color:white;border:2px solid #91ff52;border-radius:14px;padding:16px;box-shadow:0 2px 30px #000;font:15px/1.5 system-ui';
  const label=document.createElement('p');
- label.textContent='HELLXBONE : acceptes-tu que ton temps de visite soit associé à ton pseudo pour les statistiques privées du club ? C’est facultatif. Sans accord, les visites restent anonymes.';
+ label.textContent='HELLXBONE : acceptes-tu que ton temps de visite, les jeux auxquels tu joues et les radios que tu écoutes soient associés à ton pseudo dans les statistiques privées du club ? C’est facultatif. Sans accord, ces activités restent anonymes.';
  label.style.margin='0 0 12px';
  const yes=document.createElement('button'),no=document.createElement('button');
  yes.textContent='J’accepte';no.textContent='Non merci';
