@@ -68,7 +68,7 @@ function mountConsentControl(){
  if(!record?.synced||!validUUID(get(DEVICE)))return;
  if(document.getElementById('hellx-stats-consent-setting')){updateConsentControl();return;}
  // The button is tucked into the game menu: no blocking prompt or floating overlay.
- const target=document.querySelector('[data-page="jeu"]')?.closest('main')||document.getElementById('app');
+ const target=document.getElementById('app');
  if(!target)return;
  const section=document.createElement('section');
  section.id='hellx-stats-consent-setting';
@@ -85,9 +85,9 @@ function mountConsentControl(){
  section.append(label,status,button,note);
  target.append(section);updateConsentControl();
 }
-document.addEventListener('DOMContentLoaded',mountConsentControl);
+if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',mountConsentControl);else mountConsentControl();
 window.addEventListener('hellx-member-synced',()=>{mountConsentControl();setTimeout(mountConsentControl,200)});
-new MutationObserver(()=>{if(!document.getElementById('hellx-stats-consent-setting'))mountConsentControl()}).observe(document.documentElement,{subtree:true,childList:true});
+const mountTarget=document.getElementById('app');if(mountTarget)new MutationObserver(()=>{if(!document.getElementById('hellx-stats-consent-setting'))mountConsentControl()}).observe(mountTarget,{childList:true});
 document.addEventListener('visibilitychange',()=>{
  if(document.visibilityState==='hidden'){if(since!==null){activeMs+=Date.now()-since;since=null;}send();}
  else if(since===null){since=Date.now();consentBanner();}
