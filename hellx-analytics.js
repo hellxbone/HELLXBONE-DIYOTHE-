@@ -87,6 +87,7 @@ function mountConsentControl(){
 }
 if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',mountConsentControl);else mountConsentControl();
 window.addEventListener('hellx-member-synced',()=>{mountConsentControl();setTimeout(mountConsentControl,200)});
+window.addEventListener('hellx-stats-consent-change',updateConsentControl);
 // Mounted after the member session is validated; avoid observing UI redraws.
 document.addEventListener('visibilitychange',()=>{
  if(document.visibilityState==='hidden'){if(since!==null){activeMs+=Date.now()-since;since=null;}send();}
