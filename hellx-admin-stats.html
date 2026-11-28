@@ -31,7 +31,7 @@
 <p class="subtle">Sélectionne un pseudo pour afficher les jeux et stations suivis sur la période choisie.</p>
 <select id="activity-member-filter" aria-label="Choisir un membre"><option value="">Tous les membres consentants</option></select>
 <div id="member-activity-detail" class="chart-card"></div>
-<p id="activity-note" class="subtle"></p><button id="refresh">ACTUALISER</button> <button id="logout">DÉCONNECTER CET APPAREIL</button><p id="note"></p></section><p><button onclick="location.href='./'">RETOUR</button></p></main><script type="module">
+<div class="chart-card" id="my-activity-consent" style="display:none"><h3>Mon suivi personnel</h3><p class="subtle" id="my-activity-consent-status">Vérification du suivi sur cet appareil.</p><button type="button" id="my-activity-consent-toggle">ACTIVER MON SUIVI PAR PSEUDO</button><p class="subtle">Ce réglage est facultatif. Il associe uniquement tes prochaines activités à ton pseudo dans les statistiques privées.</p></div><p id="activity-note" class="subtle"></p><button id="refresh">ACTUALISER</button> <button id="logout">DÉCONNECTER CET APPAREIL</button><p id="note"></p></section><p><button onclick="location.href='./'">RETOUR</button></p></main><script type="module">
 import {createClient} from 'https://esm.sh/@supabase/supabase-js@2.57.0';
 const url='https://ldibykpitjutratyqqax.supabase.co',key='sb_publishable_YIL89sE8bNs9jQ_az-ClkA_Wq-80zKv',db=createClient(url,key,{auth:{persistSession:true,autoRefreshToken:true,detectSessionInUrl:true,storageKey:'hellx-admin-auth-v1'}});
 const el=id=>document.getElementById(id);let dataset;
@@ -207,7 +207,27 @@ el('memberrows').replaceChildren();[...groups.values()].sort((a,b)=>b.seconds-a.
 el('scorerows').replaceChildren();scores.sort((a,b)=>b.score-a.score).slice(0,50).forEach(s=>row(el('scorerows'),[s.player_name,s.score,new Date(s.created_at).toLocaleDateString('fr-FR')]));
 el('daily').textContent=daily.length+' résultats enregistrés pour cette période.';
 el('note').textContent='Dernière actualisation : '+new Date(dataset.generatedAt).toLocaleString('fr-FR')+'. Temps par pseudo uniquement si le membre a consenti au suivi.';}
-async function load(){el('loading').style.display='block';const {data:{session}}=await db.auth.getSession();if(!session){display('login');return}try{const response=await fetch(url+'/functions/v1/hellx-admin-stats',{headers:{Authorization:'Bearer '+session.access_token,apikey:key}});const data=await response.json();if(!response.ok)throw Error(data.error||'Accès impossible');dataset=data;display('dashboard');render()}catch(e){display('login');el('loginstatus').textContent=e.message}}
+async function load(){el('loading').style.display='block';const {data:{session}}=await db.auth.getSession();if(!session){display('login');return}try{const response=await fetch(url+'/functions/v1/hellx-admin-stats',{headers:{Authorization:'Bearer '+session.access_token,apikey:key}});const data=await response.json();if(!response.ok)throw Error(data.error||'Accès impossible');dataset=data;display('dashboard');render();updateMyActivityConsent()}catch(e){display('login');el('loginstatus').textContent=e.message}}
+function updateMyActivityConsent(){
+ const node=el('my-activity-consent');
+ let member;try{member=JSON.parse(localStorage.getItem('hellxbone-member-v1')||'null')}catch(e){}
+ const valid=/^[0-9a-f]{8}(-[0-9a-f]{4}){3}-[0-9a-f]{12}$/i.test(localStorage.getItem('hellx-club-device-v1')||'');
+ const present=!!(member?.synced&&valid);
+ node.style.display=present?'block':'none';
+ if(!present)return;
+ const enabled=localStorage.getItem('hellx-member-stats-consent-v1')==='yes';
+ el('my-activity-consent-status').textContent=enabled?'Suivi par pseudo actif sur cet appareil. Tes nouvelles parties et écoutes pourront apparaître ici.':'Suivi par pseudo désactivé sur cet appareil : les événements restent anonymes.';
+ el('my-activity-consent-toggle').textContent=enabled?'DÉSACTIVER MON SUIVI':'ACTIVER MON SUIVI PAR PSEUDO';
+}
+el('my-activity-consent-toggle').onclick=()=>{
+ const enabled=localStorage.getItem('hellx-member-stats-consent-v1')==='yes';
+ if(!enabled&&!confirm('Associer tes prochaines parties, radios et visites à ton pseudo dans les statistiques privées HELLXBONE ?'))return;
+ localStorage.setItem('hellx-member-stats-consent-v1',enabled?'no':'yes');
+ window.dispatchEvent(new CustomEvent('hellx-stats-consent-change',{detail:{enabled:!enabled}}));
+ updateMyActivityConsent();
+};
+window.addEventListener('storage',updateMyActivityConsent);
+updateMyActivityConsent();
 el('form').onsubmit=async e=>{e.preventDefault();el('loginstatus').textContent='Envoi en cours…';const {error}=await db.auth.signInWithOtp({email:'diyothe@gmail.com',options:{emailRedirectTo:location.href}});el('loginstatus').textContent=error?'Erreur : '+error.message:'Vérifie ta boîte mail et ouvre le lien depuis ce téléphone.'};
 el('period').onchange=render;el('refresh').onclick=load;el('logout').onclick=async()=>{await db.auth.signOut();display('login')};await load();
 </script></body></html>
