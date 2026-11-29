@@ -47,6 +47,14 @@ function radioState(playing,station){station=safe(station);if(!playing){if(radio
 }
 function flush(){flushPage();if(radio&&radioStarted){const n=elapsed(radioStarted);if(n>=1)track('radio','listen',radio,n);radioStarted=Date.now();}
  for(const [name,at] of games){const n=elapsed(at);if(n>=1)track('game','duration',name,n);games.set(name,Date.now())}}
+// Start identified counters from the consent change, including an ongoing session.
+window.addEventListener('hellx-stats-consent-change',()=>{
+ if(!consentedMember())return;
+ const now=Date.now();
+ if(page){pageStarted=now;track('page','view',page);}
+ for(const name of games.keys()){games.set(name,now);track('game','open',name);}
+ if(radio){radioStarted=now;track('radio','play',radio);}
+});
 window.HellxTelemetry={track,page:openPage,gameStart:openGame,gameEnd:closeGame,gameResult:resultGame,radioState};
 document.addEventListener('click',e=>{
  const target=e.target?.closest?.('[data-sumup-click],[data-share],#hellx-invite-button,#hx-home-actions button,#hellx-club button');
