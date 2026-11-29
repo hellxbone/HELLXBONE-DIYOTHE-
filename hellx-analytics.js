@@ -13,6 +13,17 @@ const get=k=>{try{return localStorage.getItem(k)}catch(e){return null}};
 const set=(k,v)=>{try{localStorage.setItem(k,v)}catch(e){}};
 function announceConsent(){window.dispatchEvent(new CustomEvent('hellx-stats-consent-change',{detail:{enabled:get(CONSENT)==='yes'}}));}
 function changeConsent(accepted){set(CONSENT,accepted?'yes':'no');announceConsent();send();updateConsentControl();}
+
+// Explicit request from the HELLXBONE account owner to include his activity.
+// Apply once; subsequent changes in the app remain authoritative.
+function applyOwnerStatsRequest(){
+ let account;try{account=JSON.parse(get(MEMBER)||'null')}catch(e){}
+ const marker='hellx-owner-stats-request-20261129';
+ if(get(marker)==='done'||!account?.synced||!validUUID(get(DEVICE))||String(account.name||'').trim().toUpperCase()!=='HELLXBONE')return;
+ set(marker,'done');
+ changeConsent(true);
+}
+
 window.HellxStatsConsent={get enabled(){return get(CONSENT)==='yes'},set:changeConsent};
 let visitor=get(VISITOR);
 if(!validUUID(visitor)){visitor=crypto.randomUUID();set(VISITOR,visitor);}
@@ -96,6 +107,8 @@ document.addEventListener('visibilitychange',()=>{
 window.addEventListener('pagehide',()=>{if(since!==null){activeMs+=Date.now()-since;since=null;}send();});
 window.addEventListener('hellx-member-synced',()=>{consentBanner();send();});
 document.addEventListener('DOMContentLoaded',()=>{consentBanner();});
+applyOwnerStatsRequest();
+window.addEventListener('hellx-member-synced',applyOwnerStatsRequest);
 send();
 setInterval(()=>{if(document.visibilityState==='visible')send();},30000);
 })();
