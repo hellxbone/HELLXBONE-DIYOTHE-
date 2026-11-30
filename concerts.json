@@ -1,58 +1,6 @@
 {
-  "updated": "2026-11-29T15:42:33.390553+00:00",
+  "updated": "2026-11-30T19:30:12.819468+00:00",
   "events": [
-    {
-      "date": "2026-11-29",
-      "artist": "Concert Pop Rock",
-      "city": "Vesoul",
-      "department": "70",
-      "venue": "",
-      "genre": "Rock",
-      "source": "https://data.datatourisme.fr/6/61d82f47-0440-3c6b-8d36-15426e8abfce",
-      "tickets": "",
-      "origin": "datatourisme-vetted",
-      "lat": 47.62046,
-      "lon": 6.16094
-    },
-    {
-      "date": "2026-11-29",
-      "artist": "Concert Rock Progressif : Hamasaari",
-      "city": "Janzé",
-      "department": "35",
-      "venue": "",
-      "genre": "Rock",
-      "source": "https://data.datatourisme.fr/38/893bea0f-00ff-3dfe-9e8c-c66519538ea3",
-      "tickets": "",
-      "origin": "datatourisme-vetted",
-      "lat": 47.88358,
-      "lon": -1.44084
-    },
-    {
-      "date": "2026-11-29",
-      "artist": "Futur 2000 avec The Wackids pour jeune public",
-      "city": "Saint-André-de-Cubzac",
-      "department": "33",
-      "venue": "",
-      "genre": "rock",
-      "source": "https://data.datatourisme.fr/23/caac6c7b-42d1-32bc-b908-6d2193202c0e",
-      "tickets": "",
-      "origin": "datatourisme-vetted",
-      "lat": 44.99517,
-      "lon": -0.44432
-    },
-    {
-      "date": "2026-11-29",
-      "artist": "Orchestre à Vents du Trégor",
-      "city": "Lannion",
-      "department": "22",
-      "venue": "",
-      "genre": "Rock",
-      "source": "https://data.datatourisme.fr/38/daaa6355-71c7-3cb2-814d-fc6fa78a6433",
-      "tickets": "",
-      "origin": "datatourisme-vetted",
-      "lat": 48.73004,
-      "lon": -3.46173
-    },
     {
       "date": "2026-11-30",
       "artist": "CINÉ CONCERT : MÉNILMONTANT & BRUMES D'AUTOMNE",
@@ -65,6 +13,19 @@
       "origin": "datatourisme-vetted",
       "lat": 43.60407,
       "lon": 1.43547
+    },
+    {
+      "date": "2026-12-01",
+      "artist": "Concert : Pierre Bertrand \"Caja Negra\" & Le \"Vilnius Jazz Ensemble\"",
+      "city": "Salon-de-Provence",
+      "department": "13",
+      "venue": "",
+      "genre": "rock",
+      "source": "https://data.datatourisme.fr/58/2eaea590-e17a-349b-a377-a1503f687d63",
+      "tickets": "",
+      "origin": "datatourisme-vetted",
+      "lat": 43.63951,
+      "lon": 5.08322
     },
     {
       "date": "2026-12-01",
@@ -156,6 +117,19 @@
       "origin": "datatourisme-vetted",
       "lat": 47.0271,
       "lon": 4.83958
+    },
+    {
+      "date": "2026-12-03",
+      "artist": "Concert - on tour ... an american odyssey",
+      "city": "Marseille 6e Arrondissement",
+      "department": "13",
+      "venue": "",
+      "genre": "Rock",
+      "source": "https://data.datatourisme.fr/58/b4812c62-6eaf-33d6-9e6d-b80cf3fbc618",
+      "tickets": "",
+      "origin": "datatourisme-vetted",
+      "lat": 43.29398,
+      "lon": 5.38612
     },
     {
       "date": "2026-12-03",
@@ -639,6 +613,32 @@
       "lon": 7.35957
     },
     {
+      "date": "2026-12-06",
+      "artist": "Concert du groupe \"Bluestream\"",
+      "city": "Venelles",
+      "department": "13",
+      "venue": "",
+      "genre": "rock",
+      "source": "https://data.datatourisme.fr/58/88f2a2bd-cdf3-307c-8ffb-0ad12c71676c",
+      "tickets": "",
+      "origin": "datatourisme-vetted",
+      "lat": 43.59305,
+      "lon": 5.47726
+    },
+    {
+      "date": "2026-12-08",
+      "artist": "Concert-spectacle | La Fête Farfelue du Monde Pointu",
+      "city": "Creil",
+      "department": "60",
+      "venue": "",
+      "genre": "punk",
+      "source": "https://data.datatourisme.fr/28/292789dc-d3df-3639-9500-c1605421a0b5",
+      "tickets": "",
+      "origin": "datatourisme-vetted",
+      "lat": 49.24677,
+      "lon": 2.47071
+    },
+    {
       "date": "2026-12-08",
       "artist": "FFF",
       "city": "Nantes",
@@ -714,6 +714,19 @@
       "origin": "datatourisme-vetted",
       "lat": 50.72483,
       "lon": 3.15495
+    },
+    {
+      "date": "2026-12-10",
+      "artist": "Chant de Noël : \"Noël en Louisiane\" à Bouc-Bel-Air",
+      "city": "Bouc-Bel-Air",
+      "department": "13",
+      "venue": "",
+      "genre": "indie",
+      "source": "https://data.datatourisme.fr/58/b3a19f92-23ee-3294-a536-0b9aec2d7ba6",
+      "tickets": "",
+      "origin": "datatourisme-vetted",
+      "lat": 43.45479,
+      "lon": 5.41892
     },
     {
       "date": "2026-12-10",
@@ -1924,6 +1937,19 @@
       "lon": 5.37199
     },
     {
+      "date": "2027-01-20",
+      "artist": "Marthe X Pilani Bubu",
+      "city": "Marseille 5e Arrondissement",
+      "department": "13",
+      "venue": "",
+      "genre": "rock",
+      "source": "https://data.datatourisme.fr/58/268d2e35-23c6-3309-b815-fded14746fb7",
+      "tickets": "",
+      "origin": "datatourisme-vetted",
+      "lat": 43.29323,
+      "lon": 5.39175
+    },
+    {
       "date": "2027-01-21",
       "artist": "Gorfou-Tornade",
       "city": "Marseille 7e Arrondissement",
@@ -2104,6 +2130,19 @@
       "origin": "datatourisme-vetted",
       "lat": 49.89905,
       "lon": 2.27528
+    },
+    {
+      "date": "2027-01-28",
+      "artist": "Deux gars, Un Indien invitent Souldier Queen",
+      "city": "La Ciotat",
+      "department": "13",
+      "venue": "",
+      "genre": "Indie",
+      "source": "https://data.datatourisme.fr/58/b5436103-d284-3cb9-9d18-b2b5418bf609",
+      "tickets": "",
+      "origin": "datatourisme-vetted",
+      "lat": 43.17724,
+      "lon": 5.61058
     },
     {
       "date": "2027-01-28",
@@ -3943,6 +3982,19 @@
       "origin": "datatourisme-vetted",
       "lat": 47.95763,
       "lon": 0.20306
+    },
+    {
+      "date": "2027-12-16",
+      "artist": "Glitch Club",
+      "city": "Marseille 5e Arrondissement",
+      "department": "13",
+      "venue": "",
+      "genre": "alternative",
+      "source": "https://data.datatourisme.fr/58/734638a6-79d6-3847-81a1-faaff862d59d",
+      "tickets": "",
+      "origin": "datatourisme-vetted",
+      "lat": 43.29323,
+      "lon": 5.39175
     }
   ]
 }
