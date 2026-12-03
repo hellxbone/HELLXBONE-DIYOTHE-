@@ -1,58 +1,6 @@
 {
-  "updated": "2026-12-02T03:04:53.347919+00:00",
+  "updated": "2026-12-03T07:50:51.440661+00:00",
   "events": [
-    {
-      "date": "2026-12-02",
-      "artist": "Beaune Blues Boogie Festival International 2026",
-      "city": "Beaune",
-      "department": "21",
-      "venue": "",
-      "genre": "rock",
-      "source": "https://data.datatourisme.fr/6/579bbb9a-5798-3aec-84c7-3da2d5f83342",
-      "tickets": "",
-      "origin": "datatourisme-vetted",
-      "lat": 47.02603,
-      "lon": 4.84
-    },
-    {
-      "date": "2026-12-02",
-      "artist": "Concert - De Bowie à Bashung, en passant par…",
-      "city": "Wintzenheim",
-      "department": "68",
-      "venue": "",
-      "genre": "rock",
-      "source": "https://data.datatourisme.fr/5/193fb0fd-e1d7-3f41-8b46-3630c2e473ae",
-      "tickets": "",
-      "origin": "datatourisme-vetted",
-      "lat": 48.07243,
-      "lon": 7.29454
-    },
-    {
-      "date": "2026-12-02",
-      "artist": "Concert - OUAGA 2000 par Gurvan Loudoux, Amadou Diao & Evelyne Mambo",
-      "city": "Plonéour-Lanvern",
-      "department": "29",
-      "venue": "",
-      "genre": "punk",
-      "source": "https://data.datatourisme.fr/38/51d6f050-546d-3b37-9167-821bff0dbbd8",
-      "tickets": "",
-      "origin": "datatourisme-vetted",
-      "lat": 47.90313,
-      "lon": -4.28656
-    },
-    {
-      "date": "2026-12-02",
-      "artist": "Concerts/Shows de Sebastian Ellis Quartet et Nicolle Rochelle & The Dimes",
-      "city": "Beaune",
-      "department": "21",
-      "venue": "",
-      "genre": "rock",
-      "source": "https://data.datatourisme.fr/6/2b02860f-7c5d-34cc-a500-db0050ab6eab",
-      "tickets": "",
-      "origin": "datatourisme-vetted",
-      "lat": 47.02225,
-      "lon": 4.8397
-    },
     {
       "date": "2026-12-03",
       "artist": "CONCERTS : CRAZY HOT BOOGIE NIGHT",
@@ -160,6 +108,19 @@
     {
       "date": "2026-12-04",
       "artist": "Jazz au Caveau : The Bartenders",
+      "city": "Plouescat",
+      "department": "29",
+      "venue": "",
+      "genre": "rock",
+      "source": "https://data.datatourisme.fr/38/66bf4d41-2e98-3ea9-affa-35b4765adcc2",
+      "tickets": "",
+      "origin": "datatourisme-vetted",
+      "lat": 48.65783,
+      "lon": -4.17401
+    },
+    {
+      "date": "2026-12-04",
+      "artist": "Jazz au Caveau : The Bartenders - COMPLET",
       "city": "Plouescat",
       "department": "29",
       "venue": "",
@@ -808,6 +769,19 @@
     },
     {
       "date": "2026-12-11",
+      "artist": "Festival No Border - Hors Les Murs",
+      "city": "Rostrenen",
+      "department": "22",
+      "venue": "",
+      "genre": "rock",
+      "source": "https://data.datatourisme.fr/38/afb2fe69-84c9-3bd7-bf88-608f3c22412d",
+      "tickets": "",
+      "origin": "datatourisme-vetted",
+      "lat": 48.23665,
+      "lon": -3.31335
+    },
+    {
+      "date": "2026-12-11",
       "artist": "Jasmine Not Jafar   Sangris   Atomes   Rrose Sélavy Supergala Du 7880",
       "city": "Tours",
       "department": "37",
@@ -1000,6 +974,19 @@
       "origin": "datatourisme-vetted",
       "lat": 48.45441,
       "lon": -2.05774
+    },
+    {
+      "date": "2026-12-12",
+      "artist": "Festival PICTAV' ROCK",
+      "city": "Naintré",
+      "department": "86",
+      "venue": "",
+      "genre": "ROCK",
+      "source": "https://data.datatourisme.fr/23/55ce2350-a215-36d2-a0da-4d16739afbda",
+      "tickets": "",
+      "origin": "datatourisme-vetted",
+      "lat": 46.76418,
+      "lon": 0.48285
     },
     {
       "date": "2026-12-12",
@@ -1467,6 +1454,19 @@
       "origin": "datatourisme-vetted",
       "lat": 44.93072,
       "lon": 4.89264
+    },
+    {
+      "date": "2026-12-19",
+      "artist": "Marché et concert de Noël",
+      "city": "La Tagnière",
+      "department": "71",
+      "venue": "",
+      "genre": "rock",
+      "source": "https://data.datatourisme.fr/6/4ad5e4cd-acdf-318f-9d74-ccdcfaa5f33e",
+      "tickets": "",
+      "origin": "datatourisme-vetted",
+      "lat": 46.78849,
+      "lon": 4.21606
     },
     {
       "date": "2026-12-19",
@@ -2338,6 +2338,19 @@
       "origin": "datatourisme-vetted",
       "lat": 48.00743,
       "lon": 0.19925
+    },
+    {
+      "date": "2027-02-06",
+      "artist": "Assassin",
+      "city": "Le Mans",
+      "department": "72",
+      "venue": "",
+      "genre": "Rock",
+      "source": "https://data.datatourisme.fr/49/a229f12d-9514-383b-a3fe-5866d8c7f250",
+      "tickets": "",
+      "origin": "datatourisme-vetted",
+      "lat": 47.95975,
+      "lon": 0.20228
     },
     {
       "date": "2027-02-06",
