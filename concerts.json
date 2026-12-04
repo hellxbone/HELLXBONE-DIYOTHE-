@@ -1,58 +1,6 @@
 {
-  "updated": "2026-12-03T07:50:51.440661+00:00",
+  "updated": "2026-12-04T15:04:06.425436+00:00",
   "events": [
-    {
-      "date": "2026-12-03",
-      "artist": "CONCERTS : CRAZY HOT BOOGIE NIGHT",
-      "city": "Beaune",
-      "department": "21",
-      "venue": "",
-      "genre": "rock",
-      "source": "https://data.datatourisme.fr/6/dd75aec5-afae-3dec-8b76-ae721cb2d11d",
-      "tickets": "",
-      "origin": "datatourisme-vetted",
-      "lat": 47.0271,
-      "lon": 4.83958
-    },
-    {
-      "date": "2026-12-03",
-      "artist": "Concert - on tour ... an american odyssey",
-      "city": "Marseille 6e Arrondissement",
-      "department": "13",
-      "venue": "",
-      "genre": "Rock",
-      "source": "https://data.datatourisme.fr/58/b4812c62-6eaf-33d6-9e6d-b80cf3fbc618",
-      "tickets": "",
-      "origin": "datatourisme-vetted",
-      "lat": 43.29398,
-      "lon": 5.38612
-    },
-    {
-      "date": "2026-12-03",
-      "artist": "Leroy Se Meurt + Heimat",
-      "city": "Le Mans",
-      "department": "72",
-      "venue": "",
-      "genre": "punk",
-      "source": "https://data.datatourisme.fr/49/e66c162b-959c-3583-afff-9477f6b6437f",
-      "tickets": "",
-      "origin": "datatourisme-vetted",
-      "lat": 48.00733,
-      "lon": 0.19889
-    },
-    {
-      "date": "2026-12-03",
-      "artist": "Marcia   Toukan Toukän",
-      "city": "Tours",
-      "department": "37",
-      "venue": "",
-      "genre": "indie",
-      "source": "https://data.datatourisme.fr/15/f1a055e2-b436-331f-8155-20237492c4b7",
-      "tickets": "",
-      "origin": "datatourisme-vetted",
-      "lat": 47.38447,
-      "lon": 0.70138
-    },
     {
       "date": "2026-12-04",
       "artist": "BLINDTEST APAPA : INSTRUMENTAL ET MUSICAL",
