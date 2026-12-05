@@ -1,201 +1,6 @@
 {
-  "updated": "2026-12-04T15:04:06.425436+00:00",
+  "updated": "2026-12-05T15:47:36.234779+00:00",
   "events": [
-    {
-      "date": "2026-12-04",
-      "artist": "BLINDTEST APAPA : INSTRUMENTAL ET MUSICAL",
-      "city": "Saint-Brevin-les-Pins",
-      "department": "44",
-      "venue": "",
-      "genre": "Rock",
-      "source": "https://data.datatourisme.fr/49/2eb67291-6dc7-370b-a01e-4bd10f25e9c5",
-      "tickets": "",
-      "origin": "datatourisme-vetted",
-      "lat": 47.24761,
-      "lon": -2.16662
-    },
-    {
-      "date": "2026-12-04",
-      "artist": "Blues Rock épicé \"Bumble Scream\" à La Croisée à Lopérec",
-      "city": "Lopérec",
-      "department": "29",
-      "venue": "",
-      "genre": "Rock",
-      "source": "https://data.datatourisme.fr/38/cde80548-2195-3015-8a3e-7c38819e159c",
-      "tickets": "",
-      "origin": "datatourisme-vetted",
-      "lat": 48.27743,
-      "lon": -4.04829
-    },
-    {
-      "date": "2026-12-04",
-      "artist": "Concert : Commun Karma + Invité.es & Maria Rockmore",
-      "city": "Bourg-lès-Valence",
-      "department": "26",
-      "venue": "",
-      "genre": "Rock",
-      "source": "https://data.datatourisme.fr/13/ca7a090e-ee33-3d03-88ee-bd417a941088",
-      "tickets": "",
-      "origin": "datatourisme-vetted",
-      "lat": 44.93835,
-      "lon": 4.88833
-    },
-    {
-      "date": "2026-12-04",
-      "artist": "Expo-vente solidaire de Bastien Campistron",
-      "city": "Sauternes",
-      "department": "33",
-      "venue": "",
-      "genre": "rock",
-      "source": "https://data.datatourisme.fr/23/b17d3ae5-7f1e-3e98-859c-f7e199b696b9",
-      "tickets": "",
-      "origin": "datatourisme-vetted",
-      "lat": 44.53108,
-      "lon": -0.34301
-    },
-    {
-      "date": "2026-12-04",
-      "artist": "Jazz au Caveau : The Bartenders",
-      "city": "Plouescat",
-      "department": "29",
-      "venue": "",
-      "genre": "rock",
-      "source": "https://data.datatourisme.fr/38/66bf4d41-2e98-3ea9-affa-35b4765adcc2",
-      "tickets": "",
-      "origin": "datatourisme-vetted",
-      "lat": 48.65783,
-      "lon": -4.17401
-    },
-    {
-      "date": "2026-12-04",
-      "artist": "Jazz au Caveau : The Bartenders - COMPLET",
-      "city": "Plouescat",
-      "department": "29",
-      "venue": "",
-      "genre": "rock",
-      "source": "https://data.datatourisme.fr/38/66bf4d41-2e98-3ea9-affa-35b4765adcc2",
-      "tickets": "",
-      "origin": "datatourisme-vetted",
-      "lat": 48.65783,
-      "lon": -4.17401
-    },
-    {
-      "date": "2026-12-04",
-      "artist": "Les chants de Noël en Louisiane",
-      "city": "Marseille 8e Arrondissement",
-      "department": "13",
-      "venue": "",
-      "genre": "indie",
-      "source": "https://data.datatourisme.fr/58/223a0567-47ff-3d2f-9c44-60bfee190d86",
-      "tickets": "",
-      "origin": "datatourisme-vetted",
-      "lat": 43.3133,
-      "lon": 5.38486
-    },
-    {
-      "date": "2026-12-04",
-      "artist": "Nuit des Bars de Nowel (12ème édition)",
-      "city": "Dole",
-      "department": "39",
-      "venue": "",
-      "genre": "rock",
-      "source": "https://data.datatourisme.fr/6/e8ad336b-779e-32f4-8771-a0a0ec54e8da",
-      "tickets": "",
-      "origin": "datatourisme-vetted",
-      "lat": 47.08973,
-      "lon": 5.49009
-    },
-    {
-      "date": "2026-12-04",
-      "artist": "SARAB",
-      "city": "Toulouse",
-      "department": "31",
-      "venue": "",
-      "genre": "rock",
-      "source": "https://data.datatourisme.fr/33/5e6b67a5-b905-3d60-a6f9-60b230cb27a4",
-      "tickets": "",
-      "origin": "datatourisme-vetted",
-      "lat": 43.6414,
-      "lon": 1.45014
-    },
-    {
-      "date": "2026-12-04",
-      "artist": "Studios Session 26 aux Docks",
-      "city": "Cahors",
-      "department": "46",
-      "venue": "",
-      "genre": "rock",
-      "source": "https://data.datatourisme.fr/22/077c954d-386e-35e3-a2a5-6ee74b5c4ea6",
-      "tickets": "",
-      "origin": "datatourisme-vetted",
-      "lat": 44.44477,
-      "lon": 1.43323
-    },
-    {
-      "date": "2026-12-04",
-      "artist": "The Foxy Ladies + Aphrodite",
-      "city": "Ruffey-sur-Seille",
-      "department": "39",
-      "venue": "",
-      "genre": "ROCK",
-      "source": "https://data.datatourisme.fr/6/5bcd2ede-f218-3ee1-8ac2-5fcb4bc43362",
-      "tickets": "",
-      "origin": "datatourisme-vetted",
-      "lat": 46.74347,
-      "lon": 5.49555
-    },
-    {
-      "date": "2026-12-04",
-      "artist": "The Marvellous Dudes - reprises blues-rock",
-      "city": "Iguerande",
-      "department": "71",
-      "venue": "",
-      "genre": "rock",
-      "source": "https://data.datatourisme.fr/6/e26697e9-41da-3033-a929-99221922daa4",
-      "tickets": "",
-      "origin": "datatourisme-vetted",
-      "lat": 46.20935,
-      "lon": 4.07776
-    },
-    {
-      "date": "2026-12-04",
-      "artist": "The Sheepdogs",
-      "city": "Marseille 5e Arrondissement",
-      "department": "13",
-      "venue": "",
-      "genre": "rock",
-      "source": "https://data.datatourisme.fr/58/4537f795-528d-3650-a652-c5ab8845ac77",
-      "tickets": "",
-      "origin": "datatourisme-vetted",
-      "lat": 43.29323,
-      "lon": 5.39175
-    },
-    {
-      "date": "2026-12-04",
-      "artist": "Tumulte club #3 w/ Miss Jay B2B TTristana",
-      "city": "Marseille 5e Arrondissement",
-      "department": "13",
-      "venue": "",
-      "genre": "hardcore",
-      "source": "https://data.datatourisme.fr/58/2b2078a8-1fb2-3164-9a9f-af5d29876d5c",
-      "tickets": "",
-      "origin": "datatourisme-vetted",
-      "lat": 43.29323,
-      "lon": 5.39175
-    },
-    {
-      "date": "2026-12-04",
-      "artist": "Tumulte club #3 w/ Miss Jay B2B TTristana et Tumulte",
-      "city": "Marseille 5e Arrondissement",
-      "department": "13",
-      "venue": "",
-      "genre": "hardcore",
-      "source": "https://data.datatourisme.fr/58/ab3e9479-3374-3adf-8853-7d38962519ee",
-      "tickets": "",
-      "origin": "datatourisme-vetted",
-      "lat": 43.29323,
-      "lon": 5.39175
-    },
     {
       "date": "2026-12-05",
       "artist": "7Weeks + 1ère partie",
@@ -496,6 +301,19 @@
       "lon": 5.47726
     },
     {
+      "date": "2026-12-06",
+      "artist": "J-S Bach, la plénitude en musique, récital de piano",
+      "city": "Marseille 8e Arrondissement",
+      "department": "13",
+      "venue": "",
+      "genre": "indie",
+      "source": "https://data.datatourisme.fr/58/1dfe00ba-8473-3ddb-97e8-6fd453752f0e",
+      "tickets": "",
+      "origin": "datatourisme-vetted",
+      "lat": 43.27024,
+      "lon": 5.38817
+    },
+    {
       "date": "2026-12-08",
       "artist": "Concert-spectacle | La Fête Farfelue du Monde Pointu",
       "city": "Creil",
@@ -662,6 +480,19 @@
       "origin": "datatourisme-vetted",
       "lat": 43.51929,
       "lon": 1.55838
+    },
+    {
+      "date": "2026-12-11",
+      "artist": "Concert Purple Moon",
+      "city": "Martigues",
+      "department": "13",
+      "venue": "",
+      "genre": "rock",
+      "source": "https://data.datatourisme.fr/58/834821f8-be0e-3804-8b4f-d5243c889cd9",
+      "tickets": "",
+      "origin": "datatourisme-vetted",
+      "lat": 43.40515,
+      "lon": 5.05589
     },
     {
       "date": "2026-12-11",
@@ -883,6 +714,19 @@
       "origin": "datatourisme-vetted",
       "lat": 43.51929,
       "lon": 1.55838
+    },
+    {
+      "date": "2026-12-12",
+      "artist": "CRYPT concert tribute AC DC",
+      "city": "Baron",
+      "department": "71",
+      "venue": "",
+      "genre": "hard rock",
+      "source": "https://data.datatourisme.fr/6/e2abe605-dcb2-3ec0-8cd3-c167e0ff8719",
+      "tickets": "",
+      "origin": "datatourisme-vetted",
+      "lat": 46.47902,
+      "lon": 4.26762
     },
     {
       "date": "2026-12-12",
@@ -1324,6 +1168,19 @@
       "origin": "datatourisme-vetted",
       "lat": 43.29204,
       "lon": 5.35894
+    },
+    {
+      "date": "2026-12-19",
+      "artist": "Chants de Noël louisianais à Cassis",
+      "city": "Cassis",
+      "department": "13",
+      "venue": "",
+      "genre": "indie",
+      "source": "https://data.datatourisme.fr/58/c20dac9d-11c5-39b7-9dd7-181ec7ccba3f",
+      "tickets": "",
+      "origin": "datatourisme-vetted",
+      "lat": 43.21566,
+      "lon": 5.53804
     },
     {
       "date": "2026-12-19",
@@ -1896,6 +1753,19 @@
       "origin": "datatourisme-vetted",
       "lat": 43.54957,
       "lon": 1.48561
+    },
+    {
+      "date": "2027-01-22",
+      "artist": "Concert - Cathy Escoffier 4tet | Un western imaginaire",
+      "city": "Aix-en-Provence",
+      "department": "13",
+      "venue": "",
+      "genre": "rock",
+      "source": "https://data.datatourisme.fr/58/a5da84a8-4069-328b-bcb8-763fd8c4be92",
+      "tickets": "",
+      "origin": "datatourisme-vetted",
+      "lat": 43.53006,
+      "lon": 5.44171
     },
     {
       "date": "2027-01-22",
@@ -3027,6 +2897,19 @@
       "origin": "datatourisme-vetted",
       "lat": 43.18063,
       "lon": 3.02333
+    },
+    {
+      "date": "2027-03-27",
+      "artist": "La Propriété",
+      "city": "Marseille 2e Arrondissement",
+      "department": "13",
+      "venue": "",
+      "genre": "Punk",
+      "source": "https://data.datatourisme.fr/58/2c94d527-db8a-3fd2-9e94-37e69e3126c5",
+      "tickets": "",
+      "origin": "datatourisme-vetted",
+      "lat": 43.30011,
+      "lon": 5.36779
     },
     {
       "date": "2027-03-30",
