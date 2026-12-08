@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-07T19:55:39.246046+00:00",
+  "updated": "2026-12-08T18:48:03.206199+00:00",
   "events": [
     {
       "date": "2026-12-08",
@@ -288,6 +288,19 @@
     },
     {
       "date": "2026-12-11",
+      "artist": "Les Niflets",
+      "city": "La Fert��",
+      "department": "39",
+      "venue": "",
+      "genre": "rock",
+      "source": "https://data.datatourisme.fr/6/a5d8b3d8-254f-32bc-9733-652448a83a3f",
+      "tickets": "",
+      "origin": "datatourisme-vetted",
+      "lat": 46.9419,
+      "lon": 5.65843
+    },
+    {
+      "date": "2026-12-11",
       "artist": "Les chants de Noël en Louisiane",
       "city": "Marseille 8e Arrondissement",
       "department": "13",
@@ -316,6 +329,19 @@
       "date": "2026-12-11",
       "artist": "MADAM + Lesswinter",
       "city": "Scey-sur-Saône-et-Saint-Albin",
+      "department": "70",
+      "venue": "",
+      "genre": "rock",
+      "source": "https://data.datatourisme.fr/6/ff0acce5-970a-3da6-9bc0-e0eebe4187bc",
+      "tickets": "",
+      "origin": "datatourisme-vetted",
+      "lat": 47.66769,
+      "lon": 5.97256
+    },
+    {
+      "date": "2026-12-11",
+      "artist": "MADAM + Lesswinter",
+      "city": "Scey-sur-Sa��ne-et-Saint-Albin",
       "department": "70",
       "venue": "",
       "genre": "rock",
@@ -405,6 +431,19 @@
     },
     {
       "date": "2026-12-12",
+      "artist": "CONCERT SMOOTH MOTION",
+      "city": "Carhaix-Plouguer",
+      "department": "29",
+      "venue": "",
+      "genre": "rock",
+      "source": "https://data.datatourisme.fr/38/0225b220-558a-355c-9463-31e7a41ffffc",
+      "tickets": "",
+      "origin": "datatourisme-vetted",
+      "lat": 48.27777,
+      "lon": -3.56272
+    },
+    {
+      "date": "2026-12-12",
       "artist": "CONCERTS DE NOEL SOLIDAIRE LE 11 DECEMBRE 2026",
       "city": "Escalquens",
       "department": "31",
@@ -428,6 +467,19 @@
       "origin": "datatourisme-vetted",
       "lat": 46.47902,
       "lon": 4.26762
+    },
+    {
+      "date": "2026-12-12",
+      "artist": "Concert - Red Cardell + Vautour Football Club",
+      "city": "Landerneau",
+      "department": "29",
+      "venue": "",
+      "genre": "rock",
+      "source": "https://data.datatourisme.fr/38/1008c0ef-e97a-35e4-91a2-f366845fdb4f",
+      "tickets": "",
+      "origin": "datatourisme-vetted",
+      "lat": 48.449,
+      "lon": -4.25492
     },
     {
       "date": "2026-12-12",
@@ -522,6 +574,19 @@
     },
     {
       "date": "2026-12-12",
+      "artist": "Festival PICTAV' ROCK",
+      "city": "Naintr��",
+      "department": "86",
+      "venue": "",
+      "genre": "ROCK",
+      "source": "https://data.datatourisme.fr/23/55ce2350-a215-36d2-a0da-4d16739afbda",
+      "tickets": "",
+      "origin": "datatourisme-vetted",
+      "lat": 46.76418,
+      "lon": 0.48285
+    },
+    {
+      "date": "2026-12-12",
       "artist": "Keren Ann +Mathis Akengin - Concert Musiques Actuelles",
       "city": "Arc-et-Senans",
       "department": "25",
@@ -573,6 +638,32 @@
     },
     {
       "date": "2026-12-12",
+      "artist": "Repas Norvégien et lancement de notre recette norvégienne La KORNOL",
+      "city": "Sainte-Marie-sur-Ouche",
+      "department": "21",
+      "venue": "",
+      "genre": "rock",
+      "source": "https://data.datatourisme.fr/6/30cdfb29-03fe-3977-990c-5888d24aba4d",
+      "tickets": "",
+      "origin": "datatourisme-vetted",
+      "lat": 47.29832,
+      "lon": 4.81872
+    },
+    {
+      "date": "2026-12-12",
+      "artist": "Soirée Karaoké- L'Autre Bar Ailleurs",
+      "city": "Marc��",
+      "department": "49",
+      "venue": "",
+      "genre": "rock",
+      "source": "https://data.datatourisme.fr/49/1b9eeb33-d0d3-346d-bf97-c4acbf809613",
+      "tickets": "",
+      "origin": "datatourisme-vetted",
+      "lat": 47.5786,
+      "lon": -0.32505
+    },
+    {
+      "date": "2026-12-12",
       "artist": "Spectacle musical",
       "city": "Les Moutiers-en-Retz",
       "department": "44",
@@ -596,6 +687,19 @@
       "origin": "datatourisme-vetted",
       "lat": 46.9038,
       "lon": 5.77146
+    },
+    {
+      "date": "2026-12-12",
+      "artist": "[CONCERT SOLIDAIRE] Le Père Noël est un rockeur #12",
+      "city": "Chalon-sur-Sa��ne",
+      "department": "71",
+      "venue": "",
+      "genre": "rock",
+      "source": "https://data.datatourisme.fr/6/a09d71d7-6427-3b11-b7bc-defc29b57926",
+      "tickets": "",
+      "origin": "datatourisme-vetted",
+      "lat": 46.77521,
+      "lon": 4.84555
     },
     {
       "date": "2026-12-12",
@@ -716,6 +820,19 @@
     },
     {
       "date": "2026-12-16",
+      "artist": "Ciné-Concert MONA KAZU",
+      "city": "Besan��on",
+      "department": "25",
+      "venue": "",
+      "genre": "indie",
+      "source": "https://data.datatourisme.fr/6/f5427b67-b28a-3dd7-8748-66b29b2fd44e",
+      "tickets": "",
+      "origin": "datatourisme-vetted",
+      "lat": 47.24187,
+      "lon": 6.0207
+    },
+    {
+      "date": "2026-12-16",
       "artist": "Concert Metal - Arkona, Seth et The Great Old Ones",
       "city": "Colmar",
       "department": "68",
@@ -819,6 +936,19 @@
       "lon": 5.04391
     },
     {
+      "date": "2026-12-17",
+      "artist": "Concert solidaire : Chorale participative + Let Kids Rock - Noël à Romans",
+      "city": "Romans-sur-Is��re",
+      "department": "26",
+      "venue": "",
+      "genre": "Rock",
+      "source": "https://data.datatourisme.fr/13/b255c7ea-4c94-3340-856d-57ef8fa9a21d",
+      "tickets": "",
+      "origin": "datatourisme-vetted",
+      "lat": 45.04342,
+      "lon": 5.04391
+    },
+    {
       "date": "2026-12-18",
       "artist": "Apéro-Concert | Boule",
       "city": "Saint-Aubin-de-Lanquais",
@@ -856,6 +986,19 @@
       "origin": "datatourisme-vetted",
       "lat": 43.49164,
       "lon": 4.96949
+    },
+    {
+      "date": "2026-12-18",
+      "artist": "Concert de Moon Sérénade chez Valley Bio",
+      "city": "Restign��",
+      "department": "37",
+      "venue": "",
+      "genre": "rock",
+      "source": "https://data.datatourisme.fr/15/1cd2a776-1c41-3095-a8ee-4cfe2760a042",
+      "tickets": "",
+      "origin": "datatourisme-vetted",
+      "lat": 47.28197,
+      "lon": 0.22872
     },
     {
       "date": "2026-12-18",
@@ -950,6 +1093,19 @@
     },
     {
       "date": "2026-12-19",
+      "artist": "Concert Dom-Dom Club",
+      "city": "Le Saint",
+      "department": "56",
+      "venue": "",
+      "genre": "Rock",
+      "source": "https://data.datatourisme.fr/38/09924b1d-28c7-3045-b97a-65ba1b8b1bdd",
+      "tickets": "",
+      "origin": "datatourisme-vetted",
+      "lat": 48.09022,
+      "lon": -3.56138
+    },
+    {
+      "date": "2026-12-19",
       "artist": "Concert Folk Blues",
       "city": "Janzé",
       "department": "35",
@@ -1028,8 +1184,34 @@
     },
     {
       "date": "2026-12-19",
+      "artist": "Marché et concert de Noël",
+      "city": "La Tagni��re",
+      "department": "71",
+      "venue": "",
+      "genre": "rock",
+      "source": "https://data.datatourisme.fr/6/4ad5e4cd-acdf-318f-9d74-ccdcfaa5f33e",
+      "tickets": "",
+      "origin": "datatourisme-vetted",
+      "lat": 46.78849,
+      "lon": 4.21606
+    },
+    {
+      "date": "2026-12-19",
       "artist": "Noël à Pont-l'Abbé - Déambulation Jahiner & animation",
       "city": "Pont-l'Abbé",
+      "department": "29",
+      "venue": "",
+      "genre": "rock",
+      "source": "https://data.datatourisme.fr/38/7010f870-785b-3e0e-8d76-ce80ab0f65da",
+      "tickets": "",
+      "origin": "datatourisme-vetted",
+      "lat": 47.86459,
+      "lon": -4.22204
+    },
+    {
+      "date": "2026-12-19",
+      "artist": "Noël à Pont-l'Abbé - Déambulation Jahiner & animation",
+      "city": "Pont-l'Abb��",
       "department": "29",
       "venue": "",
       "genre": "rock",
@@ -1105,6 +1287,19 @@
       "lon": 4.84563
     },
     {
+      "date": "2026-12-19",
+      "artist": "[Teuf à paillettes] Par.Sek + Païkan + Stereo Bom",
+      "city": "Chalon-sur-Sa��ne",
+      "department": "71",
+      "venue": "",
+      "genre": "punk",
+      "source": "https://data.datatourisme.fr/6/97c29c01-3901-3cca-8eef-a9b9f2544a2a",
+      "tickets": "",
+      "origin": "datatourisme-vetted",
+      "lat": 46.77524,
+      "lon": 4.84563
+    },
+    {
       "date": "2026-12-20",
       "artist": "Chant de Noël : \"Noël en Louisiane\" à Cornillon-Confoux",
       "city": "Cornillon-Confoux",
@@ -1134,6 +1329,19 @@
       "date": "2026-12-21",
       "artist": "Noël à Pont-l'Abbé - JuAnim & concert duo Heaven",
       "city": "Pont-l'Abbé",
+      "department": "29",
+      "venue": "",
+      "genre": "rock",
+      "source": "https://data.datatourisme.fr/38/121d81e1-d7aa-3459-8032-8f9378d3ec9c",
+      "tickets": "",
+      "origin": "datatourisme-vetted",
+      "lat": 47.86459,
+      "lon": -4.22204
+    },
+    {
+      "date": "2026-12-21",
+      "artist": "Noël à Pont-l'Abbé - JuAnim & concert duo Heaven",
+      "city": "Pont-l'Abb��",
       "department": "29",
       "venue": "",
       "genre": "rock",
@@ -1197,8 +1405,34 @@
     },
     {
       "date": "2026-12-31",
+      "artist": "Réveillon 2026 : Rock, fête, et gastronomie !",
+      "city": "Eymeux",
+      "department": "26",
+      "venue": "",
+      "genre": "Rock",
+      "source": "https://data.datatourisme.fr/13/baa295d4-2a9d-3848-a9af-f5543f6a7e5d",
+      "tickets": "",
+      "origin": "datatourisme-vetted",
+      "lat": 45.04878,
+      "lon": 5.16106
+    },
+    {
+      "date": "2026-12-31",
       "artist": "Réveillon à la Croisée à Lopérec.",
       "city": "Lopérec",
+      "department": "29",
+      "venue": "",
+      "genre": "Rock",
+      "source": "https://data.datatourisme.fr/38/fd41d217-3a7a-33fb-b854-856f6b14470d",
+      "tickets": "",
+      "origin": "datatourisme-vetted",
+      "lat": 48.27743,
+      "lon": -4.04829
+    },
+    {
+      "date": "2026-12-31",
+      "artist": "Réveillon à la Croisée à Lopérec.",
+      "city": "Lop��rec",
       "department": "29",
       "venue": "",
       "genre": "Rock",
@@ -1376,6 +1610,19 @@
       "origin": "datatourisme-vetted",
       "lat": 47.7502,
       "lon": 7.29412
+    },
+    {
+      "date": "2027-01-15",
+      "artist": "Concert de Both of Us chez Valley Bio",
+      "city": "Restign��",
+      "department": "37",
+      "venue": "",
+      "genre": "rock",
+      "source": "https://data.datatourisme.fr/15/4b74dffe-c299-3237-ab4a-82fe62f1dfe8",
+      "tickets": "",
+      "origin": "datatourisme-vetted",
+      "lat": 47.28197,
+      "lon": 0.22872
     },
     {
       "date": "2027-01-15",
@@ -1834,6 +2081,19 @@
     },
     {
       "date": "2027-01-30",
+      "artist": "Concert de Duet Rock Band chez Valley Bio",
+      "city": "Restign��",
+      "department": "37",
+      "venue": "",
+      "genre": "Rock",
+      "source": "https://data.datatourisme.fr/15/20cb15b6-0e1d-3e9a-94d3-629d4b404bda",
+      "tickets": "",
+      "origin": "datatourisme-vetted",
+      "lat": 47.28197,
+      "lon": 0.22872
+    },
+    {
+      "date": "2027-01-30",
       "artist": "Tribute Elvis – From Memphis to Madison Square Garden",
       "city": "La Roche-Posay",
       "department": "86",
@@ -2197,6 +2457,19 @@
       "lon": -3.55282
     },
     {
+      "date": "2027-02-19",
+      "artist": "Concert : Les garçons bouchers (rock)",
+      "city": "Quimperl��",
+      "department": "29",
+      "venue": "",
+      "genre": "rock",
+      "source": "https://data.datatourisme.fr/38/b36c5a82-5ca7-34df-861f-629a5ec10524",
+      "tickets": "",
+      "origin": "datatourisme-vetted",
+      "lat": 47.87063,
+      "lon": -3.55282
+    },
+    {
       "date": "2027-02-20",
       "artist": "Candlelight : hommage à Queen",
       "city": "Marseille 7e Arrondissement",
@@ -2234,6 +2507,19 @@
       "origin": "datatourisme-vetted",
       "lat": 48.07578,
       "lon": 7.37105
+    },
+    {
+      "date": "2027-02-25",
+      "artist": "[CONCERTS] Maquina. + 1ère Partie",
+      "city": "Chalon-sur-Sa��ne",
+      "department": "71",
+      "venue": "",
+      "genre": "Rock",
+      "source": "https://data.datatourisme.fr/6/5aac25cd-0e9b-390d-b1aa-793989a3de87",
+      "tickets": "",
+      "origin": "datatourisme-vetted",
+      "lat": 46.77519,
+      "lon": 4.84525
     },
     {
       "date": "2027-02-27",
@@ -2356,6 +2642,19 @@
       "date": "2027-03-06",
       "artist": "Aldebert",
       "city": "Besançon",
+      "department": "25",
+      "venue": "",
+      "genre": "rock",
+      "source": "https://data.datatourisme.fr/6/780063ca-ae21-3091-8e84-a9b1ad4bcf4b",
+      "tickets": "",
+      "origin": "datatourisme-vetted",
+      "lat": 47.2239,
+      "lon": 5.97919
+    },
+    {
+      "date": "2027-03-06",
+      "artist": "Aldebert",
+      "city": "Besan��on",
       "department": "25",
       "venue": "",
       "genre": "rock",
@@ -2626,6 +2925,19 @@
       "lon": 7.29412
     },
     {
+      "date": "2027-03-20",
+      "artist": "[CONCERTS] Pales + Treaks",
+      "city": "Chalon-sur-Sa��ne",
+      "department": "71",
+      "venue": "",
+      "genre": "Post-Punk",
+      "source": "https://data.datatourisme.fr/6/29156d3a-d6ce-37df-9165-f5b755a394aa",
+      "tickets": "",
+      "origin": "datatourisme-vetted",
+      "lat": 46.77521,
+      "lon": 4.84559
+    },
+    {
       "date": "2027-03-21",
       "artist": "Concert Eric Frasiak",
       "city": "Ruffey-sur-Seille",
@@ -2772,6 +3084,19 @@
       "date": "2027-04-03",
       "artist": "Légende Balavoine",
       "city": "Chalon-sur-Saône",
+      "department": "71",
+      "venue": "",
+      "genre": "Rock",
+      "source": "https://data.datatourisme.fr/6/88f14539-a087-33fc-97e4-3977abd2a41e",
+      "tickets": "",
+      "origin": "datatourisme-vetted",
+      "lat": 46.78667,
+      "lon": 4.859
+    },
+    {
+      "date": "2027-04-03",
+      "artist": "Légende Balavoine",
+      "city": "Chalon-sur-Sa��ne",
       "department": "71",
       "venue": "",
       "genre": "Rock",
@@ -3160,6 +3485,19 @@
     },
     {
       "date": "2027-05-21",
+      "artist": "Courts Of Chaos Festival - Heavy metal",
+      "city": "Ploz��vet",
+      "department": "29",
+      "venue": "",
+      "genre": "metal",
+      "source": "https://data.datatourisme.fr/38/a5e2fbe7-9551-3b32-a598-17206207409a",
+      "tickets": "",
+      "origin": "datatourisme-vetted",
+      "lat": 47.98555,
+      "lon": -4.41995
+    },
+    {
+      "date": "2027-05-21",
       "artist": "Les Cigales accueillent le Festival \"Le Bal de l'Imprononçable\"",
       "city": "Luxey",
       "department": "40",
@@ -3316,6 +3654,19 @@
     },
     {
       "date": "2027-06-21",
+      "artist": "Fête de la Musique à la Commanderie d'Arville",
+      "city": "Cou��tron-au-Perche",
+      "department": "41",
+      "venue": "",
+      "genre": "rock",
+      "source": "https://data.datatourisme.fr/15/cb8a5911-8435-3cb1-9cfa-360dfe720aa6",
+      "tickets": "",
+      "origin": "datatourisme-vetted",
+      "lat": 48.06382,
+      "lon": 0.94782
+    },
+    {
+      "date": "2027-06-21",
       "artist": "La fête de la musique",
       "city": "Arles",
       "department": "13",
@@ -3384,6 +3735,19 @@
       "date": "2027-07-09",
       "artist": "Festival Rock Land",
       "city": "Clohars-Carnoët",
+      "department": "29",
+      "venue": "",
+      "genre": "Rock",
+      "source": "https://data.datatourisme.fr/38/402f2840-c3d9-34ed-8fd0-af3843cc1880",
+      "tickets": "",
+      "origin": "datatourisme-vetted",
+      "lat": 47.76638,
+      "lon": -3.55041
+    },
+    {
+      "date": "2027-07-09",
+      "artist": "Festival Rock Land",
+      "city": "Clohars-Carno��t",
       "department": "29",
       "venue": "",
       "genre": "Rock",
@@ -3584,6 +3948,19 @@
       "date": "2027-12-10",
       "artist": "The 5 Rosies",
       "city": "Besançon",
+      "department": "25",
+      "venue": "",
+      "genre": "hard rock",
+      "source": "https://data.datatourisme.fr/6/825fd8e6-2513-3036-88b2-36e6b726a9d3",
+      "tickets": "",
+      "origin": "datatourisme-vetted",
+      "lat": 47.22263,
+      "lon": 5.98042
+    },
+    {
+      "date": "2027-12-10",
+      "artist": "The 5 Rosies",
+      "city": "Besan��on",
       "department": "25",
       "venue": "",
       "genre": "hard rock",
