@@ -1,57 +1,6 @@
 {
-  "updated": "2026-12-08T18:48:03.206199+00:00",
+  "updated": "2026-12-09T21:22:56.216556+00:00",
   "events": [
-    {
-      "date": "2026-12-08",
-      "artist": "Concert-spectacle | La Fête Farfelue du Monde Pointu",
-      "city": "Creil",
-      "department": "60",
-      "venue": "",
-      "genre": "punk",
-      "source": "https://data.datatourisme.fr/28/292789dc-d3df-3639-9500-c1605421a0b5",
-      "tickets": "",
-      "origin": "datatourisme-vetted",
-      "lat": 49.24677,
-      "lon": 2.47071
-    },
-    {
-      "date": "2026-12-08",
-      "artist": "FFF",
-      "city": "Nantes",
-      "department": "44",
-      "venue": "Stereolux",
-      "genre": "Rock / Funk",
-      "source": "",
-      "tickets": "",
-      "verified": true,
-      "id": 15546725
-    },
-    {
-      "date": "2026-12-08",
-      "artist": "Hors Loge - Vernissage de l'exposition de Rachel WERHUNG",
-      "city": "Najac",
-      "department": "12",
-      "venue": "",
-      "genre": "rock",
-      "source": "https://data.datatourisme.fr/31/bec1a706-53b3-3d75-8e88-1d695a23e017",
-      "tickets": "",
-      "origin": "datatourisme-vetted",
-      "lat": 44.21994,
-      "lon": 1.97969
-    },
-    {
-      "date": "2026-12-08",
-      "artist": "Les chants de Noël en Louisiane",
-      "city": "Marseille 8e Arrondissement",
-      "department": "13",
-      "venue": "",
-      "genre": "indie",
-      "source": "https://data.datatourisme.fr/58/223a0567-47ff-3d2f-9c44-60bfee190d86",
-      "tickets": "",
-      "origin": "datatourisme-vetted",
-      "lat": 43.3133,
-      "lon": 5.38486
-    },
     {
       "date": "2026-12-09",
       "artist": "Billie",
