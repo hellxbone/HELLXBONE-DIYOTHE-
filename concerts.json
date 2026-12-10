@@ -1,71 +1,6 @@
 {
-  "updated": "2026-12-10T02:56:11.585965+00:00",
+  "updated": "2026-12-10T23:08:52.568332+00:00",
   "events": [
-    {
-      "date": "2026-12-10",
-      "artist": "Chant de Noël : \"Noël en Louisiane\" à Bouc-Bel-Air",
-      "city": "Bouc-Bel-Air",
-      "department": "13",
-      "venue": "",
-      "genre": "indie",
-      "source": "https://data.datatourisme.fr/58/b3a19f92-23ee-3294-a536-0b9aec2d7ba6",
-      "tickets": "",
-      "origin": "datatourisme-vetted",
-      "lat": 43.45479,
-      "lon": 5.41892
-    },
-    {
-      "date": "2026-12-10",
-      "artist": "Jam session",
-      "city": "Gisors",
-      "department": "27",
-      "venue": "",
-      "genre": "Rock",
-      "source": "https://data.datatourisme.fr/30/8bea2294-8167-3e5d-a69c-1116d691d3e0",
-      "tickets": "",
-      "origin": "datatourisme-vetted",
-      "lat": 49.26328,
-      "lon": 1.78615
-    },
-    {
-      "date": "2026-12-10",
-      "artist": "LIN'DRUM ACOUSTIQUE ➤ @LESMARINSDEAUDOUCE ➤ RAMONVILLE",
-      "city": "Ramonville-Saint-Agne",
-      "department": "31",
-      "venue": "",
-      "genre": "Rock",
-      "source": "https://data.datatourisme.fr/33/f66cbd95-e29f-36cf-b345-196edda1d108",
-      "tickets": "",
-      "origin": "datatourisme-vetted",
-      "lat": 43.54957,
-      "lon": 1.48561
-    },
-    {
-      "date": "2026-12-10",
-      "artist": "So Floyd - From Pompeï to Pulse",
-      "city": "Lannion",
-      "department": "22",
-      "venue": "",
-      "genre": "rock",
-      "source": "https://data.datatourisme.fr/38/df4ca30b-fb9a-36fa-9784-8e55df1f2956",
-      "tickets": "",
-      "origin": "datatourisme-vetted",
-      "lat": 48.75847,
-      "lon": -3.46583
-    },
-    {
-      "date": "2026-12-10",
-      "artist": "Walid Ben Selim | Musique",
-      "city": "Fouesnant",
-      "department": "29",
-      "venue": "",
-      "genre": "rock",
-      "source": "https://data.datatourisme.fr/38/d80bf9e6-9e6a-346c-b133-482ea6c17ade",
-      "tickets": "",
-      "origin": "datatourisme-vetted",
-      "lat": 47.89528,
-      "lon": -4.01316
-    },
     {
       "date": "2026-12-11",
       "artist": "Augusta X les femmes s'en mêlent",
@@ -574,6 +509,19 @@
     },
     {
       "date": "2026-12-12",
+      "artist": "Repas et concert - Hors-Loge",
+      "city": "Najac",
+      "department": "12",
+      "venue": "",
+      "genre": "rock",
+      "source": "https://data.datatourisme.fr/31/c7d558af-4085-330b-a18e-2d78a2cefaab",
+      "tickets": "",
+      "origin": "datatourisme-vetted",
+      "lat": 44.21995,
+      "lon": 1.97967
+    },
+    {
+      "date": "2026-12-12",
       "artist": "Soirée Concert - la Cabane de Thorigné",
       "city": "Thorigné-d'Anjou",
       "department": "49",
@@ -714,6 +662,19 @@
       "origin": "datatourisme-vetted",
       "lat": 48.66748,
       "lon": -4.37179
+    },
+    {
+      "date": "2026-12-15",
+      "artist": "Concert rock \"Punk à chats\"",
+      "city": "Tresses",
+      "department": "33",
+      "venue": "",
+      "genre": "rock",
+      "source": "https://data.datatourisme.fr/23/7fd6fd14-0aa9-3e05-acc0-cca63f2da798",
+      "tickets": "",
+      "origin": "datatourisme-vetted",
+      "lat": 44.84676,
+      "lon": -0.46686
     },
     {
       "date": "2026-12-15",
@@ -1650,6 +1611,19 @@
       "origin": "datatourisme-vetted",
       "lat": 49.89905,
       "lon": 2.27528
+    },
+    {
+      "date": "2027-01-16",
+      "artist": "Concert | Au P'tit Chat Noir",
+      "city": "Bergerac",
+      "department": "24",
+      "venue": "",
+      "genre": "rock",
+      "source": "https://data.datatourisme.fr/23/9dcd247d-2381-3f23-8e08-ac3c4de78c27",
+      "tickets": "",
+      "origin": "datatourisme-vetted",
+      "lat": 44.86489,
+      "lon": 0.49398
     },
     {
       "date": "2027-01-16",
@@ -3460,6 +3434,19 @@
       "lon": -3.5473
     },
     {
+      "date": "2027-05-12",
+      "artist": "LA CHORALE FAIT SON SHOW",
+      "city": "Bruguières",
+      "department": "31",
+      "venue": "",
+      "genre": "Rock",
+      "source": "https://data.datatourisme.fr/33/ae31ff01-30e9-38cb-9f12-7e7697f17785",
+      "tickets": "",
+      "origin": "datatourisme-vetted",
+      "lat": 43.73178,
+      "lon": 1.40686
+    },
+    {
       "date": "2027-05-14",
       "artist": "Festival Art Rock",
       "city": "Saint-Brieuc",
@@ -3720,6 +3707,19 @@
       "lon": 4.62689
     },
     {
+      "date": "2027-06-30",
+      "artist": "FESTIVAL DE TOULOUSE",
+      "city": "Toulouse",
+      "department": "31",
+      "venue": "",
+      "genre": "rock",
+      "source": "https://data.datatourisme.fr/33/2d7bb81b-1e4f-3981-9ca2-95b8ee86c48e",
+      "tickets": "",
+      "origin": "datatourisme-vetted",
+      "lat": 43.60463,
+      "lon": 1.4442
+    },
+    {
       "date": "2027-07-01",
       "artist": "Jam Session – cinqtrois",
       "city": "Laval",
@@ -3838,6 +3838,19 @@
       "origin": "datatourisme-vetted",
       "lat": 48.66584,
       "lon": -4.21374
+    },
+    {
+      "date": "2027-08-06",
+      "artist": "Festival métal \"Bourg D'Hell\"",
+      "city": "Bourg",
+      "department": "33",
+      "venue": "",
+      "genre": "métal",
+      "source": "https://data.datatourisme.fr/23/6e5c17e9-1e2f-3898-95d0-62165cbe4c2a",
+      "tickets": "",
+      "origin": "datatourisme-vetted",
+      "lat": 45.03973,
+      "lon": -0.5612
     },
     {
       "date": "2027-08-19",
