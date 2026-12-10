@@ -1,58 +1,6 @@
 {
-  "updated": "2026-12-10T02:55:36.650Z",
+  "updated": "2026-12-10T02:56:11.585965+00:00",
   "events": [
-    {
-      "date": "2026-12-09",
-      "artist": "Billie",
-      "city": "Dijon",
-      "department": "21",
-      "venue": "",
-      "genre": "rock",
-      "source": "https://data.datatourisme.fr/6/fdc1afd2-1d46-370b-a93b-9c49c8b548de",
-      "tickets": "",
-      "origin": "datatourisme-vetted",
-      "lat": 47.3238,
-      "lon": 5.03861
-    },
-    {
-      "date": "2026-12-09",
-      "artist": "CINÉ CONCERT : MÉNILMONTANT & BRUMES D'AUTOMNE",
-      "city": "Tournefeuille",
-      "department": "31",
-      "venue": "",
-      "genre": "indie",
-      "source": "https://data.datatourisme.fr/33/f91edd84-4be1-3890-b6ea-cffd60b39a89",
-      "tickets": "",
-      "origin": "datatourisme-vetted",
-      "lat": 43.58316,
-      "lon": 1.34565
-    },
-    {
-      "date": "2026-12-09",
-      "artist": "FFF + Howlin'Jaws",
-      "city": "Brest",
-      "department": "29",
-      "venue": "",
-      "genre": "rock",
-      "source": "https://data.datatourisme.fr/38/6b0388fe-f2a6-3ce8-9046-6703b1331c90",
-      "tickets": "",
-      "origin": "datatourisme-vetted",
-      "lat": 48.38474,
-      "lon": -4.48191
-    },
-    {
-      "date": "2026-12-09",
-      "artist": "Ão",
-      "city": "Tourcoing",
-      "department": "59",
-      "venue": "",
-      "genre": "rock",
-      "source": "https://data.datatourisme.fr/28/a7bdcc52-c983-315d-a7ff-369197f7167f",
-      "tickets": "",
-      "origin": "datatourisme-vetted",
-      "lat": 50.72483,
-      "lon": 3.15495
-    },
     {
       "date": "2026-12-10",
       "artist": "Chant de Noël : \"Noël en Louisiane\" à Bouc-Bel-Air",
@@ -65,6 +13,19 @@
       "origin": "datatourisme-vetted",
       "lat": 43.45479,
       "lon": 5.41892
+    },
+    {
+      "date": "2026-12-10",
+      "artist": "Jam session",
+      "city": "Gisors",
+      "department": "27",
+      "venue": "",
+      "genre": "Rock",
+      "source": "https://data.datatourisme.fr/30/8bea2294-8167-3e5d-a69c-1116d691d3e0",
+      "tickets": "",
+      "origin": "datatourisme-vetted",
+      "lat": 49.26328,
+      "lon": 1.78615
     },
     {
       "date": "2026-12-10",
@@ -445,6 +406,19 @@
     },
     {
       "date": "2026-12-12",
+      "artist": "Concert caritatif Stone Coyote et Repris de Justesse",
+      "city": "Martigues",
+      "department": "13",
+      "venue": "",
+      "genre": "rock",
+      "source": "https://data.datatourisme.fr/58/c4248186-4952-32bd-8f06-9f178cee30b1",
+      "tickets": "",
+      "origin": "datatourisme-vetted",
+      "lat": 43.40852,
+      "lon": 5.05371
+    },
+    {
+      "date": "2026-12-12",
       "artist": "Concert de Fuzz Rock",
       "city": "Saint-Affrique",
       "department": "12",
@@ -600,6 +574,19 @@
     },
     {
       "date": "2026-12-12",
+      "artist": "Soirée Concert - la Cabane de Thorigné",
+      "city": "Thorigné-d'Anjou",
+      "department": "49",
+      "venue": "",
+      "genre": "rock",
+      "source": "https://data.datatourisme.fr/49/85f48279-4cf4-3d2f-9b13-50c406010c92",
+      "tickets": "",
+      "origin": "datatourisme-vetted",
+      "lat": 47.63224,
+      "lon": -0.68897
+    },
+    {
+      "date": "2026-12-12",
       "artist": "Soirée Karaoké- L'Autre Bar Ailleurs",
       "city": "Marc��",
       "department": "49",
@@ -610,6 +597,19 @@
       "origin": "datatourisme-vetted",
       "lat": 47.5786,
       "lon": -0.32505
+    },
+    {
+      "date": "2026-12-12",
+      "artist": "Soirée spéciale Country et Concert \"Old Time Fiddle\"",
+      "city": "Gisors",
+      "department": "27",
+      "venue": "",
+      "genre": "rock",
+      "source": "https://data.datatourisme.fr/30/a1112a60-ec8c-3704-a42b-f39b43504271",
+      "tickets": "",
+      "origin": "datatourisme-vetted",
+      "lat": 49.26328,
+      "lon": 1.78615
     },
     {
       "date": "2026-12-12",
@@ -896,6 +896,19 @@
       "origin": "datatourisme-vetted",
       "lat": 44.7944,
       "lon": 0.59693
+    },
+    {
+      "date": "2026-12-18",
+      "artist": "Blues Brothers Tribute",
+      "city": "Marseille 9e Arrondissement",
+      "department": "13",
+      "venue": "",
+      "genre": "rock",
+      "source": "https://data.datatourisme.fr/58/0ebae1ec-bbd9-3252-bdb2-2c79bc5b7e07",
+      "tickets": "",
+      "origin": "datatourisme-vetted",
+      "lat": 43.268,
+      "lon": 5.40789
     },
     {
       "date": "2026-12-18",
@@ -1325,6 +1338,19 @@
       "origin": "datatourisme-vetted",
       "lat": 48.60639,
       "lon": -4.51088
+    },
+    {
+      "date": "2026-12-31",
+      "artist": "Nouvel an avec le collectif TBK",
+      "city": "Pornic",
+      "department": "44",
+      "venue": "",
+      "genre": "alternative",
+      "source": "https://data.datatourisme.fr/49/70fc4c12-19ca-3499-b5b7-f2e285fcce9f",
+      "tickets": "",
+      "origin": "datatourisme-vetted",
+      "lat": 47.12113,
+      "lon": -2.09266
     },
     {
       "date": "2026-12-31",
@@ -1822,6 +1848,19 @@
     },
     {
       "date": "2027-01-23",
+      "artist": "NUIT D'ENFER - concert Rock",
+      "city": "Montaigu-Vendée",
+      "department": "85",
+      "venue": "",
+      "genre": "Rock",
+      "source": "https://data.datatourisme.fr/49/a732630c-847c-3271-8d01-b18a862688fd",
+      "tickets": "",
+      "origin": "datatourisme-vetted",
+      "lat": 46.98203,
+      "lon": -1.32409
+    },
+    {
+      "date": "2027-01-23",
       "artist": "Tout le live 2027",
       "city": "Plabennec",
       "department": "29",
@@ -1975,6 +2014,19 @@
       "origin": "datatourisme-vetted",
       "lat": 43.54957,
       "lon": 1.48561
+    },
+    {
+      "date": "2027-01-29",
+      "artist": "La P’tite Fumée",
+      "city": "Châteaurenard",
+      "department": "13",
+      "venue": "",
+      "genre": "alternative",
+      "source": "https://data.datatourisme.fr/58/d296c9d6-a026-3b4f-b1dd-487515133d92",
+      "tickets": "",
+      "origin": "datatourisme-vetted",
+      "lat": 43.88611,
+      "lon": 4.8513
     },
     {
       "date": "2027-01-29",
@@ -2264,6 +2316,19 @@
     },
     {
       "date": "2027-02-12",
+      "artist": "CONCERT : THE POISONERS",
+      "city": "Saint-Père-en-Retz",
+      "department": "44",
+      "venue": "",
+      "genre": "rock",
+      "source": "https://data.datatourisme.fr/49/740679b6-95fa-390b-98e7-40a7f6d2d69d",
+      "tickets": "",
+      "origin": "datatourisme-vetted",
+      "lat": 47.20533,
+      "lon": -2.04228
+    },
+    {
+      "date": "2027-02-12",
       "artist": "Concert aux Docks : La Maison Tellier + Marty",
       "city": "Cahors",
       "department": "46",
@@ -2406,6 +2471,19 @@
       "lon": -3.55282
     },
     {
+      "date": "2027-02-19",
+      "artist": "Felhur x Andro",
+      "city": "Châteaurenard",
+      "department": "13",
+      "venue": "",
+      "genre": "rock",
+      "source": "https://data.datatourisme.fr/58/21334a9d-5d53-3bb4-9c15-35049dd588d0",
+      "tickets": "",
+      "origin": "datatourisme-vetted",
+      "lat": 43.88611,
+      "lon": 4.8513
+    },
+    {
       "date": "2027-02-20",
       "artist": "Candlelight : hommage à Queen",
       "city": "Marseille 7e Arrondissement",
@@ -2456,6 +2534,19 @@
       "origin": "datatourisme-vetted",
       "lat": 46.77519,
       "lon": 4.84525
+    },
+    {
+      "date": "2027-02-26",
+      "artist": "Félix Radu",
+      "city": "Châteaurenard",
+      "department": "13",
+      "venue": "",
+      "genre": "rock",
+      "source": "https://data.datatourisme.fr/58/db8416e3-7719-3bc6-bce8-8bbf8c457f36",
+      "tickets": "",
+      "origin": "datatourisme-vetted",
+      "lat": 43.88441,
+      "lon": 4.85584
     },
     {
       "date": "2027-02-27",
