@@ -56,6 +56,11 @@ def normalize(event):
         title = str(event.get("artist") or "").strip()[:150]
         city = str(event.get("city") or "").strip()[:90]
         if not title or not city: return None
+        # Le concert du Grillen a été reporté au 9 mars 2027, au Noumatrouff.
+        # Bloquer cette occurrence, pas les autres dates de la tournée.
+        if (day == dt.date(2026, 12, 16) and city.casefold() == "colmar"
+                and str(event.get("source") or "").strip() == "https://data.datatourisme.fr/5/9100b689-5fa7-3b79-9aa7-4ce22d02e44b"):
+            return None
         source = str(event.get("source") or "").strip()
         if source and not source.startswith("https://"): source = ""
         ticket = str(event.get("tickets") or "").strip()
@@ -67,6 +72,8 @@ def normalize(event):
           "genre":str(event.get("genre") or "")[:100],
           "source":source,"tickets":ticket}
         if event.get("verified"):result["verified"]=True
+        time = str(event.get("time") or "")
+        if re.fullmatch(r"(?:[01]\d|2[0-3]):[0-5]\d", time): result["time"] = time
         if event.get("id"):result["id"]=event["id"]
         if event.get("origin")=="datatourisme-vetted":result["origin"]="datatourisme-vetted"
         lat,lon = event.get("lat"),event.get("lon")

@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-09T21:22:56.216556+00:00",
+  "updated": "2026-12-10T02:55:36.650Z",
   "events": [
     {
       "date": "2026-12-09",
@@ -779,19 +779,6 @@
       "origin": "datatourisme-vetted",
       "lat": 47.24187,
       "lon": 6.0207
-    },
-    {
-      "date": "2026-12-16",
-      "artist": "Concert Metal - Arkona, Seth et The Great Old Ones",
-      "city": "Colmar",
-      "department": "68",
-      "venue": "",
-      "genre": "Metal",
-      "source": "https://data.datatourisme.fr/5/9100b689-5fa7-3b79-9aa7-4ce22d02e44b",
-      "tickets": "",
-      "origin": "datatourisme-vetted",
-      "lat": 48.07568,
-      "lon": 7.37103
     },
     {
       "date": "2026-12-16",
@@ -2625,6 +2612,20 @@
       "origin": "datatourisme-vetted",
       "lat": 45.14487,
       "lon": 0.52669
+    },
+    {
+      "date": "2027-03-09",
+      "artist": "Arkona + Seth + The Great Old Ones",
+      "city": "Mulhouse",
+      "department": "68",
+      "venue": "Le Noumatrouff",
+      "genre": "Folk Metal / Black Metal",
+      "source": "https://www.headbang.eu/events/concert-folk-black-metal-arkona-the-great-old-ones-seth-noumatrouff-mulhouse-mars-2027/",
+      "tickets": "https://billetterie.seetickets.fr/arkona-seth-the-great-old-ones-concert-le-noumatrouff-mulhouse-09-mars-2027-css5-headbang-pg101-ri11970977.html",
+      "verified": true,
+      "time": "18:30",
+      "lat": 47.7615,
+      "lon": 7.33304
     },
     {
       "date": "2027-03-10",
