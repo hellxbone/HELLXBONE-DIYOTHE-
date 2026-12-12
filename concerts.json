@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-11T23:44:28.726010+00:00",
+  "updated": "2026-12-12T22:29:41.730036+00:00",
   "events": [
     {
       "date": "2026-12-12",
@@ -441,6 +441,19 @@
       "origin": "datatourisme-vetted",
       "lat": 48.66748,
       "lon": -4.37179
+    },
+    {
+      "date": "2026-12-15",
+      "artist": "Concert : Soirée TREMA - Les nouveaux talents du Jazz",
+      "city": "Salon-de-Provence",
+      "department": "13",
+      "venue": "",
+      "genre": "rock",
+      "source": "https://data.datatourisme.fr/58/b455dbd1-b4b9-3155-91e6-5ed6f62919e7",
+      "tickets": "",
+      "origin": "datatourisme-vetted",
+      "lat": 43.63951,
+      "lon": 5.08322
     },
     {
       "date": "2026-12-15",
