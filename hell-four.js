@@ -366,7 +366,8 @@ function open(){
  root.classList.add('hf-visible');
  render();
  refresh();
- state.timer=setInterval(()=>{if(!document.hidden)refresh(true)},12000);
+ // Les coups distants arrivent bien plus vite que l'ancien rafraîchissement de 12 secondes.
+ state.timer=setInterval(()=>{if(!document.hidden)refresh(true)},1800);
 }
 function close(){
  if(!state.open)return;
@@ -412,6 +413,16 @@ async function onClick(e){
   state.waiting=true;
   try{
    const col=Number(action.dataset.col);
+   // Affichage optimiste du coup : ne pas attendre la réponse du serveur.
+   const optimistic=g.board.slice();
+   let landed=false;
+   for(let row=5;row>=0;row--){
+    const cell=row*7+col;
+    if(!optimistic[cell]){optimistic[cell]=g.me_side;landed=true;break;}
+   }
+   if(!landed){state.waiting=false;toast('Colonne pleine.');return;}
+   state.data={...state.data,games:state.data.games.map(game=>game.id===g.id?{...g,board:optimistic,turn:3-g.me_side}:game)};
+   render();bip();
    const data=await request('move',{gameId:g.id,col});
    const next=data.games.find(x=>x.id===g.id);
    if(g.bot&&next){
@@ -420,14 +431,14 @@ async function onClick(e){
     state.data={...data,games:data.games.map(x=>x.id===g.id?{...g,board:interim,turn:3-g.me_side}:x)};
     render();bip();
     if(next.board.some((v,i)=>v!==interim[i])){await new Promise(resolve=>setTimeout(resolve,thinkDelay(interim)));if(state.open)bip();}
-   }else bip();
+   }
    state.data=data;
    state.error='';
    const updated=selectedGame();
    state.panel='play';
    render();
    if(state.open&&updated?.status==='done')eerieMusicBox();
-  }catch(err){toast(err.message||'Coup impossible.');}
+  }catch(err){state.data={...state.data,games:state.data.games.map(game=>game.id===g.id?g:game)};toast(err.message||'Coup impossible.');}
   finally{state.waiting=false;if(state.open)render();}
   return;
  }
