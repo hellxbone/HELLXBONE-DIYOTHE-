@@ -6,7 +6,7 @@ const W=320,H=540,PR=25,R=11,clamp=(n,a,b)=>Math.max(a,Math.min(b,n));
 const esc=v=>String(v??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const s={open:false,root:null,g:null,data:null,selected:null,loading:false,waiting:false,error:'',channel:null,channelId:null,subscribed:false,client:null,
  paddle:[{x:160,y:480,oldX:160},{x:160,y:60,oldX:160}],target:{x:160,y:480},other:{x:160,y:60},puck:{x:160,y:270,vx:150,vy:240},
- remote:null,seq:0,lastSeq:-1,remoteAt:0,lastInput:0,lastFrame:0,freezeUntil:0,scoreBusy:false,paused:false,raf:0,last:0,timer:null,context:null,oldOverflow:''};
+ remote:null,seq:0,lastSeq:-1,remoteAt:0,lastInput:0,lastFrame:0,freezeUntil:0,scoreBusy:false,paused:false,guestReady:false,guestSeen:0,lastHeartbeat:0,raf:0,last:0,timer:null,context:null,oldOverflow:''};
 function mount(){
  if(s.root)return;
  const root=document.createElement('div');root.id='hell-air-root';
@@ -46,15 +46,17 @@ async function rpc(action='lobby',opts={}){
  }finally{clearTimeout(timeout)}
 }
 function choose(data){
- if(s.selected){const found=data.games?.find(g=>g.id===s.selected);if(found)return found}
- return data.games?.find(g=>g.status==='active')||null;
+ if(s.selected){const found=data.games?.find(g=>g.id===s.selected);if(found&&found.status==='active')return found}
+ const active=data.games?.find(g=>g.status==='active');if(active)return active;
+ if(s.selected)return data.games?.find(g=>g.id===s.selected)||null;
+ return null;
 }
 function reset(){
  s.paddle=[{x:160,y:480,oldX:160},{x:160,y:60,oldX:160}];
  s.puck={x:160,y:270,vx:150,vy:240};
  s.target=s.g?.me_side===2?{x:160,y:60}:{x:160,y:480};
  s.other={x:160,y:60};s.remote=null;s.seq=0;s.lastSeq=-1;
- s.freezeUntil=performance.now()+800;s.scoreBusy=false;s.paused=false;
+ s.freezeUntil=performance.now()+800;s.scoreBusy=false;s.paused=false;s.guestReady=false;s.guestSeen=0;
 }
 function apply(data){
  const old=s.g?.id;
@@ -115,7 +117,7 @@ function library(){
  if(window.__hellAirLibrary)return window.__hellAirLibrary;
  window.__hellAirLibrary=new Promise((resolve,reject)=>{
   const script=document.createElement('script');
-  script.src='https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.49.10/dist/umd/supabase.min.js';
+  script.src='https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.49.10';
   script.onload=()=>window.supabase?.createClient?resolve():reject(Error('Module temps réel indisponible'));
   script.onerror=()=>reject(Error('Connexion temps réel impossible'));
   document.head.appendChild(script);
@@ -140,7 +142,7 @@ function connect(gameId){
   s.channel=ch;
   ch.on('broadcast',{event:'paddle'},({payload})=>{
    if(s.g?.me_side!==1||!Number.isFinite(payload?.x)||!Number.isFinite(payload?.y))return;
-   s.other.x=clamp(payload.x,PR+4,W-PR-4);s.other.y=clamp(payload.y,PR+4,H/2-PR-6);
+   s.other.x=clamp(payload.x,PR+4,W-PR-4);s.other.y=clamp(payload.y,PR+4,H/2-PR-6);s.guestSeen=Date.now();s.guestReady=true;
   });
   ch.on('broadcast',{event:'frame'},({payload})=>{
    if(s.g?.me_side!==2||!payload||!Number.isInteger(payload.seq)||payload.seq<=s.lastSeq)return;
@@ -148,7 +150,7 @@ function connect(gameId){
    s.lastSeq=payload.seq;s.remote=p;s.remoteAt=performance.now();
    s.paddle[0].x=p[4];s.paddle[0].y=p[5];
   });
-  ch.on('broadcast',{event:'hello'},()=>{if(s.g?.me_side===1){s.lastFrame=0;sendFrame()}});
+  ch.on('broadcast',{event:'hello'},()=>{if(s.g?.me_side===1){s.guestReady=true;s.guestSeen=Date.now();s.lastFrame=0;sendFrame()}else if(s.g?.me_side===2){send('hello',{})}});
   ch.on('broadcast',{event:'goal'},()=>poll());
   ch.subscribe(name=>{
    if(s.channel!==ch)return;
@@ -192,7 +194,7 @@ function physics(dt,now){
  own.x=clamp(s.target.x,PR+4,W-PR-4);own.y=clamp(s.target.y,H/2+PR+6,H-PR-5);
  away.x+=(s.other.x-away.x)*clamp(dt*24,0,1);
  away.y+=(s.other.y-away.y)*clamp(dt*24,0,1);
- if(s.paused||s.scoreBusy||now<s.freezeUntil)return;
+ if(s.paused||s.scoreBusy||now<s.freezeUntil||!s.guestReady||Date.now()-s.guestSeen>4500)return;
  const p=s.puck,steps=Math.max(1,Math.ceil(dt/.008));
  for(let step=0;step<steps;step++){
   const h=dt/steps;p.x+=p.vx*h;p.y+=p.vy*h;
@@ -249,9 +251,11 @@ function frame(now){
  if(s.g?.status==='active'&&s.subscribed){
   if(s.g.me_side===1){
    physics(dt,now);
+   if(!s.guestReady||Date.now()-s.guestSeen>4500)status('En attente de l’autre joueur…');
    if(now-s.lastFrame>40){sendFrame();s.lastFrame=now}
   }else{
    s.paddle[1].x=s.target.x;s.paddle[1].y=s.target.y;
+   if(now-s.lastHeartbeat>900){s.lastHeartbeat=now;send('paddle',s.target)}
    if(s.remote){
     const t=clamp((now-s.remoteAt)/1000,0,.09);
     s.puck.x=clamp(s.remote[0]+s.remote[2]*t,R,W-R);
