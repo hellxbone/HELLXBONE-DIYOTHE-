@@ -9,6 +9,29 @@ let root=null;
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const id=()=>localStorage.getItem(DEVICE)||'';
 const GAME_KEY='hell-four-last-game';
+let liveClient=null,liveChannel=null;
+async function startRealtime(){
+ try{
+  if(typeof window.HellAir?.loadRealtime!=='function')return;
+  await window.HellAir.loadRealtime();
+  if(!state.open||liveChannel)return;
+  liveClient=window.supabase.createClient('https://ldibykpitjutratyqqax.supabase.co',KEY,{
+   auth:{persistSession:false,autoRefreshToken:false,detectSessionInUrl:false}
+  });
+  const channel=liveClient.channel('hell-four-notify',{config:{broadcast:{self:false,ack:false}}});
+  liveChannel=channel;
+  channel.on('broadcast',{event:'change'},()=>{
+   if(state.open&&!state.waiting)refresh(true);
+  }).subscribe();
+ }catch(_){/* Adaptive polling remains available when Realtime is blocked. */}
+}
+function notifyRealtime(){
+ try{liveChannel?.send({type:'broadcast',event:'change',payload:{id:state.selected}}).catch(()=>{});}catch(_){}
+}
+function stopRealtime(){
+ if(liveClient&&liveChannel)liveClient.removeChannel(liveChannel);
+ liveChannel=null;liveClient=null;
+}
 function uidOk(v){return /^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$/i.test(v);}
 function online(p){return p==='HELLX'||(state.data?.members||[]).some(m=>m.pseudo===p);}
 function available(g){return !!g&&(g.bot||online(g.opponent));}
@@ -143,6 +166,7 @@ async function run(action,options={},nextPanel=null){
   if(nextPanel!==null)state.panel=nextPanel;
   state.error='';
   apply(data);
+  notifyRealtime();
   if(action==='new' && state.open) eerieMusicBox();
  }catch(e){showError(e.message||'Une erreur est survenue.');}
  finally{state.waiting=false;if(state.open)render();}
@@ -368,12 +392,13 @@ function open(){
  refresh();
  // Les coups distants arrivent bien plus vite que l'ancien rafraîchissement de 12 secondes.
  state.timer=setInterval(()=>{if(!document.hidden)refresh(true)},1800);
+ startRealtime();
 }
 function close(){
  if(!state.open)return;
  state.open=false;
  window.HellxTelemetry?.gameEnd('HELL FOUR');
- clearInterval(state.timer);stopTicks();stopIntro();stopHellSfx();
+ clearInterval(state.timer);stopRealtime();stopTicks();stopIntro();stopHellSfx();
  clearTimeout(toast.timer);
  root.classList.remove('hf-visible');
  document.body.style.overflow=state.previousOverflow;
@@ -433,6 +458,7 @@ async function onClick(e){
     if(next.board.some((v,i)=>v!==interim[i])){await new Promise(resolve=>setTimeout(resolve,thinkDelay(interim)));if(state.open)bip();}
    }
    state.data=data;
+   notifyRealtime();
    state.error='';
    const updated=selectedGame();
    state.panel='play';
