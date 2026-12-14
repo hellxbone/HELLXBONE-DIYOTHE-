@@ -285,7 +285,7 @@ function close(){
 }
 document.addEventListener('click',e=>{if(e.target.closest('[data-hell-air-open]')){e.preventDefault();open()}});
 document.addEventListener('visibilitychange',()=>{if(s.open&&!document.hidden){s.last=performance.now();poll()}});
-window.HellAir={open,close};
+window.HellAir={open,close,loadRealtime:library};
 if(new URLSearchParams(location.search).get('game')==='hell-air'){
  if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',()=>setTimeout(open,150),{once:true});
  else setTimeout(open,150);
