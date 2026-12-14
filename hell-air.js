@@ -59,6 +59,7 @@ function reset(){
  s.freezeUntil=performance.now()+800;s.scoreBusy=false;s.paused=false;s.guestReady=false;s.guestSeen=0;
 }
 function apply(data){
+ if(s.g?.bot){s.data=data;return;}
  const old=s.g?.id;
  s.data=data;
  if(data.selected_game_id)s.selected=data.selected_game_id;
@@ -92,7 +93,7 @@ function render(){
   s.root.querySelector('.ha-enemy').textContent=g.opponent;
   s.root.querySelector('.ha-mine').textContent=s.data?.me||'MOI';
   s.root.querySelector('.ha-result').textContent=enemy+' — '+mine;
-  status(s.subscribed?'MATCH EN DIRECT — PREMIER À 7':'Connexion du duel…');
+  status(g.bot?'CONTRE HELLX — PREMIER À 7':s.subscribed?'MATCH EN DIRECT — PREMIER À 7':'Connexion du duel…');
   return;
  }
  const pending=s.data?.games?.filter(g=>g.status==='pending')||[],members=s.data?.members||[];
@@ -100,6 +101,8 @@ function render(){
  menu.innerHTML=(s.error?'<p class="ha-error">'+esc(s.error)+'</p>':'')
   +'<p>Défie un membre HELLXBONE. Glisse ton frappeur avec le doigt pour marquer 7 buts avant lui.</p>'
   +(pending.length?'<h3>DÉFIS EN ATTENTE</h3>'+pending.map(g=>'<div class="ha-row"><strong>'+esc(g.opponent)+'</strong>'+(g.me_side===2?'<span><button data-ha="accept" data-id="'+g.id+'">ACCEPTER</button> <button data-ha="decline" data-id="'+g.id+'">REFUSER</button></span>':'<small>Invitation envoyée</small>')+'</div>').join(''):'')
+  + '<button style="width:100%;margin:12px 0;background:#83e83d;color:#080808" data-ha="bot">JOUER CONTRE HELLX</button>'
+  + (s.g?.bot&&s.g.status==='done'?'<h3>'+ (s.g.score_a===7?'VICTOIRE !':'HELLX A GAGNÉ')+' — '+s.g.score_a+' : '+s.g.score_b+'</h3>':'')
   +'<h3>MEMBRES EN LIGNE ('+members.length+')</h3>'
   +(members.length?members.map(m=>'<div class="ha-row"><strong><i class="ha-dot"></i>'+esc(m.pseudo)+'</strong><button data-ha="new" data-opponent="'+esc(m.pseudo)+'">DÉFIER</button></div>').join(''):'<p>Aucun autre membre actuellement en ligne.</p>')
   +(done.length?'<h3>DERNIERS DUELS</h3>'+done.map(g=>'<div class="ha-row"><strong>'+esc(g.opponent)+'</strong><span>'+g.score_a+' – '+g.score_b+'</span></div>').join(''):'')
@@ -109,6 +112,8 @@ function status(text){const el=s.root?.querySelector('.ha-status');if(el)el.text
 function click(e){
  const b=e.target.closest('[data-ha]');if(!b)return;
  if(b.dataset.ha==='close'){close();return}
+ if(b.dataset.ha==='bot'){disconnect();s.g={id:'bot',bot:true,status:'active',me_side:1,opponent:'HELLX',score_a:0,score_b:0};reset();s.botSkill=Math.random();s.botNext=0;s.subscribed=true;render();return}
+ if(s.g?.bot){s.g=null;s.subscribed=false;}
  if(b.dataset.ha==='new'){action('new',{opponent:b.dataset.opponent});return}
  if(['accept','decline'].includes(b.dataset.ha)){s.selected=b.dataset.id;action(b.dataset.ha,{id:b.dataset.id})}
 }
@@ -166,6 +171,7 @@ function sendFrame(){
  send('frame',{seq:++s.seq,p:[p.x,p.y,p.vx,p.vy,s.paddle[0].x,s.paddle[0].y]});
 }
 function goal(side){
+ if(s.g?.bot){const g=s.g;if(g.status!=='active')return;g[side===1?'score_a':'score_b']++;if(Math.max(g.score_a,g.score_b)>=7){g.status='done';s.subscribed=false;window.HellxTelemetry?.gameResult('HELL AIR',g.score_a===7?'win':'loss');}s.puck={x:160,y:270,vx:(Math.random()>.5?1:-1)*145,vy:side===1?-230:230};s.freezeUntil=performance.now()+900;render();return;}
  if(s.scoreBusy||!s.g||s.g.me_side!==1)return;
  s.paused=true;s.scoreBusy=true;
  const id=s.g.id,a=s.g.score_a+(side===1?1:0),b=s.g.score_b+(side===2?1:0);
@@ -192,7 +198,8 @@ function physics(dt,now){
  const own=s.paddle[0],away=s.paddle[1];
  own.oldX=own.x;away.oldX=away.x;
  own.x=clamp(s.target.x,PR+4,W-PR-4);own.y=clamp(s.target.y,H/2+PR+6,H-PR-5);
- away.x+=(s.other.x-away.x)*clamp(dt*24,0,1);
+ if(s.g.bot){if(now>(s.botNext||0)){const p=s.puck;const skill=clamp(.65+(s.botSkill-.5)*.4+(s.g.score_a-s.g.score_b)*.035,.35,.9);s.botNext=now+100+(1-skill)*240;const error=(Math.random()-.5)*(1-skill)*180;s.other.x=clamp(p.x+(p.vy<0?p.vx*Math.max(0,(p.y-65)/Math.max(1,-p.vy))*.55:0)+error,29,291);s.other.y=p.y<220?clamp(p.y-30,30,225):65;}s.guestReady=true;s.guestSeen=Date.now();}
+ away.x+=(s.other.x-away.x)*clamp(dt*(s.g.bot?5:24),0,1);
  away.y+=(s.other.y-away.y)*clamp(dt*24,0,1);
  if(s.paused||s.scoreBusy||now<s.freezeUntil||!s.guestReady||Date.now()-s.guestSeen>4500)return;
  const p=s.puck,steps=Math.max(1,Math.ceil(dt/.008));
@@ -251,7 +258,7 @@ function frame(now){
  if(s.g?.status==='active'&&s.subscribed){
   if(s.g.me_side===1){
    physics(dt,now);
-   if(!s.guestReady||Date.now()-s.guestSeen>4500)status('En attente de l’autre joueur…');
+   if(!s.g.bot&&(!s.guestReady||Date.now()-s.guestSeen>4500))status('En attente de l’autre joueur…');
    if(now-s.lastFrame>40){sendFrame();s.lastFrame=now}
   }else{
    s.paddle[1].x=s.target.x;s.paddle[1].y=s.target.y;
