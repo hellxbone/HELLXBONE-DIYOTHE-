@@ -7,7 +7,7 @@ const GAME_KEY='hell-cannon-last-game';
 const uuid=/^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$/i;
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const clamp=(n,lo,hi)=>Math.max(lo,Math.min(hi,n));
-const S={open:false,loading:false,data:null,selected:null,panel:'lobby',error:'',hor:0,vert:0,power:50,timer:null,root:null,overflow:'',hit:null,hitTimer:null,previousInviteCount:0};
+const S={open:false,loading:false,fetching:false,epoch:0,data:null,selected:null,panel:'lobby',error:'',hor:0,vert:0,power:50,timer:null,root:null,overflow:'',hit:null,hitTimer:null,previousInviteCount:0};
 function member(){try{return localStorage.getItem(DEVICE)||''}catch{return ''}}
 async function api(action='lobby',opts={}){
  if(!uuid.test(member()))throw Error('Pseudo non connecté : retourne à l’accueil pour t’identifier.');
@@ -166,15 +166,15 @@ function apply(data,id){
  render();
 }
 async function refresh(silent=true){
- if(!S.open||S.loading||document.hidden)return;
- S.loading=true;
- try{const data=await api('lobby');if(S.open)apply(data)}
- catch(e){if(!silent){S.error=e.message;S.panel='error';render()}}
- finally{S.loading=false;if(S.open)render()}
+ if(!S.open||S.loading||S.fetching||document.hidden)return;
+ const epoch=S.epoch;S.fetching=true;
+ try{const data=await api('lobby');if(S.open&&epoch===S.epoch)apply(data)}
+ catch(e){if(!silent&&epoch===S.epoch){S.error=e.message;S.panel='error';render()}}
+ finally{S.fetching=false;if(S.open&&epoch===S.epoch)render()}
 }
 async function action(name,opts={},panelName){
  if(S.loading)return;
- S.loading=true;render();
+ S.epoch++;S.loading=true;render();
  try{
   const data=await api(name,opts);
   if(!S.open)return;
