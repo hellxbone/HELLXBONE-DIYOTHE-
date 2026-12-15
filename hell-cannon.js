@@ -41,12 +41,12 @@ function mount(){
  '<img class="hc-art" src="./hell-cannon.png" alt="Stand de tir gothique HELL CANNON, une cible fixe" draggable="false">'+
  '<button class="hc-quit" data-hc="close" aria-label="Quitter le jeu"></button>'+
  '<div class="hc-name left"></div><div class="hc-name right"></div><div class="hc-subtitle">TIR DE PRÉCISION</div>'+
- '<div class="hc-scoreline"></div><div class="hc-zoom"></div><div class="hc-weather"></div>'+
+ '<div class="hc-scoreline"></div><div class="hc-zoom"></div><div class="hc-weather"></div><div class="hc-reticle" aria-hidden="true"></div>'+
  '<button class="hc-cmd hc-up" data-hc="up" aria-label="Viser plus haut"></button>'+
  '<button class="hc-cmd hc-down" data-hc="down" aria-label="Viser plus bas"></button>'+
  '<button class="hc-cmd hc-left" data-hc="left" aria-label="Viser vers la gauche"></button>'+
  '<button class="hc-cmd hc-right" data-hc="right" aria-label="Viser vers la droite"></button>'+
- '<div class="hc-elevation"></div><div class="hc-drift"></div><div class="hc-angle"></div>'+
+ '<div class="hc-elevation"></div><div class="hc-drift"></div><div class="hc-angle"></div><div class="hc-elev-caption">VERTICAL</div><div class="hc-drift-caption">HORIZONTAL</div>'+
  '<input class="hc-power" type="range" min="0" max="100" step="1" value="50" aria-label="Puissance du canon">'+
  '<div class="hc-power-label"></div><div class="hc-ammo"></div><div class="hc-shots"></div>'+
  '<div class="hc-status"></div><button class="hc-fire" data-hc="fire" aria-label="Effectuer un tir">TIR</button>'+
@@ -77,6 +77,7 @@ function render(){
  r.querySelector('.hc-elevation').textContent=(S.vert>0?'+':'')+S.vert+'°';
  r.querySelector('.hc-drift').textContent=(S.hor>0?'+':'')+S.hor+'°';
  r.querySelector('.hc-angle').textContent=(45+S.vert)+'°';
+ const reticle=r.querySelector('.hc-reticle');reticle.style.left=(50+S.hor*.65)+'%';reticle.style.top=(46.3-S.vert*.45)+'%';
  r.querySelector('.hc-power-label').textContent='PUISSANCE '+S.power+' %';
  r.querySelector('.hc-power').value=String(S.power);
  r.querySelector('.hc-ammo').textContent=g?(5-shots(g,Number(g.me_side)))+'/5':'5/5';
@@ -103,7 +104,7 @@ function render(){
  r.querySelectorAll('.hc-cmd,.hc-fire,.hc-power').forEach(el=>{el.disabled=!enabled});
  r.querySelector('.hc-shade').hidden=S.panel==='play';
  const modal=r.querySelector('.hc-modal');modal.hidden=S.panel==='play';
- if(S.panel!=='play')modal.innerHTML=panel();
+ if(S.panel!=='play'){const scroll=modal.scrollTop;modal.innerHTML=panel();modal.scrollTop=scroll;}
 }
 function row(name,button,action,attrs=''){
  return '<div class="hc-row"><strong><span class="hc-dot"></span>'+esc(name)+'</strong><button class="hc-action" data-hc="'+action+'" '+attrs+'>'+button+'</button></div>';
