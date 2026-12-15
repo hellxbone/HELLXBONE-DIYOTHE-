@@ -1,0 +1,56 @@
+
+#hell-cannon-root{position:fixed;inset:0;z-index:2147483420;background:#000;display:none;align-items:center;justify-content:center;color:#fff;font-family:system-ui,Arial,sans-serif;overscroll-behavior:contain}
+#hell-cannon-root.hc-open{display:flex}
+#hell-cannon-root *{box-sizing:border-box}
+#hell-cannon-root .hc-stage{position:relative;width:min(100vw,calc(100dvh * .6666667),680px);aspect-ratio:2/3;background:#010301;container-type:inline-size;overflow:hidden;isolation:isolate}
+#hell-cannon-root .hc-art{position:absolute;inset:0;width:100%;height:100%;object-fit:fill;user-select:none;pointer-events:none}
+#hell-cannon-root button{font-family:inherit;cursor:pointer;touch-action:manipulation}
+#hell-cannon-root button:focus-visible,#hell-cannon-root input:focus-visible{outline:2px solid white;outline-offset:1px}
+#hell-cannon-root button:disabled{opacity:.45;cursor:default}
+#hell-cannon-root .hc-quit{position:absolute;left:89%;top:0;width:11%;height:6%;border:0;background:transparent;z-index:11}
+#hell-cannon-root .hc-name{position:absolute;top:15.2%;width:17%;height:5.1%;display:flex;align-items:center;justify-content:center;text-align:center;overflow:hidden;font-weight:900;font-size:clamp(10px,3.8cqw,21px);line-height:1.04;text-shadow:1px 2px 3px #000}
+#hell-cannon-root .hc-name.left{left:2.4%}
+#hell-cannon-root .hc-name.right{right:2.2%}
+#hell-cannon-root .hc-subtitle{position:absolute;left:26%;top:17.3%;width:48%;height:4.7%;display:flex;align-items:center;justify-content:center;font-size:clamp(11px,3.3cqw,20px);color:#abff72;font-weight:900;text-align:center;text-shadow:0 2px 3px #000}
+#hell-cannon-root .hc-scoreline{position:absolute;left:23%;top:23%;width:52%;height:3.1%;text-align:center;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;font-size:clamp(9px,2.7cqw,16px);font-weight:900;color:#d9ffca;text-shadow:0 2px 4px #000}
+#hell-cannon-root .hc-zoom{position:absolute;left:63%;top:23.6%;width:32%;height:12.4%;overflow:hidden;pointer-events:none}
+#hell-cannon-root .hc-impact{position:absolute;width:3.5%;height:5.5%;min-width:5px;min-height:5px;border-radius:50%;background:#76ff3b;border:1px solid #fff;box-shadow:0 0 0 2px #001700,0 0 10px 4px #8dff50;transform:translate(-50%,-50%);animation:hc-impact .6s ease-out}
+#hell-cannon-root .hc-impact.bot{background:#ff4c34;box-shadow:0 0 5px 3px #ff5127}
+@keyframes hc-impact{from{transform:translate(-50%,-50%) scale(3);opacity:.2}to{transform:translate(-50%,-50%) scale(1);opacity:1}}
+#hell-cannon-root .hc-impact-label{position:absolute;bottom:2%;left:0;right:0;text-align:center;font-weight:900;font-size:clamp(9px,2.9cqw,18px);color:#ccff92;text-shadow:0 1px 3px #000,0 0 8px #000}
+#hell-cannon-root .hc-weather{position:absolute;left:72.4%;top:41.5%;width:25%;height:13%;font-size:clamp(8px,2.2cqw,14px);line-height:1.55;font-weight:750;color:#edffdc;text-shadow:0 1px 2px #000;display:flex;flex-direction:column;justify-content:space-around;overflow:hidden}
+#hell-cannon-root .hc-weather strong{color:#a7ff62}
+#hell-cannon-root .hc-cmd{position:absolute;border:0;background:transparent;z-index:4;padding:0}
+#hell-cannon-root .hc-up{left:4%;top:66.7%;width:10%;height:3.8%}
+#hell-cannon-root .hc-down{left:4%;top:70.5%;width:10%;height:3.7%}
+#hell-cannon-root .hc-left{left:67.2%;top:67.6%;width:10.4%;height:6%}
+#hell-cannon-root .hc-right{left:88.5%;top:67.6%;width:10.4%;height:6%}
+#hell-cannon-root .hc-elevation{position:absolute;left:14%;top:67.1%;width:18%;height:5%;display:grid;place-items:center;color:#b8ff6d;font-size:clamp(13px,5.1cqw,27px);font-weight:900;text-shadow:0 0 5px #000}
+#hell-cannon-root .hc-drift{position:absolute;left:77%;top:67.5%;width:12%;height:5.2%;display:grid;place-items:center;color:#b8ff6d;font-size:clamp(12px,4.6cqw,23px);font-weight:900;text-shadow:0 0 5px #000}
+#hell-cannon-root .hc-angle{position:absolute;left:6.5%;top:80.4%;width:19%;height:3.2%;display:grid;place-items:center;color:#d1ffa9;font-weight:900;font-size:clamp(11px,4cqw,22px)}
+#hell-cannon-root .hc-power{position:absolute;left:28%;top:79.5%;width:45%;height:5.1%;z-index:3;opacity:0;cursor:ew-resize}
+#hell-cannon-root .hc-power-label{position:absolute;left:31%;top:78.3%;width:39%;height:2%;text-align:center;color:#f1ffe5;font-size:clamp(9px,2.8cqw,15px);font-weight:900;text-shadow:0 1px 3px #000}
+#hell-cannon-root .hc-ammo{position:absolute;right:2.4%;top:79.4%;width:15%;height:4.2%;display:grid;place-items:center;color:#dbffad;font-size:clamp(12px,4.5cqw,25px);font-weight:900}
+#hell-cannon-root .hc-fire{position:absolute;left:26%;top:86.6%;width:48%;height:11%;border:0;background:transparent;z-index:3;font-size:clamp(25px,9cqw,55px);font-weight:1000;color:#e3ffc4;text-shadow:0 2px 5px #000,0 0 11px #69e935}
+#hell-cannon-root .hc-fire:active{filter:brightness(1.7)}
+#hell-cannon-root .hc-shots{position:absolute;left:27%;top:58%;width:46%;min-height:4%;text-align:center;font-weight:800;font-size:clamp(10px,3.1cqw,18px);color:#c3ff95;text-shadow:0 2px 4px #000;pointer-events:none}
+#hell-cannon-root .hc-status{position:absolute;left:26%;top:61.5%;width:48%;height:3%;text-align:center;font-size:clamp(9px,2.8cqw,15px);font-weight:900;color:#fff;text-shadow:0 0 5px #000;pointer-events:none}
+#hell-cannon-root .hc-shade{position:absolute;inset:0;z-index:7;background:rgba(0,0,0,.60)}
+#hell-cannon-root .hc-modal{position:absolute;z-index:8;left:5%;right:5%;top:24%;bottom:12%;background:#071009f7;border:2px solid #8cff43;box-shadow:0 0 22px #55ff3770,inset 0 0 18px #204a0b;border-radius:13px;overflow:auto;overscroll-behavior:contain;padding:clamp(12px,3.7cqw,22px);scrollbar-color:#75ec40 #0b1307}
+#hell-cannon-root [hidden]{display:none!important}
+#hell-cannon-root .hc-modal h2{color:#a7ff65;font-size:clamp(17px,5cqw,24px);text-align:center;margin:0 0 9px}
+#hell-cannon-root .hc-modal p{font-size:clamp(12px,3.3cqw,15px);line-height:1.35;margin:8px 0}
+#hell-cannon-root .hc-row{display:flex;justify-content:space-between;align-items:center;gap:8px;padding:8px 0;border-bottom:1px solid #365a32;font-size:clamp(12px,3.1cqw,16px)}
+#hell-cannon-root .hc-dot{display:inline-block;width:9px;height:9px;margin-right:6px;border-radius:50%;background:#59ff38;box-shadow:0 0 6px #59ff38}
+#hell-cannon-root .hc-actions{display:grid;gap:8px;margin:9px 0}
+#hell-cannon-root .hc-action{border:1px solid #97ff5b;border-radius:8px;padding:11px 8px;background:#1a3a18;color:#f5fff0;font-size:clamp(12px,3.5cqw,16px);font-weight:900;min-height:43px}
+#hell-cannon-root .hc-action.secondary{background:#171c19;border-color:#78906c}
+#hell-cannon-root .hc-action.red{background:#44170f;border-color:#fe755b}
+#hell-cannon-root .hc-row strong{min-width:0;overflow-wrap:anywhere}
+#hell-cannon-root .hc-row .hc-action{min-height:36px;padding:8px}
+#hell-cannon-root .hc-table{width:100%;font-size:12px;border-collapse:collapse}
+#hell-cannon-root .hc-table td,#hell-cannon-root .hc-table th{border-bottom:1px solid #3c5836;padding:7px 3px;text-align:left}
+#hell-cannon-root .hc-hint{color:#bad0b2}
+#hell-cannon-root .hc-error{color:#ffa392}
+#hell-cannon-root .hc-toast{position:absolute;z-index:10;left:8%;right:8%;top:57%;background:#051406ef;border:1px solid #82ff40;padding:10px;border-radius:7px;text-align:center;font-size:clamp(12px,3.4cqw,18px);font-weight:800;pointer-events:none}
+[data-hell-cannon-open][data-invites]:not([data-invites="0"])::after{content:" (" attr(data-invites) " INVIT.)";color:#a6ff65}
