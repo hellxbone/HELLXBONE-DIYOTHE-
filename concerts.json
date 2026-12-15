@@ -1,58 +1,6 @@
 {
-  "updated": "2026-12-13T21:57:02.594412+00:00",
+  "updated": "2026-12-15T02:12:26.281789+00:00",
   "events": [
-    {
-      "date": "2026-12-13",
-      "artist": "Candlelight  : musiques de Noël",
-      "city": "Colmar",
-      "department": "68",
-      "venue": "",
-      "genre": "Rock",
-      "source": "https://data.datatourisme.fr/5/41bb2e04-dad3-39f6-9fe5-25d3320914aa",
-      "tickets": "",
-      "origin": "datatourisme-vetted",
-      "lat": 48.07894,
-      "lon": 7.35426
-    },
-    {
-      "date": "2026-12-13",
-      "artist": "Concert - Quic en Groigne",
-      "city": "Saint-Lunaire",
-      "department": "35",
-      "venue": "",
-      "genre": "rock",
-      "source": "https://data.datatourisme.fr/38/2c5795b3-e475-3c52-b5d8-e6be22df1192",
-      "tickets": "",
-      "origin": "datatourisme-vetted",
-      "lat": 48.6351,
-      "lon": -2.10778
-    },
-    {
-      "date": "2026-12-13",
-      "artist": "Concert avec The Wackids",
-      "city": "Biscarrosse",
-      "department": "40",
-      "venue": "",
-      "genre": "rock",
-      "source": "https://data.datatourisme.fr/23/db3ef941-45e6-3038-9ffd-13a23217f185",
-      "tickets": "",
-      "origin": "datatourisme-vetted",
-      "lat": 44.39466,
-      "lon": -1.16422
-    },
-    {
-      "date": "2026-12-13",
-      "artist": "Groupe Sheppa - Noël à Meneham",
-      "city": "Kerlouan",
-      "department": "29",
-      "venue": "",
-      "genre": "rock",
-      "source": "https://data.datatourisme.fr/38/8a6cde24-f2c6-302a-b714-40bfaf53bca9",
-      "tickets": "",
-      "origin": "datatourisme-vetted",
-      "lat": 48.66748,
-      "lon": -4.37179
-    },
     {
       "date": "2026-12-15",
       "artist": "Concert : Soirée TREMA - Les nouveaux talents du Jazz",
@@ -442,6 +390,19 @@
       "origin": "datatourisme-vetted",
       "lat": 43.21566,
       "lon": 5.53804
+    },
+    {
+      "date": "2026-12-19",
+      "artist": "Concert \"Sound'n Color Quartet\"",
+      "city": "Gisors",
+      "department": "27",
+      "venue": "",
+      "genre": "rock",
+      "source": "https://data.datatourisme.fr/30/824cd8f0-1e46-31b5-ad38-b8848a811f47",
+      "tickets": "",
+      "origin": "datatourisme-vetted",
+      "lat": 49.26328,
+      "lon": 1.78615
     },
     {
       "date": "2026-12-19",
@@ -2380,6 +2341,19 @@
       "origin": "datatourisme-vetted",
       "lat": 43.2965,
       "lon": 5.37199
+    },
+    {
+      "date": "2027-03-11",
+      "artist": "A CUP OF BLUES - COLIN JAMES *** ANNULE***",
+      "city": "Cholet",
+      "department": "49",
+      "venue": "",
+      "genre": "rock",
+      "source": "https://data.datatourisme.fr/49/d89c4174-a5dd-31ec-9d2e-a5bb07d93257",
+      "tickets": "",
+      "origin": "datatourisme-vetted",
+      "lat": 47.05871,
+      "lon": -0.88351
     },
     {
       "date": "2027-03-11",
