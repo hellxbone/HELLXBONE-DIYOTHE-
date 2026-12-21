@@ -1,45 +1,6 @@
 {
-  "updated": "2026-12-20T12:38:26.199498+00:00",
+  "updated": "2026-12-21T15:48:28.008763+00:00",
   "events": [
-    {
-      "date": "2026-12-20",
-      "artist": "Chant de Noël : \"Noël en Louisiane\" à Cornillon-Confoux",
-      "city": "Cornillon-Confoux",
-      "department": "13",
-      "venue": "",
-      "genre": "indie",
-      "source": "https://data.datatourisme.fr/58/41691ed7-9b1b-3088-b8ea-f74095f51d3b",
-      "tickets": "",
-      "origin": "datatourisme-vetted",
-      "lat": 43.5795,
-      "lon": 5.09321
-    },
-    {
-      "date": "2026-12-20",
-      "artist": "Comédie musicale MANIAFOLY -  Il était une fois Noël",
-      "city": "Hillion",
-      "department": "22",
-      "venue": "",
-      "genre": "rock",
-      "source": "https://data.datatourisme.fr/38/d2295352-3c18-3c9a-a64e-750c87026c62",
-      "tickets": "",
-      "origin": "datatourisme-vetted",
-      "lat": 48.51454,
-      "lon": -2.66682
-    },
-    {
-      "date": "2026-12-20",
-      "artist": "Fête de l'hiver",
-      "city": "Saint-Prix",
-      "department": "71",
-      "venue": "",
-      "genre": "rock",
-      "source": "https://data.datatourisme.fr/6/b692afce-f558-36a9-81ef-86db5227e190",
-      "tickets": "",
-      "origin": "datatourisme-vetted",
-      "lat": 46.95574,
-      "lon": 4.07201
-    },
     {
       "date": "2026-12-21",
       "artist": "Noël à Pont-l'Abbé - JuAnim & concert duo Heaven",
