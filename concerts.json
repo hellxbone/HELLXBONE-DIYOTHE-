@@ -1,32 +1,6 @@
 {
-  "updated": "2026-12-21T15:48:28.008763+00:00",
+  "updated": "2026-12-22T14:22:18.526416+00:00",
   "events": [
-    {
-      "date": "2026-12-21",
-      "artist": "Noël à Pont-l'Abbé - JuAnim & concert duo Heaven",
-      "city": "Pont-l'Abbé",
-      "department": "29",
-      "venue": "",
-      "genre": "rock",
-      "source": "https://data.datatourisme.fr/38/121d81e1-d7aa-3459-8032-8f9378d3ec9c",
-      "tickets": "",
-      "origin": "datatourisme-vetted",
-      "lat": 47.86459,
-      "lon": -4.22204
-    },
-    {
-      "date": "2026-12-21",
-      "artist": "Noël à Pont-l'Abbé - JuAnim & concert duo Heaven",
-      "city": "Pont-l'Abb��",
-      "department": "29",
-      "venue": "",
-      "genre": "rock",
-      "source": "https://data.datatourisme.fr/38/121d81e1-d7aa-3459-8032-8f9378d3ec9c",
-      "tickets": "",
-      "origin": "datatourisme-vetted",
-      "lat": 47.86459,
-      "lon": -4.22204
-    },
     {
       "date": "2026-12-26",
       "artist": "Concert Apéro Rock avec June",
