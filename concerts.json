@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-22T14:22:18.526416+00:00",
+  "updated": "2026-12-23T14:02:57.152141+00:00",
   "events": [
     {
       "date": "2026-12-26",
@@ -145,6 +145,19 @@
       "lon": -0.29927
     },
     {
+      "date": "2027-01-02",
+      "artist": "Mes Scènes by JOA",
+      "city": "Saumur",
+      "department": "49",
+      "venue": "",
+      "genre": "Rock",
+      "source": "https://data.datatourisme.fr/49/88fd46b3-308e-339b-8414-5cedf491e5cc",
+      "tickets": "",
+      "origin": "datatourisme-vetted",
+      "lat": 47.2621,
+      "lon": -0.07821
+    },
+    {
       "date": "2027-01-06",
       "artist": "ONE NIGHT OF QUEEN WEMBLEY 86",
       "city": "Narbonne",
@@ -211,6 +224,19 @@
     },
     {
       "date": "2027-01-09",
+      "artist": "Concert Samsara Echoes",
+      "city": "Le Grand-Pressigny",
+      "department": "37",
+      "venue": "",
+      "genre": "indie",
+      "source": "https://data.datatourisme.fr/15/8fcf4af8-2574-3110-956a-f1204335030a",
+      "tickets": "",
+      "origin": "datatourisme-vetted",
+      "lat": 46.92062,
+      "lon": 0.80332
+    },
+    {
+      "date": "2027-01-09",
       "artist": "Concert candlelight à la Cité du Train",
       "city": "Mulhouse",
       "department": "68",
@@ -247,6 +273,19 @@
       "origin": "datatourisme-vetted",
       "lat": 43.43858,
       "lon": 1.31329
+    },
+    {
+      "date": "2027-01-10",
+      "artist": "Concert Samsara Echoes",
+      "city": "Dolus-le-Sec",
+      "department": "37",
+      "venue": "",
+      "genre": "indie",
+      "source": "https://data.datatourisme.fr/15/0ad7e627-1473-3e3f-b5b2-ead442cc30d6",
+      "tickets": "",
+      "origin": "datatourisme-vetted",
+      "lat": 47.1648,
+      "lon": 0.89452
     },
     {
       "date": "2027-01-11",
@@ -614,6 +653,19 @@
     },
     {
       "date": "2027-01-23",
+      "artist": "Concert de STÖHT",
+      "city": "Lanildut",
+      "department": "29",
+      "venue": "",
+      "genre": "rock",
+      "source": "https://data.datatourisme.fr/38/bd7d8c9a-e894-3b39-ae5b-84ded94dc0f8",
+      "tickets": "",
+      "origin": "datatourisme-vetted",
+      "lat": 48.47339,
+      "lon": -4.7475
+    },
+    {
+      "date": "2027-01-23",
       "artist": "Concerts - Scardanelli et Sophie / La Raymonde / Les Gaillards d'en Face",
       "city": "Plédran",
       "department": "22",
@@ -809,6 +861,19 @@
     },
     {
       "date": "2027-01-29",
+      "artist": "Body Horror + Nerves",
+      "city": "Le Mans",
+      "department": "72",
+      "venue": "",
+      "genre": "post-punk",
+      "source": "https://data.datatourisme.fr/49/44ef02ec-3c47-3b76-bd79-664c6c1523bf",
+      "tickets": "",
+      "origin": "datatourisme-vetted",
+      "lat": 48.00743,
+      "lon": 0.19925
+    },
+    {
+      "date": "2027-01-29",
       "artist": "CONCERT : Johnny Jane - La Lune des Pirates",
       "city": "Amiens",
       "department": "80",
@@ -978,6 +1043,19 @@
     },
     {
       "date": "2027-01-31",
+      "artist": "Le Balancier de Pangée",
+      "city": "Langonnet",
+      "department": "56",
+      "venue": "",
+      "genre": "indie",
+      "source": "https://data.datatourisme.fr/38/036cbd6f-7f74-3379-ab01-95af38763e27",
+      "tickets": "",
+      "origin": "datatourisme-vetted",
+      "lat": 48.10471,
+      "lon": -3.49417
+    },
+    {
+      "date": "2027-01-31",
       "artist": "[COMPLET] Birds On A Wire - Concert Musiques Actuelles",
       "city": "Arc-et-Senans",
       "department": "25",
@@ -1118,6 +1196,19 @@
       "origin": "datatourisme-vetted",
       "lat": 48.58367,
       "lon": -3.83463
+    },
+    {
+      "date": "2027-02-06",
+      "artist": "Nuit du Métal #3",
+      "city": "Valence",
+      "department": "26",
+      "venue": "",
+      "genre": "Métal",
+      "source": "https://data.datatourisme.fr/13/ccbccec7-725d-31a8-8fbf-9c8855516d2a",
+      "tickets": "",
+      "origin": "datatourisme-vetted",
+      "lat": 44.9329,
+      "lon": 4.8919
     },
     {
       "date": "2027-02-09",
@@ -1313,6 +1404,19 @@
       "origin": "datatourisme-vetted",
       "lat": 43.03063,
       "lon": 0.62042
+    },
+    {
+      "date": "2027-02-16",
+      "artist": "SAMI GALBI",
+      "city": "Le Mans",
+      "department": "72",
+      "venue": "",
+      "genre": "alternative",
+      "source": "https://data.datatourisme.fr/49/7c1a631b-7d0f-3cd0-aeef-85e51c333411",
+      "tickets": "",
+      "origin": "datatourisme-vetted",
+      "lat": 48.00739,
+      "lon": 0.19899
     },
     {
       "date": "2027-02-17",
@@ -1746,6 +1850,19 @@
     },
     {
       "date": "2027-03-11",
+      "artist": "Concert - JusteNiels",
+      "city": "Saumur",
+      "department": "49",
+      "venue": "",
+      "genre": "rock",
+      "source": "https://data.datatourisme.fr/49/ce876348-b9e5-3400-a016-c5127881f40a",
+      "tickets": "",
+      "origin": "datatourisme-vetted",
+      "lat": 47.25946,
+      "lon": -0.0806
+    },
+    {
+      "date": "2027-03-11",
       "artist": "Concert – JusteNiels",
       "city": "Saumur",
       "department": "49",
@@ -1847,6 +1964,19 @@
       "origin": "datatourisme-vetted",
       "lat": 43.31047,
       "lon": 5.36656
+    },
+    {
+      "date": "2027-03-13",
+      "artist": "Jonathan Personne + Teenage Bed",
+      "city": "Brest",
+      "department": "29",
+      "venue": "",
+      "genre": "indie",
+      "source": "https://data.datatourisme.fr/38/6d233c61-f5e9-310a-9a20-774c4220f9e0",
+      "tickets": "",
+      "origin": "datatourisme-vetted",
+      "lat": 48.38474,
+      "lon": -4.48191
     },
     {
       "date": "2027-03-13",
@@ -1990,6 +2120,19 @@
       "origin": "datatourisme-vetted",
       "lat": 47.7502,
       "lon": 7.29412
+    },
+    {
+      "date": "2027-03-20",
+      "artist": "Maguy – We Are One",
+      "city": "Louzy",
+      "department": "79",
+      "venue": "",
+      "genre": "rock",
+      "source": "https://data.datatourisme.fr/23/3f0a3627-b114-3f86-a9bb-03b35b6ee56e",
+      "tickets": "",
+      "origin": "datatourisme-vetted",
+      "lat": 47.01264,
+      "lon": -0.1885
     },
     {
       "date": "2027-03-20",
@@ -2161,6 +2304,19 @@
       "lon": -1.33044
     },
     {
+      "date": "2027-04-02",
+      "artist": "Les fatals Picards",
+      "city": "Brest",
+      "department": "29",
+      "venue": "",
+      "genre": "rock",
+      "source": "https://data.datatourisme.fr/38/98b6898d-e375-33af-b8f7-120b2eeb0423",
+      "tickets": "",
+      "origin": "datatourisme-vetted",
+      "lat": 48.38457,
+      "lon": -4.4823
+    },
+    {
       "date": "2027-04-03",
       "artist": "Légende Balavoine",
       "city": "Chalon-sur-Saône",
@@ -2289,6 +2445,19 @@
       "origin": "datatourisme-vetted",
       "lat": 44.47757,
       "lon": 1.40269
+    },
+    {
+      "date": "2027-04-09",
+      "artist": "Ghinzu",
+      "city": "Brest",
+      "department": "29",
+      "venue": "",
+      "genre": "rock",
+      "source": "https://data.datatourisme.fr/38/926437db-80dd-3abb-b2da-26dca0cc3588",
+      "tickets": "",
+      "origin": "datatourisme-vetted",
+      "lat": 48.38457,
+      "lon": -4.4823
     },
     {
       "date": "2027-04-10",
@@ -2549,6 +2718,19 @@
       "origin": "datatourisme-vetted",
       "lat": 48.38705,
       "lon": -4.52061
+    },
+    {
+      "date": "2027-05-15",
+      "artist": "Les Intemporels chantent le rock Français",
+      "city": "Le Mans",
+      "department": "72",
+      "venue": "",
+      "genre": "rock",
+      "source": "https://data.datatourisme.fr/49/9c925b92-ec6e-3f70-af81-21c286a8e967",
+      "tickets": "",
+      "origin": "datatourisme-vetted",
+      "lat": 47.95609,
+      "lon": 0.22633
     },
     {
       "date": "2027-05-15",
@@ -2918,6 +3100,45 @@
       "lon": 4.3601
     },
     {
+      "date": "2027-07-20",
+      "artist": "Concerts de l'été \"Les Mardis de Plouescat\"",
+      "city": "Plouescat",
+      "department": "29",
+      "venue": "",
+      "genre": "rock",
+      "source": "https://data.datatourisme.fr/38/82047c43-9049-35f0-85a2-883fa22dcde4",
+      "tickets": "",
+      "origin": "datatourisme-vetted",
+      "lat": 48.66396,
+      "lon": -4.20948
+    },
+    {
+      "date": "2027-07-24",
+      "artist": "SALINE ROYALE LIVE avec SOPRANO, BIGFLO & OLI, TEDDYBEAR et GARÇON PRINTEMPS samedi 24 juillet 2027",
+      "city": "Arc-et-Senans",
+      "department": "25",
+      "venue": "",
+      "genre": "alternative",
+      "source": "https://data.datatourisme.fr/6/f4ad3551-0c9b-3920-bc52-4fe551d15f0a",
+      "tickets": "",
+      "origin": "datatourisme-vetted",
+      "lat": 47.0351,
+      "lon": 5.76731
+    },
+    {
+      "date": "2027-07-27",
+      "artist": "Concerts de l'été \"Les Mardis de Plouescat\"",
+      "city": "Plouescat",
+      "department": "29",
+      "venue": "",
+      "genre": "rock",
+      "source": "https://data.datatourisme.fr/38/d972e18e-56ed-3440-9f19-a5bc41061dbf",
+      "tickets": "",
+      "origin": "datatourisme-vetted",
+      "lat": 48.65824,
+      "lon": -4.17411
+    },
+    {
       "date": "2027-08-01",
       "artist": "Fête de la mer - Plouescat",
       "city": "Plouescat",
@@ -2931,6 +3152,19 @@
       "lon": -4.21374
     },
     {
+      "date": "2027-08-03",
+      "artist": "Concerts de l'été \"Les Mardis de Plouescat\"",
+      "city": "Plouescat",
+      "department": "29",
+      "venue": "",
+      "genre": "rock",
+      "source": "https://data.datatourisme.fr/38/cde502f6-acd4-36a2-9382-e30147400541",
+      "tickets": "",
+      "origin": "datatourisme-vetted",
+      "lat": 48.66341,
+      "lon": -4.21342
+    },
+    {
       "date": "2027-08-06",
       "artist": "Festival métal \"Bourg D'Hell\"",
       "city": "Bourg",
@@ -2942,6 +3176,32 @@
       "origin": "datatourisme-vetted",
       "lat": 45.03973,
       "lon": -0.5612
+    },
+    {
+      "date": "2027-08-10",
+      "artist": "Concerts de l'été \"Les Mardis de Plouescat\"",
+      "city": "Plouescat",
+      "department": "29",
+      "venue": "",
+      "genre": "rock",
+      "source": "https://data.datatourisme.fr/38/99a34792-575b-354d-9bcf-0605748b4d94",
+      "tickets": "",
+      "origin": "datatourisme-vetted",
+      "lat": 48.65783,
+      "lon": -4.17422
+    },
+    {
+      "date": "2027-08-17",
+      "artist": "Concerts de l'été \"Les Mardis de Plouescat\"",
+      "city": "Plouescat",
+      "department": "29",
+      "venue": "",
+      "genre": "rock",
+      "source": "https://data.datatourisme.fr/38/a69a3ab0-be16-374b-b6aa-d356b8f8e778",
+      "tickets": "",
+      "origin": "datatourisme-vetted",
+      "lat": 48.66396,
+      "lon": -4.20948
     },
     {
       "date": "2027-08-19",
@@ -3020,6 +3280,19 @@
       "origin": "datatourisme-vetted",
       "lat": 43.44646,
       "lon": 1.31728
+    },
+    {
+      "date": "2027-11-04",
+      "artist": "Jain",
+      "city": "Brest",
+      "department": "29",
+      "venue": "",
+      "genre": "rock",
+      "source": "https://data.datatourisme.fr/38/77151817-cf3c-3bb8-a530-f4f1cb1ae14a",
+      "tickets": "",
+      "origin": "datatourisme-vetted",
+      "lat": 48.38457,
+      "lon": -4.4823
     },
     {
       "date": "2027-11-13",
