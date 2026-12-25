@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-23T14:02:57.152141+00:00",
+  "updated": "2026-12-25T14:03:06.144258+00:00",
   "events": [
     {
       "date": "2026-12-26",
@@ -65,6 +65,19 @@
       "origin": "datatourisme-vetted",
       "lat": 48.60639,
       "lon": -4.51088
+    },
+    {
+      "date": "2026-12-31",
+      "artist": "Le Nouvel an du Crescent ! Orchestre Soul, pop, funk, rock + DJ Forty Five",
+      "city": "Mâcon",
+      "department": "71",
+      "venue": "",
+      "genre": "rock",
+      "source": "https://data.datatourisme.fr/6/b6fd80b6-ea5f-3f68-b64f-ed8f87cd1945",
+      "tickets": "",
+      "origin": "datatourisme-vetted",
+      "lat": 46.3044,
+      "lon": 4.83109
     },
     {
       "date": "2026-12-31",
@@ -210,6 +223,19 @@
       "lon": 1.48561
     },
     {
+      "date": "2027-01-08",
+      "artist": "Soirée Pop Rock au profit du Téléthon à Cassis",
+      "city": "Cassis",
+      "department": "13",
+      "venue": "",
+      "genre": "Rock",
+      "source": "https://data.datatourisme.fr/58/2cbf02c2-0bc4-3911-8c0d-de7e79f7e287",
+      "tickets": "",
+      "origin": "datatourisme-vetted",
+      "lat": 43.21339,
+      "lon": 5.53642
+    },
+    {
       "date": "2027-01-09",
       "artist": "Acid Arab (en live)",
       "city": "Marseille 6e Arrondissement",
@@ -221,6 +247,19 @@
       "origin": "datatourisme-vetted",
       "lat": 43.2942,
       "lon": 5.38351
+    },
+    {
+      "date": "2027-01-09",
+      "artist": "Concert Rock US",
+      "city": "Baron",
+      "department": "71",
+      "venue": "",
+      "genre": "Rock",
+      "source": "https://data.datatourisme.fr/6/52aa6355-17f0-3b3f-b654-a6304140b230",
+      "tickets": "",
+      "origin": "datatourisme-vetted",
+      "lat": 46.41604,
+      "lon": 4.3087
     },
     {
       "date": "2027-01-09",
@@ -471,6 +510,19 @@
     },
     {
       "date": "2027-01-16",
+      "artist": "Elliot Armen - Pop folk rock français",
+      "city": "Augan",
+      "department": "56",
+      "venue": "",
+      "genre": "rock",
+      "source": "https://data.datatourisme.fr/38/66be7c85-18cf-3323-ba41-aabfb55ba711",
+      "tickets": "",
+      "origin": "datatourisme-vetted",
+      "lat": 47.91869,
+      "lon": -2.27951
+    },
+    {
+      "date": "2027-01-16",
       "artist": "Rendre à César",
       "city": "Crozon",
       "department": "29",
@@ -585,6 +637,19 @@
       "origin": "datatourisme-vetted",
       "lat": 43.53006,
       "lon": 5.44171
+    },
+    {
+      "date": "2027-01-22",
+      "artist": "Concert Woody Wood Sheeper - SOFA",
+      "city": "Le Cellier",
+      "department": "44",
+      "venue": "",
+      "genre": "rock",
+      "source": "https://data.datatourisme.fr/49/70770575-f274-3ab4-ad48-c9c1760f11a2",
+      "tickets": "",
+      "origin": "datatourisme-vetted",
+      "lat": 47.3206,
+      "lon": -1.38138
     },
     {
       "date": "2027-01-22",
@@ -754,6 +819,19 @@
       "origin": "datatourisme-vetted",
       "lat": 43.29251,
       "lon": 5.36792
+    },
+    {
+      "date": "2027-01-24",
+      "artist": "Ma Région Virtuose 2027 - Choeur et musiciens du Conservatoire du Pays de Château Gontier",
+      "city": "Château-Gontier-sur-Mayenne",
+      "department": "53",
+      "venue": "",
+      "genre": "goth",
+      "source": "https://data.datatourisme.fr/49/2676cf70-152b-3f2f-b5a0-fe0c4d0c1058",
+      "tickets": "",
+      "origin": "datatourisme-vetted",
+      "lat": 47.82831,
+      "lon": -0.69677
     },
     {
       "date": "2027-01-26",
@@ -951,6 +1029,19 @@
       "lon": -3.84767
     },
     {
+      "date": "2027-01-29",
+      "artist": "Soirée Swing et Rock",
+      "city": "Yssingeaux",
+      "department": "43",
+      "venue": "",
+      "genre": "Rock",
+      "source": "https://data.datatourisme.fr/13/8ab825a0-d1ba-3d6a-b67c-385596969aa0",
+      "tickets": "",
+      "origin": "datatourisme-vetted",
+      "lat": 45.14158,
+      "lon": 4.12968
+    },
+    {
       "date": "2027-01-30",
       "artist": "Concert - Easy Cure, tribute to The Cure",
       "city": "Colmar",
@@ -1001,6 +1092,19 @@
       "origin": "datatourisme-vetted",
       "lat": 47.28197,
       "lon": 0.22872
+    },
+    {
+      "date": "2027-01-30",
+      "artist": "Oiseau tonnerre - Folk rock",
+      "city": "Augan",
+      "department": "56",
+      "venue": "",
+      "genre": "rock",
+      "source": "https://data.datatourisme.fr/38/9c925ed1-1d9f-372b-9a71-35c468865217",
+      "tickets": "",
+      "origin": "datatourisme-vetted",
+      "lat": 47.91869,
+      "lon": -2.27951
     },
     {
       "date": "2027-01-30",
@@ -1211,6 +1315,19 @@
       "lon": 4.8919
     },
     {
+      "date": "2027-02-08",
+      "artist": "Concert Deniz Tek Band - No jazz quartet - Dj Beer the Ber",
+      "city": "Marseille 6e Arrondissement",
+      "department": "13",
+      "venue": "",
+      "genre": "Rock",
+      "source": "https://data.datatourisme.fr/58/a72abf0b-2584-39d2-8c0e-6d0eba6fcd1d",
+      "tickets": "",
+      "origin": "datatourisme-vetted",
+      "lat": 43.29395,
+      "lon": 5.38651
+    },
+    {
       "date": "2027-02-09",
       "artist": "Pink Floyd The Dark Side of the Moon",
       "city": "Marseille 4e Arrondissement",
@@ -1326,6 +1443,19 @@
       "origin": "datatourisme-vetted",
       "lat": 44.44313,
       "lon": 1.43367
+    },
+    {
+      "date": "2027-02-12",
+      "artist": "Osabaz 842 & Walter Médor",
+      "city": "Cholet",
+      "department": "49",
+      "venue": "",
+      "genre": "rock",
+      "source": "https://data.datatourisme.fr/49/fff31b9a-a9a1-3b5b-af12-7295086cc998",
+      "tickets": "",
+      "origin": "datatourisme-vetted",
+      "lat": 47.06272,
+      "lon": -0.88091
     },
     {
       "date": "2027-02-12",
@@ -1536,6 +1666,19 @@
       "lon": 5.35894
     },
     {
+      "date": "2027-02-20",
+      "artist": "Concert - Lo Pailhes - Minuit dans l'autre monde",
+      "city": "Marseille 4e Arrondissement",
+      "department": "13",
+      "venue": "",
+      "genre": "rock",
+      "source": "https://data.datatourisme.fr/58/ac5d867c-b3dc-3e95-98a9-12790929b328",
+      "tickets": "",
+      "origin": "datatourisme-vetted",
+      "lat": 43.3062,
+      "lon": 5.4011
+    },
+    {
       "date": "2027-02-24",
       "artist": "Eveil musical avec Florian",
       "city": "Labouheyre",
@@ -1664,6 +1807,19 @@
       "origin": "datatourisme-vetted",
       "lat": 47.8135,
       "lon": -4.33799
+    },
+    {
+      "date": "2027-02-27",
+      "artist": "IMPARFAIT + FELHUR x ANDRO + EDGAR LA NUIT + SPARSE TV, 35 ans de Luciol, carte blanche aux bénévoles",
+      "city": "Mâcon",
+      "department": "71",
+      "venue": "",
+      "genre": "rock",
+      "source": "https://data.datatourisme.fr/6/1a096fda-a157-38b7-b721-55300f7e127f",
+      "tickets": "",
+      "origin": "datatourisme-vetted",
+      "lat": 46.30796,
+      "lon": 4.82935
     },
     {
       "date": "2027-02-27",
@@ -1807,6 +1963,19 @@
       "origin": "datatourisme-vetted",
       "lat": 45.14487,
       "lon": 0.52669
+    },
+    {
+      "date": "2027-03-06",
+      "artist": "Fills Monkey - Pocket Show",
+      "city": "Mâcon",
+      "department": "71",
+      "venue": "",
+      "genre": "rock",
+      "source": "https://data.datatourisme.fr/6/3b8be3f3-695d-3531-8d2d-154ad02ecc4c",
+      "tickets": "",
+      "origin": "datatourisme-vetted",
+      "lat": 46.30091,
+      "lon": 4.82541
     },
     {
       "date": "2027-03-09",
@@ -2136,6 +2305,19 @@
     },
     {
       "date": "2027-03-20",
+      "artist": "Saint patrick",
+      "city": "Pontchâteau",
+      "department": "44",
+      "venue": "",
+      "genre": "rock",
+      "source": "https://data.datatourisme.fr/49/26d3f95b-93af-3e57-9707-d338b5e2deb5",
+      "tickets": "",
+      "origin": "datatourisme-vetted",
+      "lat": 47.4377,
+      "lon": -2.09084
+    },
+    {
+      "date": "2027-03-20",
       "artist": "[CONCERTS] Pales + Treaks",
       "city": "Chalon-sur-Sa��ne",
       "department": "71",
@@ -2224,6 +2406,19 @@
       "origin": "datatourisme-vetted",
       "lat": 43.18063,
       "lon": 3.02333
+    },
+    {
+      "date": "2027-03-27",
+      "artist": "Amande",
+      "city": "Marseille 4e Arrondissement",
+      "department": "13",
+      "venue": "",
+      "genre": "alternative",
+      "source": "https://data.datatourisme.fr/58/505b468e-6ce8-31cd-baa8-12112711e163",
+      "tickets": "",
+      "origin": "datatourisme-vetted",
+      "lat": 43.30447,
+      "lon": 5.39396
     },
     {
       "date": "2027-03-27",
@@ -2422,6 +2617,19 @@
     },
     {
       "date": "2027-04-09",
+      "artist": "Bouss en concert - 2 dates !",
+      "city": "Marseille 4e Arrondissement",
+      "department": "13",
+      "venue": "",
+      "genre": "rock",
+      "source": "https://data.datatourisme.fr/58/3252219e-68ad-3745-a10f-f25e5649c30e",
+      "tickets": "",
+      "origin": "datatourisme-vetted",
+      "lat": 43.31534,
+      "lon": 5.40436
+    },
+    {
+      "date": "2027-04-09",
       "artist": "Concert - Wolfgang Valbrun",
       "city": "Landerneau",
       "department": "29",
@@ -2458,6 +2666,19 @@
       "origin": "datatourisme-vetted",
       "lat": 48.38457,
       "lon": -4.4823
+    },
+    {
+      "date": "2027-04-10",
+      "artist": "Bouss en concert - 2 dates !",
+      "city": "Marseille 4e Arrondissement",
+      "department": "13",
+      "venue": "",
+      "genre": "rock",
+      "source": "https://data.datatourisme.fr/58/3252219e-68ad-3745-a10f-f25e5649c30e",
+      "tickets": "",
+      "origin": "datatourisme-vetted",
+      "lat": 43.31534,
+      "lon": 5.40436
     },
     {
       "date": "2027-04-10",
@@ -2681,6 +2902,19 @@
       "lon": -3.5473
     },
     {
+      "date": "2027-05-08",
+      "artist": "NEON",
+      "city": "Marseille 7e Arrondissement",
+      "department": "13",
+      "venue": "",
+      "genre": "rock",
+      "source": "https://data.datatourisme.fr/58/02cfdf34-39f6-3890-b483-e286e076037a",
+      "tickets": "",
+      "origin": "datatourisme-vetted",
+      "lat": 43.29157,
+      "lon": 5.36176
+    },
+    {
       "date": "2027-05-12",
       "artist": "LA CHORALE FAIT SON SHOW",
       "city": "Bruguières",
@@ -2718,6 +2952,19 @@
       "origin": "datatourisme-vetted",
       "lat": 48.38705,
       "lon": -4.52061
+    },
+    {
+      "date": "2027-05-15",
+      "artist": "Deux Roches'N Roll",
+      "city": "Davayé",
+      "department": "71",
+      "venue": "",
+      "genre": "rock",
+      "source": "https://data.datatourisme.fr/6/394e7a1a-2428-3426-a42f-81d16ca7dc4e",
+      "tickets": "",
+      "origin": "datatourisme-vetted",
+      "lat": 46.36073,
+      "lon": 4.73471
     },
     {
       "date": "2027-05-15",
@@ -3046,6 +3293,19 @@
       "lon": 2.777
     },
     {
+      "date": "2027-07-04",
+      "artist": "PIXIES + première partie - Festival Les Nuits d'Istres 2027",
+      "city": "Istres",
+      "department": "13",
+      "venue": "",
+      "genre": "alternative",
+      "source": "https://data.datatourisme.fr/58/e24b5925-9dbd-32b5-9276-0b0524eb7fdb",
+      "tickets": "",
+      "origin": "datatourisme-vetted",
+      "lat": 43.51622,
+      "lon": 4.9846
+    },
+    {
       "date": "2027-07-09",
       "artist": "Festival Rock Land",
       "city": "Clohars-Carnoët",
@@ -3269,6 +3529,19 @@
       "lon": -4.52061
     },
     {
+      "date": "2027-10-09",
+      "artist": "The Beatles Symphony Club : the best beat",
+      "city": "Marseille 2e Arrondissement",
+      "department": "13",
+      "venue": "",
+      "genre": "rock",
+      "source": "https://data.datatourisme.fr/58/f2787a88-7442-37a2-9067-5db3d09974fc",
+      "tickets": "",
+      "origin": "datatourisme-vetted",
+      "lat": 43.31047,
+      "lon": 5.36656
+    },
+    {
       "date": "2027-10-15",
       "artist": "CATHERINE LARA",
       "city": "Muret",
@@ -3293,6 +3566,19 @@
       "origin": "datatourisme-vetted",
       "lat": 48.38457,
       "lon": -4.4823
+    },
+    {
+      "date": "2027-11-07",
+      "artist": "Sheila",
+      "city": "Marseille 2e Arrondissement",
+      "department": "13",
+      "venue": "",
+      "genre": "rock",
+      "source": "https://data.datatourisme.fr/58/8108a23e-bcd0-37ca-b6b6-eb23a05fbda6",
+      "tickets": "",
+      "origin": "datatourisme-vetted",
+      "lat": 43.31047,
+      "lon": 5.36656
     },
     {
       "date": "2027-11-13",
@@ -3359,6 +3645,19 @@
       "id": 3,
       "lat": 45.764,
       "lon": 4.8357
+    },
+    {
+      "date": "2027-12-07",
+      "artist": "Izïa",
+      "city": "Marseille 2e Arrondissement",
+      "department": "13",
+      "venue": "",
+      "genre": "rock",
+      "source": "https://data.datatourisme.fr/58/86dfad1b-abce-3743-90a5-f6af59f90380",
+      "tickets": "",
+      "origin": "datatourisme-vetted",
+      "lat": 43.31047,
+      "lon": 5.36656
     },
     {
       "date": "2027-12-08",
