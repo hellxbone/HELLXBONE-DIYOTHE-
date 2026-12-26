@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-25T14:03:06.144258+00:00",
+  "updated": "2026-12-26T13:27:52.016356+00:00",
   "events": [
     {
       "date": "2026-12-26",
@@ -171,6 +171,19 @@
       "lon": -0.07821
     },
     {
+      "date": "2027-01-05",
+      "artist": "ONE NIGHT OF QUEEN",
+      "city": "Toulouse",
+      "department": "31",
+      "venue": "",
+      "genre": "rock",
+      "source": "https://data.datatourisme.fr/33/63a078db-8ffd-3059-a4e2-f779530bcc9e",
+      "tickets": "",
+      "origin": "datatourisme-vetted",
+      "lat": 43.59826,
+      "lon": 1.40925
+    },
+    {
       "date": "2027-01-06",
       "artist": "ONE NIGHT OF QUEEN WEMBLEY 86",
       "city": "Narbonne",
@@ -302,6 +315,19 @@
     },
     {
       "date": "2027-01-09",
+      "artist": "INDEX – LA TOURNÉE 2027 | L’EMPREINTE DU ROCK ALGÉRIEN",
+      "city": "Toulouse",
+      "department": "31",
+      "venue": "",
+      "genre": "ROCK",
+      "source": "https://data.datatourisme.fr/33/f580627e-499b-3ad2-8cfe-72194e615d01",
+      "tickets": "",
+      "origin": "datatourisme-vetted",
+      "lat": 43.61196,
+      "lon": 1.43835
+    },
+    {
+      "date": "2027-01-09",
       "artist": "ROBERTO ALAGNA: CARUSO",
       "city": "Muret",
       "department": "31",
@@ -312,6 +338,19 @@
       "origin": "datatourisme-vetted",
       "lat": 43.43858,
       "lon": 1.31329
+    },
+    {
+      "date": "2027-01-09",
+      "artist": "SOIREE EMERGENCE – IMAO + ZELEZNA + LOE TIDE",
+      "city": "Toulouse",
+      "department": "31",
+      "venue": "",
+      "genre": "rock",
+      "source": "https://data.datatourisme.fr/33/1be23372-b364-3168-b0a6-bc2860734ae9",
+      "tickets": "",
+      "origin": "datatourisme-vetted",
+      "lat": 43.60594,
+      "lon": 1.42788
     },
     {
       "date": "2027-01-10",
@@ -377,6 +416,19 @@
       "origin": "datatourisme-vetted",
       "lat": 43.22152,
       "lon": 2.33977
+    },
+    {
+      "date": "2027-01-15",
+      "artist": "CONCERT ROCK MILITANT : LA BUCHE RÉFRACTAIRE",
+      "city": "Aspet",
+      "department": "31",
+      "venue": "",
+      "genre": "ROCK",
+      "source": "https://data.datatourisme.fr/33/34f73c66-5764-34eb-a3ce-53d2f12733dc",
+      "tickets": "",
+      "origin": "datatourisme-vetted",
+      "lat": 43.01446,
+      "lon": 0.80293
     },
     {
       "date": "2027-01-15",
@@ -484,6 +536,19 @@
     },
     {
       "date": "2027-01-16",
+      "artist": "Back to Wembley 1985",
+      "city": "Denain",
+      "department": "59",
+      "venue": "",
+      "genre": "rock",
+      "source": "https://data.datatourisme.fr/28/edfddc2e-9752-3a71-b087-a32364f2be22",
+      "tickets": "",
+      "origin": "datatourisme-vetted",
+      "lat": 50.32985,
+      "lon": 3.39037
+    },
+    {
+      "date": "2027-01-16",
       "artist": "CONCERT : Miossec - La Lune des Pirates",
       "city": "Amiens",
       "department": "80",
@@ -507,6 +572,19 @@
       "origin": "datatourisme-vetted",
       "lat": 44.86489,
       "lon": 0.49398
+    },
+    {
+      "date": "2027-01-16",
+      "artist": "Dîner-Concert AKA",
+      "city": "Les Lèves-et-Thoumeyragues",
+      "department": "33",
+      "venue": "",
+      "genre": "ROCK",
+      "source": "https://data.datatourisme.fr/23/c07647b8-0e7a-3c04-b7bd-8c35c6d18db5",
+      "tickets": "",
+      "origin": "datatourisme-vetted",
+      "lat": 44.79024,
+      "lon": 0.17504
     },
     {
       "date": "2027-01-16",
@@ -613,6 +691,19 @@
       "lon": 5.36792
     },
     {
+      "date": "2027-01-21",
+      "artist": "NAWEL BEN KRAIEM",
+      "city": "Toulouse",
+      "department": "31",
+      "venue": "",
+      "genre": "rock",
+      "source": "https://data.datatourisme.fr/33/c14999ac-8bdf-3afc-939b-05142b1f9710",
+      "tickets": "",
+      "origin": "datatourisme-vetted",
+      "lat": 43.5844,
+      "lon": 1.42761
+    },
+    {
       "date": "2027-01-22",
       "artist": "BALLS'N TITTYS ➤ @MARINSDEAUDOUCE ➤ RAMONVILLE",
       "city": "Ramonville-Saint-Agne",
@@ -637,6 +728,19 @@
       "origin": "datatourisme-vetted",
       "lat": 43.53006,
       "lon": 5.44171
+    },
+    {
+      "date": "2027-01-22",
+      "artist": "Concert Piano Rock",
+      "city": "Barbezieux-Saint-Hilaire",
+      "department": "16",
+      "venue": "",
+      "genre": "Rock",
+      "source": "https://data.datatourisme.fr/13/729e44bb-497e-3478-a14c-d832568ce327",
+      "tickets": "",
+      "origin": "datatourisme-vetted",
+      "lat": 45.47616,
+      "lon": -0.15765
     },
     {
       "date": "2027-01-22",
@@ -926,6 +1030,19 @@
     },
     {
       "date": "2027-01-29",
+      "artist": "Apéro concert avec Zéro talent et Lueur",
+      "city": "Colmar",
+      "department": "68",
+      "venue": "",
+      "genre": "punk",
+      "source": "https://data.datatourisme.fr/5/f4c37202-62f9-3782-b06d-4a89639787a8",
+      "tickets": "",
+      "origin": "datatourisme-vetted",
+      "lat": 48.07529,
+      "lon": 7.37062
+    },
+    {
+      "date": "2027-01-29",
       "artist": "Body Horror",
       "city": "Le Mans",
       "department": "72",
@@ -991,6 +1108,19 @@
     },
     {
       "date": "2027-01-29",
+      "artist": "H4RDCRUSHX + GIGIGI",
+      "city": "Toulouse",
+      "department": "31",
+      "venue": "",
+      "genre": "rock",
+      "source": "https://data.datatourisme.fr/33/f5765092-b21c-3d9c-93ae-2c9f63476f01",
+      "tickets": "",
+      "origin": "datatourisme-vetted",
+      "lat": 43.60594,
+      "lon": 1.42788
+    },
+    {
+      "date": "2027-01-29",
       "artist": "INSANE ELEMENT ➤ @MARINSDEAUDOUCE ➤ RAMONVILLE",
       "city": "Ramonville-Saint-Agne",
       "department": "31",
@@ -1040,6 +1170,32 @@
       "origin": "datatourisme-vetted",
       "lat": 45.14158,
       "lon": 4.12968
+    },
+    {
+      "date": "2027-01-29",
+      "artist": "Triggerfinger + 1ère partie",
+      "city": "Calais",
+      "department": "62",
+      "venue": "",
+      "genre": "rock",
+      "source": "https://data.datatourisme.fr/28/08b2c8e8-3933-3458-91fa-fc30f0687075",
+      "tickets": "",
+      "origin": "datatourisme-vetted",
+      "lat": 50.9494,
+      "lon": 1.88992
+    },
+    {
+      "date": "2027-01-30",
+      "artist": "Abys",
+      "city": "Gambsheim",
+      "department": "67",
+      "venue": "",
+      "genre": "Rock",
+      "source": "https://data.datatourisme.fr/5/4f459d52-87c8-380e-8833-02b51580174a",
+      "tickets": "",
+      "origin": "datatourisme-vetted",
+      "lat": 48.68612,
+      "lon": 7.88136
     },
     {
       "date": "2027-01-30",
@@ -1118,6 +1274,19 @@
       "origin": "datatourisme-vetted",
       "lat": 47.29832,
       "lon": 4.81872
+    },
+    {
+      "date": "2027-01-30",
+      "artist": "Soirée rock & blues au Millénium",
+      "city": "Haguenau",
+      "department": "67",
+      "venue": "",
+      "genre": "rock",
+      "source": "https://data.datatourisme.fr/5/a8b179b8-ea4d-33ca-a719-78e80d08e18f",
+      "tickets": "",
+      "origin": "datatourisme-vetted",
+      "lat": 48.81175,
+      "lon": 7.79441
     },
     {
       "date": "2027-01-30",
@@ -1261,6 +1430,19 @@
       "origin": "datatourisme-vetted",
       "lat": 47.38447,
       "lon": 0.70138
+    },
+    {
+      "date": "2027-02-05",
+      "artist": "Peaux-Bois-Métal. Festival Éclats de Musiques 2027",
+      "city": "Montauban",
+      "department": "82",
+      "venue": "",
+      "genre": "Métal",
+      "source": "https://data.datatourisme.fr/13/45a7c0cc-686a-3a51-a954-14232b88f915",
+      "tickets": "",
+      "origin": "datatourisme-vetted",
+      "lat": 44.01657,
+      "lon": 1.3476
     },
     {
       "date": "2027-02-06",
@@ -1485,6 +1667,32 @@
     },
     {
       "date": "2027-02-13",
+      "artist": "Concert Anniversaire 50 ans Chorale Cantarelle",
+      "city": "Bischoffsheim",
+      "department": "67",
+      "venue": "",
+      "genre": "Rock",
+      "source": "https://data.datatourisme.fr/5/e2ab4885-2d86-36b1-9b21-b5c7910f0dad",
+      "tickets": "",
+      "origin": "datatourisme-vetted",
+      "lat": 48.4843,
+      "lon": 7.50191
+    },
+    {
+      "date": "2027-02-13",
+      "artist": "MMM Festival Music Metal and More",
+      "city": "Jonzac",
+      "department": "17",
+      "venue": "",
+      "genre": "Metal",
+      "source": "https://data.datatourisme.fr/13/cd6a8b1f-8199-3fab-adaa-b7953a82ae0e",
+      "tickets": "",
+      "origin": "datatourisme-vetted",
+      "lat": 45.43828,
+      "lon": -0.42102
+    },
+    {
+      "date": "2027-02-13",
       "artist": "Passion Coco",
       "city": "Chaumes-en-Retz",
       "department": "44",
@@ -1524,6 +1732,32 @@
     },
     {
       "date": "2027-02-14",
+      "artist": "Concert Anniversaire 50 ans Chorale Cantarelle",
+      "city": "Bischoffsheim",
+      "department": "67",
+      "venue": "",
+      "genre": "Rock",
+      "source": "https://data.datatourisme.fr/5/e2ab4885-2d86-36b1-9b21-b5c7910f0dad",
+      "tickets": "",
+      "origin": "datatourisme-vetted",
+      "lat": 48.4843,
+      "lon": 7.50191
+    },
+    {
+      "date": "2027-02-14",
+      "artist": "Concert candlelight à la Cité du Train",
+      "city": "Mulhouse",
+      "department": "68",
+      "venue": "",
+      "genre": "rock",
+      "source": "https://data.datatourisme.fr/5/dbe79bc2-db28-3dea-9b74-0db8cd42610f",
+      "tickets": "",
+      "origin": "datatourisme-vetted",
+      "lat": 47.7502,
+      "lon": 7.29412
+    },
+    {
+      "date": "2027-02-14",
       "artist": "DÉJEUNER DE SAINT-VALENTIN",
       "city": "Barbazan",
       "department": "31",
@@ -1534,6 +1768,19 @@
       "origin": "datatourisme-vetted",
       "lat": 43.03063,
       "lon": 0.62042
+    },
+    {
+      "date": "2027-02-14",
+      "artist": "MMM Festival Music Metal and More",
+      "city": "Jonzac",
+      "department": "17",
+      "venue": "",
+      "genre": "Metal",
+      "source": "https://data.datatourisme.fr/13/cd6a8b1f-8199-3fab-adaa-b7953a82ae0e",
+      "tickets": "",
+      "origin": "datatourisme-vetted",
+      "lat": 45.43828,
+      "lon": -0.42102
     },
     {
       "date": "2027-02-16",
@@ -1563,6 +1810,19 @@
     },
     {
       "date": "2027-02-17",
+      "artist": "Saule",
+      "city": "Lens",
+      "department": "62",
+      "venue": "",
+      "genre": "rock",
+      "source": "https://data.datatourisme.fr/28/1d1886c7-ab71-3f2f-9e44-d96d7fda1cd8",
+      "tickets": "",
+      "origin": "datatourisme-vetted",
+      "lat": 50.42854,
+      "lon": 2.83074
+    },
+    {
+      "date": "2027-02-17",
       "artist": "Tessina - Marva Reed - Lancement du Festival Bruissements dElles",
       "city": "Tours",
       "department": "37",
@@ -1586,6 +1846,19 @@
       "origin": "datatourisme-vetted",
       "lat": 48.10719,
       "lon": 5.13655
+    },
+    {
+      "date": "2027-02-18",
+      "artist": "L'instant vin : musique et dégustation",
+      "city": "Cadillac-sur-Garonne",
+      "department": "33",
+      "venue": "",
+      "genre": "rock",
+      "source": "https://data.datatourisme.fr/23/1759b348-d537-3c4a-a649-e61e257703b6",
+      "tickets": "",
+      "origin": "datatourisme-vetted",
+      "lat": 44.63269,
+      "lon": -0.31621
     },
     {
       "date": "2027-02-19",
@@ -1874,6 +2147,19 @@
       "lon": -4.48191
     },
     {
+      "date": "2027-03-04",
+      "artist": "FESTIVAL DE GUITARE D'AUCAMVILLE ET DU NORD TOULOUSAIN",
+      "city": "Toulouse",
+      "department": "31",
+      "venue": "",
+      "genre": "rock",
+      "source": "https://data.datatourisme.fr/33/f47139a8-6030-3689-be8b-e37adabe7c19",
+      "tickets": "",
+      "origin": "datatourisme-vetted",
+      "lat": 43.60463,
+      "lon": 1.4442
+    },
+    {
       "date": "2027-03-05",
       "artist": "BURNIN'BLUE & RANDOM CURRENTS ➤ @MARINSDEAUDOUCE ➤ RAMONVILLE",
       "city": "Ramonville-Saint-Agne",
@@ -1990,6 +2276,19 @@
       "time": "18:30",
       "lat": 47.7615,
       "lon": 7.33304
+    },
+    {
+      "date": "2027-03-10",
+      "artist": "Analog society",
+      "city": "Lens",
+      "department": "62",
+      "venue": "",
+      "genre": "Punk",
+      "source": "https://data.datatourisme.fr/28/9b0401a1-5bf6-3164-9dd7-7669c8aa95e6",
+      "tickets": "",
+      "origin": "datatourisme-vetted",
+      "lat": 50.42854,
+      "lon": 2.83074
     },
     {
       "date": "2027-03-10",
@@ -2172,6 +2471,19 @@
       "origin": "datatourisme-vetted",
       "lat": 48.00733,
       "lon": 0.19889
+    },
+    {
+      "date": "2027-03-17",
+      "artist": "Steve'n'Seagulls + 1ère partie",
+      "city": "Calais",
+      "department": "62",
+      "venue": "",
+      "genre": "rock",
+      "source": "https://data.datatourisme.fr/28/7767f2a1-0b54-3e74-9173-c6d08e754544",
+      "tickets": "",
+      "origin": "datatourisme-vetted",
+      "lat": 50.9494,
+      "lon": 1.88992
     },
     {
       "date": "2027-03-18",
@@ -2406,6 +2718,19 @@
       "origin": "datatourisme-vetted",
       "lat": 43.18063,
       "lon": 3.02333
+    },
+    {
+      "date": "2027-03-26",
+      "artist": "VOLTAGE ROCKBAND ➤ @MARINSDEAUDOUCE ➤ RAMONVILLE",
+      "city": "Ramonville-Saint-Agne",
+      "department": "31",
+      "venue": "",
+      "genre": "ROCK",
+      "source": "https://data.datatourisme.fr/33/8dc75ecf-0a6f-3130-ae1a-56b1ac141727",
+      "tickets": "",
+      "origin": "datatourisme-vetted",
+      "lat": 43.54957,
+      "lon": 1.48561
     },
     {
       "date": "2027-03-27",
@@ -2850,6 +3175,19 @@
       "lon": -4.49386
     },
     {
+      "date": "2027-04-22",
+      "artist": "L'instant vin : musique et dégustation",
+      "city": "Cadillac-sur-Garonne",
+      "department": "33",
+      "venue": "",
+      "genre": "rock",
+      "source": "https://data.datatourisme.fr/23/1759b348-d537-3c4a-a649-e61e257703b6",
+      "tickets": "",
+      "origin": "datatourisme-vetted",
+      "lat": 44.63269,
+      "lon": -0.31621
+    },
+    {
       "date": "2027-04-23",
       "artist": "Trio Alfred Yellow",
       "city": "Marseille 2e Arrondissement",
@@ -2913,6 +3251,19 @@
       "origin": "datatourisme-vetted",
       "lat": 43.29157,
       "lon": 5.36176
+    },
+    {
+      "date": "2027-05-12",
+      "artist": "Daniel ZIMMERMANN",
+      "city": "Tourcoing",
+      "department": "59",
+      "venue": "",
+      "genre": "rock",
+      "source": "https://data.datatourisme.fr/28/71c0e01e-583c-3cac-8e99-8203f1c0cb7e",
+      "tickets": "",
+      "origin": "datatourisme-vetted",
+      "lat": 50.72067,
+      "lon": 3.16318
     },
     {
       "date": "2027-05-12",
@@ -3162,6 +3513,19 @@
       "lon": -4.52061
     },
     {
+      "date": "2027-06-09",
+      "artist": "L'instant vin : musique et dégustation",
+      "city": "Cadillac-sur-Garonne",
+      "department": "33",
+      "venue": "",
+      "genre": "rock",
+      "source": "https://data.datatourisme.fr/23/1759b348-d537-3c4a-a649-e61e257703b6",
+      "tickets": "",
+      "origin": "datatourisme-vetted",
+      "lat": 44.63269,
+      "lon": -0.31621
+    },
+    {
       "date": "2027-06-19",
       "artist": "FÊTE DE LA MUSIQUE",
       "city": "Château-Gontier-sur-Mayenne",
@@ -3225,6 +3589,32 @@
       "origin": "datatourisme-vetted",
       "lat": 43.67656,
       "lon": 4.62689
+    },
+    {
+      "date": "2027-06-25",
+      "artist": "Garorock XP27",
+      "city": "Marmande",
+      "department": "47",
+      "venue": "",
+      "genre": "rock",
+      "source": "https://data.datatourisme.fr/23/a4133386-2da8-3248-88ca-f475d2573a29",
+      "tickets": "",
+      "origin": "datatourisme-vetted",
+      "lat": 44.49015,
+      "lon": 0.16453
+    },
+    {
+      "date": "2027-06-26",
+      "artist": "Fête de la Musique",
+      "city": "Duttlenheim",
+      "department": "67",
+      "venue": "",
+      "genre": "rock",
+      "source": "https://data.datatourisme.fr/5/a0fdd5a5-2bd9-338e-b7a9-e49bd1af4fdd",
+      "tickets": "",
+      "origin": "datatourisme-vetted",
+      "lat": 48.53113,
+      "lon": 7.57152
     },
     {
       "date": "2027-06-30",
@@ -3344,6 +3734,19 @@
       "id": 2,
       "lat": 48.8566,
       "lon": 2.3522
+    },
+    {
+      "date": "2027-07-14",
+      "artist": "Fête nationale du 14 juillet",
+      "city": "Gujan-Mestras",
+      "department": "33",
+      "venue": "",
+      "genre": "Punk",
+      "source": "https://data.datatourisme.fr/23/c11ba0bb-601e-326f-acc4-c2d76badfa73",
+      "tickets": "",
+      "origin": "datatourisme-vetted",
+      "lat": 44.64088,
+      "lon": -1.0718
     },
     {
       "date": "2027-07-15",
