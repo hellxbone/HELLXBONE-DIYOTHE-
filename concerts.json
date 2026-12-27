@@ -1,32 +1,6 @@
 {
-  "updated": "2026-12-26T13:27:52.016356+00:00",
+  "updated": "2026-12-27T13:38:53.832241+00:00",
   "events": [
-    {
-      "date": "2026-12-26",
-      "artist": "Concert Apéro Rock avec June",
-      "city": "Morlaix",
-      "department": "29",
-      "venue": "",
-      "genre": "Rock",
-      "source": "https://data.datatourisme.fr/38/523b6986-bae6-3533-8a7b-699b789e75d7",
-      "tickets": "",
-      "origin": "datatourisme-vetted",
-      "lat": 48.58367,
-      "lon": -3.83463
-    },
-    {
-      "date": "2026-12-26",
-      "artist": "Dj set au Bar XMAS PARTY : Avec Scenarii & Cosmic Jacky",
-      "city": "Morlaix",
-      "department": "29",
-      "venue": "",
-      "genre": "Rock",
-      "source": "https://data.datatourisme.fr/38/27a4fc7d-1991-3254-a366-4b0c139e8722",
-      "tickets": "",
-      "origin": "datatourisme-vetted",
-      "lat": 48.58367,
-      "lon": -3.83463
-    },
     {
       "date": "2026-12-27",
       "artist": "Cuvée Givrée - Murray Head & The Silencers",
@@ -263,6 +237,19 @@
     },
     {
       "date": "2027-01-09",
+      "artist": "Concert : Let's Groove tonight",
+      "city": "Saint-Affrique",
+      "department": "12",
+      "venue": "",
+      "genre": "rock",
+      "source": "https://data.datatourisme.fr/31/2511d3cf-f3d4-36b1-8986-950e63af55c1",
+      "tickets": "",
+      "origin": "datatourisme-vetted",
+      "lat": 43.95699,
+      "lon": 2.88211
+    },
+    {
+      "date": "2027-01-09",
       "artist": "Concert Rock US",
       "city": "Baron",
       "department": "71",
@@ -312,6 +299,19 @@
       "origin": "datatourisme-vetted",
       "lat": 45.30849,
       "lon": -0.93847
+    },
+    {
+      "date": "2027-01-09",
+      "artist": "Concert du groupe \"Salikorn\"",
+      "city": "Avranches",
+      "department": "50",
+      "venue": "",
+      "genre": "rock",
+      "source": "https://data.datatourisme.fr/30/351fc543-7779-3055-9b00-957f23edec0e",
+      "tickets": "",
+      "origin": "datatourisme-vetted",
+      "lat": 48.68971,
+      "lon": -1.35949
     },
     {
       "date": "2027-01-09",
@@ -377,6 +377,19 @@
       "origin": "datatourisme-vetted",
       "lat": 43.29251,
       "lon": 5.36792
+    },
+    {
+      "date": "2027-01-13",
+      "artist": "Concert So Floyd - From Pompeii to Pulse",
+      "city": "Laval",
+      "department": "53",
+      "venue": "",
+      "genre": "rock",
+      "source": "https://data.datatourisme.fr/49/a0542fad-909f-3b5e-9135-75e47ab32e7b",
+      "tickets": "",
+      "origin": "datatourisme-vetted",
+      "lat": 48.08195,
+      "lon": -0.79173
     },
     {
       "date": "2027-01-14",
@@ -562,6 +575,19 @@
     },
     {
       "date": "2027-01-16",
+      "artist": "Concert TWINNY'S - West Parc",
+      "city": "La Richardais",
+      "department": "35",
+      "venue": "",
+      "genre": "rock",
+      "source": "https://data.datatourisme.fr/38/1f70cea3-fdad-3f75-a9b0-f3fb8a5dd62d",
+      "tickets": "",
+      "origin": "datatourisme-vetted",
+      "lat": 48.61237,
+      "lon": -2.04965
+    },
+    {
+      "date": "2027-01-16",
       "artist": "Concert | Au P'tit Chat Noir",
       "city": "Bergerac",
       "department": "24",
@@ -598,6 +624,19 @@
       "origin": "datatourisme-vetted",
       "lat": 47.91869,
       "lon": -2.27951
+    },
+    {
+      "date": "2027-01-16",
+      "artist": "Gospel pour 100 Voix - the delivrance tour",
+      "city": "Laval",
+      "department": "53",
+      "venue": "",
+      "genre": "Indie",
+      "source": "https://data.datatourisme.fr/49/495f45a8-eaad-358b-9d8c-01848b30c0f3",
+      "tickets": "",
+      "origin": "datatourisme-vetted",
+      "lat": 48.08195,
+      "lon": -0.79173
     },
     {
       "date": "2027-01-16",
@@ -1209,6 +1248,19 @@
       "origin": "datatourisme-vetted",
       "lat": 48.07578,
       "lon": 7.37105
+    },
+    {
+      "date": "2027-01-30",
+      "artist": "Concert Cartier LIbre - West Parc",
+      "city": "La Richardais",
+      "department": "35",
+      "venue": "",
+      "genre": "rock",
+      "source": "https://data.datatourisme.fr/38/89c18968-2793-3eed-bef6-b619c01c4828",
+      "tickets": "",
+      "origin": "datatourisme-vetted",
+      "lat": 48.61237,
+      "lon": -2.04965
     },
     {
       "date": "2027-01-30",
@@ -2422,6 +2474,19 @@
     },
     {
       "date": "2027-03-13",
+      "artist": "Histoire du rock : Un enfant du rock raconte",
+      "city": "Montluçon",
+      "department": "03",
+      "venue": "",
+      "genre": "rock",
+      "source": "https://data.datatourisme.fr/13/a56e1353-392c-3cc3-a461-fb545d3df9b2",
+      "tickets": "",
+      "origin": "datatourisme-vetted",
+      "lat": 46.34008,
+      "lon": 2.60592
+    },
+    {
+      "date": "2027-03-13",
       "artist": "Izïa",
       "city": "Marseille 2e Arrondissement",
       "department": "13",
@@ -2718,6 +2783,19 @@
       "origin": "datatourisme-vetted",
       "lat": 43.18063,
       "lon": 3.02333
+    },
+    {
+      "date": "2027-03-26",
+      "artist": "Saison culturelle 2026-2027 : Voyage au centre de la Terre",
+      "city": "Pontivy",
+      "department": "56",
+      "venue": "",
+      "genre": "rock",
+      "source": "https://data.datatourisme.fr/38/00e0f4ac-bd4b-3e4e-9857-3128f78c1a6c",
+      "tickets": "",
+      "origin": "datatourisme-vetted",
+      "lat": 48.07116,
+      "lon": -2.96488
     },
     {
       "date": "2027-03-26",
@@ -3657,6 +3735,19 @@
     },
     {
       "date": "2027-07-03",
+      "artist": "Festival South of Chaos - Black et death metal",
+      "city": "Millau",
+      "department": "12",
+      "venue": "",
+      "genre": "metal",
+      "source": "https://data.datatourisme.fr/31/9104657f-b8f8-36f8-bced-6df9e3963f27",
+      "tickets": "",
+      "origin": "datatourisme-vetted",
+      "lat": 44.09227,
+      "lon": 3.0786
+    },
+    {
+      "date": "2027-07-03",
       "artist": "Tribute Téléphone – Jean-Louis & Co’",
       "city": "La Roche-Posay",
       "department": "86",
@@ -4141,6 +4232,32 @@
       "origin": "datatourisme-vetted",
       "lat": 43.29323,
       "lon": 5.39175
+    },
+    {
+      "date": "2028-02-11",
+      "artist": "THE WORLD OF QUEEN",
+      "city": "Narbonne",
+      "department": "11",
+      "venue": "",
+      "genre": "Rock",
+      "source": "https://data.datatourisme.fr/41/dd8189c3-9bd1-3166-85b3-308163f1f933",
+      "tickets": "",
+      "origin": "datatourisme-vetted",
+      "lat": 43.18063,
+      "lon": 3.02333
+    },
+    {
+      "date": "2028-05-13",
+      "artist": "QUEEN FOREVER",
+      "city": "Narbonne",
+      "department": "11",
+      "venue": "",
+      "genre": "rock",
+      "source": "https://data.datatourisme.fr/41/15828ac5-f198-377a-b4a3-296ee813842b",
+      "tickets": "",
+      "origin": "datatourisme-vetted",
+      "lat": 43.18063,
+      "lon": 3.02333
     }
   ]
 }
