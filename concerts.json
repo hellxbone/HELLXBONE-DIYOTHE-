@@ -1,19 +1,6 @@
 {
-  "updated": "2026-12-27T13:38:53.832241+00:00",
+  "updated": "2026-12-28T16:57:49.661322+00:00",
   "events": [
-    {
-      "date": "2026-12-27",
-      "artist": "Cuvée Givrée - Murray Head & The Silencers",
-      "city": "Colmar",
-      "department": "68",
-      "venue": "",
-      "genre": "rock",
-      "source": "https://data.datatourisme.fr/5/9077aa69-ff3f-390c-81ba-30aa3592d16c",
-      "tickets": "",
-      "origin": "datatourisme-vetted",
-      "lat": 48.09973,
-      "lon": 7.35957
-    },
     {
       "date": "2026-12-29",
       "artist": "Cuvée Givrée - Cali & Sansverino",
@@ -1316,6 +1303,19 @@
     },
     {
       "date": "2027-01-30",
+      "artist": "Repas  Musical",
+      "city": "Mailley-et-Chazelot",
+      "department": "70",
+      "venue": "",
+      "genre": "rock",
+      "source": "https://data.datatourisme.fr/6/3ffd8a29-9835-399a-b8cd-587bdddfc8fe",
+      "tickets": "",
+      "origin": "datatourisme-vetted",
+      "lat": 47.54203,
+      "lon": 6.05198
+    },
+    {
+      "date": "2027-01-30",
       "artist": "Repas Norvégien et lancement de notre recette norvégienne La KORNOL",
       "city": "Sainte-Marie-sur-Ouche",
       "department": "21",
@@ -1732,6 +1732,19 @@
     },
     {
       "date": "2027-02-13",
+      "artist": "Concert Nicolas MORO",
+      "city": "Saint-Branchs",
+      "department": "37",
+      "venue": "",
+      "genre": "rock",
+      "source": "https://data.datatourisme.fr/15/076b1c13-e184-3a63-ad9d-535c5f2ae520",
+      "tickets": "",
+      "origin": "datatourisme-vetted",
+      "lat": 47.22796,
+      "lon": 0.76905
+    },
+    {
+      "date": "2027-02-13",
       "artist": "MMM Festival Music Metal and More",
       "city": "Jonzac",
       "department": "17",
@@ -2004,6 +2017,19 @@
       "lon": 5.4011
     },
     {
+      "date": "2027-02-20",
+      "artist": "Les Rockers solidaires du Secours Populaire",
+      "city": "Brest",
+      "department": "29",
+      "venue": "",
+      "genre": "Rock",
+      "source": "https://data.datatourisme.fr/38/3bb1b009-a3da-3055-aa21-6dc178049aba",
+      "tickets": "",
+      "origin": "datatourisme-vetted",
+      "lat": 48.38937,
+      "lon": -4.48402
+    },
+    {
       "date": "2027-02-24",
       "artist": "Eveil musical avec Florian",
       "city": "Labouheyre",
@@ -2160,6 +2186,19 @@
       "lon": 0.79699
     },
     {
+      "date": "2027-02-27",
+      "artist": "Nosfell",
+      "city": "Brest",
+      "department": "29",
+      "venue": "",
+      "genre": "rock",
+      "source": "https://data.datatourisme.fr/38/a807e934-44ba-3a45-8360-2f2e8059b5be",
+      "tickets": "",
+      "origin": "datatourisme-vetted",
+      "lat": 48.38939,
+      "lon": -4.48406
+    },
+    {
       "date": "2027-03-03",
       "artist": "Concert – Bézèd’H",
       "city": "Wintzenheim",
@@ -2239,6 +2278,19 @@
     },
     {
       "date": "2027-03-05",
+      "artist": "Festival de la Parole Poétique \"Sémaphore\" 2027",
+      "city": "Moëlan-sur-Mer",
+      "department": "29",
+      "venue": "",
+      "genre": "rock",
+      "source": "https://data.datatourisme.fr/38/7f53b78f-bcb7-355f-9db1-5686e1d8a128",
+      "tickets": "",
+      "origin": "datatourisme-vetted",
+      "lat": 47.80961,
+      "lon": -3.62755
+    },
+    {
+      "date": "2027-03-05",
       "artist": "The U2 Experience",
       "city": "Roubaix",
       "department": "59",
@@ -2304,6 +2356,19 @@
     },
     {
       "date": "2027-03-06",
+      "artist": "Festival de la Parole Poétique \"Sémaphore\" 2027",
+      "city": "Moëlan-sur-Mer",
+      "department": "29",
+      "venue": "",
+      "genre": "rock",
+      "source": "https://data.datatourisme.fr/38/7f53b78f-bcb7-355f-9db1-5686e1d8a128",
+      "tickets": "",
+      "origin": "datatourisme-vetted",
+      "lat": 47.80961,
+      "lon": -3.62755
+    },
+    {
+      "date": "2027-03-06",
       "artist": "Fills Monkey - Pocket Show",
       "city": "Mâcon",
       "department": "71",
@@ -2314,6 +2379,19 @@
       "origin": "datatourisme-vetted",
       "lat": 46.30091,
       "lon": 4.82541
+    },
+    {
+      "date": "2027-03-07",
+      "artist": "Festival de la Parole Poétique \"Sémaphore\" 2027",
+      "city": "Moëlan-sur-Mer",
+      "department": "29",
+      "venue": "",
+      "genre": "rock",
+      "source": "https://data.datatourisme.fr/38/7f53b78f-bcb7-355f-9db1-5686e1d8a128",
+      "tickets": "",
+      "origin": "datatourisme-vetted",
+      "lat": 47.80961,
+      "lon": -3.62755
     },
     {
       "date": "2027-03-09",
@@ -2395,6 +2473,19 @@
       "lon": -0.0806
     },
     {
+      "date": "2027-03-11",
+      "artist": "TRAMHAUS + Nova Materia + Ile de Garde",
+      "city": "Allonnes",
+      "department": "72",
+      "venue": "",
+      "genre": "hardcore",
+      "source": "https://data.datatourisme.fr/49/76efcad2-5f8f-3241-9542-da7be04aa7e7",
+      "tickets": "",
+      "origin": "datatourisme-vetted",
+      "lat": 47.96684,
+      "lon": 0.16095
+    },
+    {
       "date": "2027-03-12",
       "artist": "BASIL ➤ @MARINSDEAUDOUCE ➤ RAMONVILLE",
       "city": "Ramonville-Saint-Agne",
@@ -2445,6 +2536,19 @@
       "origin": "datatourisme-vetted",
       "lat": 47.0351,
       "lon": 5.76731
+    },
+    {
+      "date": "2027-03-12",
+      "artist": "Live au bar avec Casa Mojo",
+      "city": "Châteaulin",
+      "department": "29",
+      "venue": "",
+      "genre": "rock",
+      "source": "https://data.datatourisme.fr/38/77715002-a8f5-3390-9413-896ddd7cd33f",
+      "tickets": "",
+      "origin": "datatourisme-vetted",
+      "lat": 48.20724,
+      "lon": -4.06439
     },
     {
       "date": "2027-03-12",
@@ -2536,6 +2640,19 @@
       "origin": "datatourisme-vetted",
       "lat": 48.00733,
       "lon": 0.19889
+    },
+    {
+      "date": "2027-03-15",
+      "artist": "Steve'n'seagulls",
+      "city": "Plougastel-Daoulas",
+      "department": "29",
+      "venue": "",
+      "genre": "rock",
+      "source": "https://data.datatourisme.fr/38/82e0f870-b848-3bbc-a506-f5b0113dc3ff",
+      "tickets": "",
+      "origin": "datatourisme-vetted",
+      "lat": 48.37102,
+      "lon": -4.36199
     },
     {
       "date": "2027-03-17",
@@ -3085,6 +3202,19 @@
     },
     {
       "date": "2027-04-10",
+      "artist": "Concert : Elmer Food Beat – Le Re-Tour",
+      "city": "Moëlan-sur-Mer",
+      "department": "29",
+      "venue": "",
+      "genre": "rock",
+      "source": "https://data.datatourisme.fr/38/69327da9-f35e-3429-99f4-c3e464d9b173",
+      "tickets": "",
+      "origin": "datatourisme-vetted",
+      "lat": 47.81071,
+      "lon": -3.62904
+    },
+    {
+      "date": "2027-04-10",
       "artist": "F**CK NORRIS ROCK SHOW - festival",
       "city": "Rocheservière",
       "department": "85",
@@ -3290,6 +3420,19 @@
       "origin": "datatourisme-vetted",
       "lat": 44.0974,
       "lon": 3.08164
+    },
+    {
+      "date": "2027-05-06",
+      "artist": "Festival Grange Ta Cour",
+      "city": "Tournus",
+      "department": "71",
+      "venue": "",
+      "genre": "rock",
+      "source": "https://data.datatourisme.fr/6/c360a467-439d-345a-87de-2fb147730e4f",
+      "tickets": "",
+      "origin": "datatourisme-vetted",
+      "lat": 46.55657,
+      "lon": 4.91366
     },
     {
       "date": "2027-05-06",
@@ -4088,6 +4231,19 @@
       "lon": 0.20306
     },
     {
+      "date": "2027-11-25",
+      "artist": "Sheila",
+      "city": "Lannion",
+      "department": "22",
+      "venue": "",
+      "genre": "rock",
+      "source": "https://data.datatourisme.fr/38/aa3d6d1e-1633-372c-bf7d-1565b323d7cd",
+      "tickets": "",
+      "origin": "datatourisme-vetted",
+      "lat": 48.75847,
+      "lon": -3.46583
+    },
+    {
       "date": "2027-11-27",
       "artist": "LOUIS BERTIGNAC",
       "city": "Muret",
@@ -4099,6 +4255,19 @@
       "origin": "datatourisme-vetted",
       "lat": 43.44646,
       "lon": 1.31728
+    },
+    {
+      "date": "2027-12-02",
+      "artist": "Bernard Lavilliers",
+      "city": "Lannion",
+      "department": "22",
+      "venue": "",
+      "genre": "rock",
+      "source": "https://data.datatourisme.fr/38/b9f5e7a3-cff7-310d-9735-d8f226222c8a",
+      "tickets": "",
+      "origin": "datatourisme-vetted",
+      "lat": 48.75847,
+      "lon": -3.46583
     },
     {
       "date": "2027-12-03",
@@ -4125,6 +4294,19 @@
       "origin": "datatourisme-vetted",
       "lat": 47.95718,
       "lon": 0.2015
+    },
+    {
+      "date": "2027-12-05",
+      "artist": "The 5 Rosies - Tribute to AC/DC",
+      "city": "Lannion",
+      "department": "22",
+      "venue": "",
+      "genre": "hard rock",
+      "source": "https://data.datatourisme.fr/38/7ff6b594-f7cd-359c-b29b-764f1d049feb",
+      "tickets": "",
+      "origin": "datatourisme-vetted",
+      "lat": 48.75847,
+      "lon": -3.46583
     },
     {
       "date": "2027-12-07",
