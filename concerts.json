@@ -1,19 +1,6 @@
 {
-  "updated": "2026-12-28T16:57:49.661322+00:00",
+  "updated": "2026-12-30T14:32:08.791144+00:00",
   "events": [
-    {
-      "date": "2026-12-29",
-      "artist": "Cuvée Givrée - Cali & Sansverino",
-      "city": "Colmar",
-      "department": "68",
-      "venue": "",
-      "genre": "rock",
-      "source": "https://data.datatourisme.fr/5/d618d53c-1028-39cd-862a-452b731730c2",
-      "tickets": "",
-      "origin": "datatourisme-vetted",
-      "lat": 48.09973,
-      "lon": 7.35957
-    },
     {
       "date": "2026-12-30",
       "artist": "Spectacle : \"Mystère et boule de gomme\"",
@@ -3654,6 +3641,19 @@
       "origin": "datatourisme-vetted",
       "lat": 43.88441,
       "lon": 4.85584
+    },
+    {
+      "date": "2027-05-28",
+      "artist": "CONCERT DECOUVERTE : JESSIE HIRA",
+      "city": "Challans",
+      "department": "85",
+      "venue": "",
+      "genre": "rock",
+      "source": "https://data.datatourisme.fr/49/619cc8a7-0762-3b72-a14d-088ddb0b7dd2",
+      "tickets": "",
+      "origin": "datatourisme-vetted",
+      "lat": 46.8441,
+      "lon": -1.88329
     },
     {
       "date": "2027-05-28",
