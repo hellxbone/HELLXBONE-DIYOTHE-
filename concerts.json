@@ -1,19 +1,6 @@
 {
-  "updated": "2026-12-30T14:32:08.791144+00:00",
+  "updated": "2026-12-31T14:44:30.234686+00:00",
   "events": [
-    {
-      "date": "2026-12-30",
-      "artist": "Spectacle : \"Mystère et boule de gomme\"",
-      "city": "Plouguerneau",
-      "department": "29",
-      "venue": "",
-      "genre": "punk",
-      "source": "https://data.datatourisme.fr/38/85e3de52-ac2c-34cc-af35-6928f8cc790c",
-      "tickets": "",
-      "origin": "datatourisme-vetted",
-      "lat": 48.60639,
-      "lon": -4.51088
-    },
     {
       "date": "2026-12-31",
       "artist": "Le Nouvel an du Crescent ! Orchestre Soul, pop, funk, rock + DJ Forty Five",
@@ -1121,6 +1108,19 @@
     },
     {
       "date": "2027-01-29",
+      "artist": "FESTIVAL TERRE DE BLUES - WEEPING WIDOWS",
+      "city": "Poucharramet",
+      "department": "31",
+      "venue": "",
+      "genre": "rock",
+      "source": "https://data.datatourisme.fr/33/fbd8958e-8d9c-3798-9282-97a388f34cb6",
+      "tickets": "",
+      "origin": "datatourisme-vetted",
+      "lat": 43.41494,
+      "lon": 1.17292
+    },
+    {
+      "date": "2027-01-29",
       "artist": "H4RDCRUSHX + GIGIGI",
       "city": "Toulouse",
       "department": "31",
@@ -1274,6 +1274,19 @@
       "origin": "datatourisme-vetted",
       "lat": 47.28197,
       "lon": 0.22872
+    },
+    {
+      "date": "2027-01-30",
+      "artist": "FESTIVAL TERRE DE BLUES - SLIM PAUL DUO",
+      "city": "Poucharramet",
+      "department": "31",
+      "venue": "",
+      "genre": "rock",
+      "source": "https://data.datatourisme.fr/33/a64c64b0-da89-3e03-afcc-071845024489",
+      "tickets": "",
+      "origin": "datatourisme-vetted",
+      "lat": 43.42142,
+      "lon": 1.18116
     },
     {
       "date": "2027-01-30",
@@ -1508,6 +1521,19 @@
       "origin": "datatourisme-vetted",
       "lat": 47.43762,
       "lon": -2.09084
+    },
+    {
+      "date": "2027-02-06",
+      "artist": "Concert : The Clockmakers - Ska, Rocksteady 'n' Soul",
+      "city": "Sélestat",
+      "department": "67",
+      "venue": "",
+      "genre": "Rock",
+      "source": "https://data.datatourisme.fr/5/68cbe1a0-b9eb-3b01-bd94-8ab9aa56458e",
+      "tickets": "",
+      "origin": "datatourisme-vetted",
+      "lat": 48.25688,
+      "lon": 7.452
     },
     {
       "date": "2027-02-06",
