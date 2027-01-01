@@ -1,97 +1,6 @@
 {
-  "updated": "2026-12-31T14:44:30.234686+00:00",
+  "updated": "2027-01-01T15:09:56.352567+00:00",
   "events": [
-    {
-      "date": "2026-12-31",
-      "artist": "Le Nouvel an du Crescent ! Orchestre Soul, pop, funk, rock + DJ Forty Five",
-      "city": "Mâcon",
-      "department": "71",
-      "venue": "",
-      "genre": "rock",
-      "source": "https://data.datatourisme.fr/6/b6fd80b6-ea5f-3f68-b64f-ed8f87cd1945",
-      "tickets": "",
-      "origin": "datatourisme-vetted",
-      "lat": 46.3044,
-      "lon": 4.83109
-    },
-    {
-      "date": "2026-12-31",
-      "artist": "Nouvel an avec le collectif TBK",
-      "city": "Pornic",
-      "department": "44",
-      "venue": "",
-      "genre": "alternative",
-      "source": "https://data.datatourisme.fr/49/70fc4c12-19ca-3499-b5b7-f2e285fcce9f",
-      "tickets": "",
-      "origin": "datatourisme-vetted",
-      "lat": 47.12113,
-      "lon": -2.09266
-    },
-    {
-      "date": "2026-12-31",
-      "artist": "RÉVEILLON DU NOUVEL AN AU BIKINI",
-      "city": "Toulouse",
-      "department": "31",
-      "venue": "",
-      "genre": "Punk",
-      "source": "https://data.datatourisme.fr/33/1777098d-428f-31ad-817e-c1d04545df92",
-      "tickets": "",
-      "origin": "datatourisme-vetted",
-      "lat": 43.54825,
-      "lon": 1.48538
-    },
-    {
-      "date": "2026-12-31",
-      "artist": "Réveillon 2026 : Rock, fête, et gastronomie !",
-      "city": "Eymeux",
-      "department": "26",
-      "venue": "",
-      "genre": "Rock",
-      "source": "https://data.datatourisme.fr/13/baa295d4-2a9d-3848-a9af-f5543f6a7e5d",
-      "tickets": "",
-      "origin": "datatourisme-vetted",
-      "lat": 45.04878,
-      "lon": 5.16106
-    },
-    {
-      "date": "2026-12-31",
-      "artist": "Réveillon à la Croisée à Lopérec.",
-      "city": "Lopérec",
-      "department": "29",
-      "venue": "",
-      "genre": "Rock",
-      "source": "https://data.datatourisme.fr/38/fd41d217-3a7a-33fb-b854-856f6b14470d",
-      "tickets": "",
-      "origin": "datatourisme-vetted",
-      "lat": 48.27743,
-      "lon": -4.04829
-    },
-    {
-      "date": "2026-12-31",
-      "artist": "Réveillon à la Croisée à Lopérec.",
-      "city": "Lop��rec",
-      "department": "29",
-      "venue": "",
-      "genre": "Rock",
-      "source": "https://data.datatourisme.fr/38/fd41d217-3a7a-33fb-b854-856f6b14470d",
-      "tickets": "",
-      "origin": "datatourisme-vetted",
-      "lat": 48.27743,
-      "lon": -4.04829
-    },
-    {
-      "date": "2026-12-31",
-      "artist": "Soirée dansante : Réveillon Saint-Sylvestre",
-      "city": "Loupiac",
-      "department": "33",
-      "venue": "",
-      "genre": "rock",
-      "source": "https://data.datatourisme.fr/23/8646dd87-0048-31f0-b9f9-846ab229695c",
-      "tickets": "",
-      "origin": "datatourisme-vetted",
-      "lat": 44.62353,
-      "lon": -0.29927
-    },
     {
       "date": "2027-01-02",
       "artist": "Mes Scènes by JOA",
@@ -351,6 +260,19 @@
       "origin": "datatourisme-vetted",
       "lat": 48.08195,
       "lon": -0.79173
+    },
+    {
+      "date": "2027-01-14",
+      "artist": "Concert : Blues rock avec Thomas HB",
+      "city": "Moulins",
+      "department": "03",
+      "venue": "",
+      "genre": "rock",
+      "source": "https://data.datatourisme.fr/13/0a343447-62c2-3524-b1e6-b684dcff5696",
+      "tickets": "",
+      "origin": "datatourisme-vetted",
+      "lat": 46.56801,
+      "lon": 3.33057
     },
     {
       "date": "2027-01-14",
@@ -1560,6 +1482,19 @@
       "origin": "datatourisme-vetted",
       "lat": 44.9329,
       "lon": 4.8919
+    },
+    {
+      "date": "2027-02-06",
+      "artist": "Spectacle musical irlandais",
+      "city": "Le Hinglé",
+      "department": "22",
+      "venue": "",
+      "genre": "métal",
+      "source": "https://data.datatourisme.fr/38/a697f101-671c-3f62-ac27-1f4b1ba78d0c",
+      "tickets": "",
+      "origin": "datatourisme-vetted",
+      "lat": 48.41013,
+      "lon": -2.08295
     },
     {
       "date": "2027-02-08",
