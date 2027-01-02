@@ -1,5 +1,5 @@
 {
-  "updated": "2027-01-01T15:09:56.352567+00:00",
+  "updated": "2027-01-02T13:54:53.194805+00:00",
   "events": [
     {
       "date": "2027-01-02",
@@ -598,6 +598,19 @@
       "origin": "datatourisme-vetted",
       "lat": 43.29323,
       "lon": 5.39175
+    },
+    {
+      "date": "2027-01-20",
+      "artist": "Résonances du Conservatoire – Musiques actuelles",
+      "city": "Chaumont",
+      "department": "52",
+      "venue": "",
+      "genre": "Rock",
+      "source": "https://data.datatourisme.fr/48/5da7b886-34b1-3212-975b-e4b1e4036117",
+      "tickets": "",
+      "origin": "datatourisme-vetted",
+      "lat": 48.10822,
+      "lon": 5.14531
     },
     {
       "date": "2027-01-21",
@@ -2630,6 +2643,19 @@
     },
     {
       "date": "2027-03-18",
+      "artist": "Guy Davis",
+      "city": "Brest",
+      "department": "29",
+      "venue": "",
+      "genre": "Rock",
+      "source": "https://data.datatourisme.fr/38/c1719447-b898-3de5-8cfa-9b1393a3f69b",
+      "tickets": "",
+      "origin": "datatourisme-vetted",
+      "lat": 48.38939,
+      "lon": -4.48406
+    },
+    {
+      "date": "2027-03-18",
       "artist": "Mountain Men | Musique",
       "city": "Fouesnant",
       "department": "29",
@@ -2848,6 +2874,19 @@
       "origin": "datatourisme-vetted",
       "lat": 43.18063,
       "lon": 3.02333
+    },
+    {
+      "date": "2027-03-26",
+      "artist": "Concert Rock, Punk, Soul, Funk",
+      "city": "Brest",
+      "department": "29",
+      "venue": "",
+      "genre": "Rock",
+      "source": "https://data.datatourisme.fr/38/3884b9f6-bc65-3595-8b15-24bf7a000b80",
+      "tickets": "",
+      "origin": "datatourisme-vetted",
+      "lat": 48.38939,
+      "lon": -4.48406
     },
     {
       "date": "2027-03-26",
@@ -3163,6 +3202,19 @@
     },
     {
       "date": "2027-04-10",
+      "artist": "Du Rock Chinon rien ! - Concert Spicy Box",
+      "city": "Chinon",
+      "department": "37",
+      "venue": "",
+      "genre": "Rock",
+      "source": "https://data.datatourisme.fr/15/8d323947-3089-31e1-bff0-22cf6968a051",
+      "tickets": "",
+      "origin": "datatourisme-vetted",
+      "lat": 47.1626,
+      "lon": 0.23327
+    },
+    {
+      "date": "2027-04-10",
       "artist": "F**CK NORRIS ROCK SHOW - festival",
       "city": "Rocheservière",
       "department": "85",
@@ -3303,6 +3355,19 @@
       "origin": "datatourisme-vetted",
       "lat": 46.45614,
       "lon": -1.16876
+    },
+    {
+      "date": "2027-04-17",
+      "artist": "Concert : Didier SUPER (Anti-héros) - Panik ltdc (Punk Rock)",
+      "city": "Quimperlé",
+      "department": "29",
+      "venue": "",
+      "genre": "Punk",
+      "source": "https://data.datatourisme.fr/38/b601ab16-20ee-35aa-959e-c68f8ca41638",
+      "tickets": "",
+      "origin": "datatourisme-vetted",
+      "lat": 47.87063,
+      "lon": -3.55282
     },
     {
       "date": "2027-04-17",
@@ -3693,6 +3758,19 @@
       "origin": "datatourisme-vetted",
       "lat": 48.38705,
       "lon": -4.52061
+    },
+    {
+      "date": "2027-06-04",
+      "artist": "Concert Rock, Punk, Soul, Funk",
+      "city": "Brest",
+      "department": "29",
+      "venue": "",
+      "genre": "Rock",
+      "source": "https://data.datatourisme.fr/38/3884b9f6-bc65-3595-8b15-24bf7a000b80",
+      "tickets": "",
+      "origin": "datatourisme-vetted",
+      "lat": 48.38939,
+      "lon": -4.48406
     },
     {
       "date": "2027-06-09",
@@ -4086,6 +4164,19 @@
       "origin": "datatourisme-vetted",
       "lat": 43.31047,
       "lon": 5.36656
+    },
+    {
+      "date": "2027-09-25",
+      "artist": "Concert - Les Tambours Du Bronx (Percussions) & Dropdead Chaos (Metal alternatif)",
+      "city": "Quimperlé",
+      "department": "29",
+      "venue": "",
+      "genre": "Metal",
+      "source": "https://data.datatourisme.fr/38/77fba368-e526-3680-9d4d-ba3c54b98e64",
+      "tickets": "",
+      "origin": "datatourisme-vetted",
+      "lat": 47.87063,
+      "lon": -3.55285
     },
     {
       "date": "2027-09-26",
